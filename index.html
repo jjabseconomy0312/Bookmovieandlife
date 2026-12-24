@@ -367,7 +367,6 @@ footer b{color:var(--quiet);font-weight:700}
     <div class="mline">
       <span class="mtag">밀리의서재</span>
       <span class="mcnt" id="millieCounts">전자책 — · 오디오북 —</span>
-      <span class="mtime" id="millieTime">확인 전</span>
     </div>
   </div>
 
@@ -382,10 +381,7 @@ footer b{color:var(--quiet);font-weight:700}
   <div class="list" id="list"></div>
 
   <footer>
-    <b>선정 기준</b> · 재미·몰입, 흥행, 작품성, 명연기 네 축으로 고른 영화에 영화 리뷰 채널에서 반응이 뜨거운 작품을 더했습니다. 넷플릭스·OTT 제공 여부는 2026-12-21 기준입니다(chegun74 추천작 20편은 2026-12-21 넷플릭스 제공을 다시 확인).<br>
-    <b>밀리의서재</b> · 책 490권을 밀리의서재 공개 검색에서 제목·저자·출판사로 대조해 전자책과 오디오북 보유 여부를 표시합니다. 확인 시각은 책 탭 위에 표시됩니다. 제공 여부는 판권에 따라 바뀔 수 있습니다.<br>
-    <b>안내</b> · 포스터·표지는 각 작품의 공식 이미지, OTT 제공 여부는 JustWatch·키노라이츠 등(2026-12-21 확인) 기준입니다. 줄거리·사전 정보·감상 포인트는 공개 자료와 서평·평론을 참고해 정리했어요.<br>
-    <b>전시·공연</b> · 2026-12-21 기준 각 미술관·공연장 공식 홈페이지와 예매처에서 확인한 전시 13개·공연 8편입니다. 일정·관람료·예매 상태는 바뀔 수 있으니 카드의 공식 링크에서 최신 정보를 확인하세요.
+    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요.
   </footer>
 </div>
 
@@ -433,45 +429,12 @@ footer b{color:var(--quiet);font-weight:700}
 
   /* ---------- 밀리의서재 보유 현황 ---------- */
   var META = window.MILLIE_META || {};
-  var MILLIE = {
-    updatedAt: META.updatedAt || '',
-    counts: {ebook: META.ebook || 0, audio: META.audio || 0},
-    progress: null
-  };
+  var MILLIE = { counts: {ebook: META.ebook || 0, audio: META.audio || 0} };
   var MILLIE_ITEMS = {};
   BOOKS.forEach(function(b){ if (b.millie) MILLIE_ITEMS[b.id] = b.millie; });
 
   function millieOf(id){ return MILLIE_ITEMS[id] || null; }
   function millieHas(id, k){ var m = MILLIE_ITEMS[id]; return !!(m && m[k]); }
-  function recountMillie(){
-    var e = 0, a = 0;
-    BOOKS.forEach(function(b){ var m = MILLIE_ITEMS[b.id]; if (m && m.e) e++; if (m && m.a) a++; });
-    MILLIE.counts = {ebook: e, audio: a};
-  }
-  function applyLoad(d){
-    if (!d || typeof d !== 'object') return;
-    if (d.items && typeof d.items === 'object') {
-      var next = {};
-      Object.keys(d.items).forEach(function(k){
-        var v = d.items[k];
-        if (v && (v.e || v.a)) next[k] = {e: v.e ? 1 : 0, a: v.a ? 1 : 0, eId: v.eId || '', aId: v.aId || ''};
-      });
-      MILLIE_ITEMS = next;
-    }
-    if (d.updatedAt) MILLIE.updatedAt = d.updatedAt;
-    if (d.counts && typeof d.counts === 'object') {
-      MILLIE.counts = {ebook: d.counts.ebook || 0, audio: d.counts.audio || 0};
-    } else { recountMillie(); }
-    if ('progress' in d) MILLIE.progress = d.progress || null;
-  }
-
-  function fmtStamp(iso, short){
-    if (!iso) return '확인 전';
-    var s = String(iso);
-    var m = s.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
-    if (!m) return s;
-    return short ? (m[2]+'-'+m[3]+' '+m[4]+':'+m[5]) : (m[1]+'-'+m[2]+'-'+m[3]+' '+m[4]+':'+m[5]);
-  }
 
   var SEGS = [
     {k:'mv',      label:'영화'},
@@ -480,7 +443,6 @@ footer b{color:var(--quiet);font-weight:700}
   ];
   var MOVIE_COLLS = [
     {k:'all',    label:'전체'},
-    {k:'chegun', label:'chegun74 추천'},
     {k:'rec',    label:'화제의 추천작'},
     {k:'yt',     label:'유튜브 화제작'},
     {k:'taste',  label:'취향 맞춤'},
@@ -542,7 +504,7 @@ footer b{color:var(--quiet);font-weight:700}
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
-  /* ---------- 저장값 (기존 키 그대로 유지) ---------- */
+  /* ---------- 저장값 ---------- */
   function customMovies(){
     var out = [];
     try {
@@ -595,10 +557,9 @@ footer b{color:var(--quiet);font-weight:700}
     var items = segItems(seg);
     if (seg === 'mv'){
       if (coll === 'yt')    return items.filter(function(x){ return x.yt; });
-      if (coll === 'rec')   return items.filter(function(x){ return x.snu; });
+      if (coll === 'rec')   return items.filter(function(x){ return x.pick; });
       if (coll === 'taste') return items.filter(function(x){ return (x.genres||[]).some(function(t){ return TASTE.indexOf(t) > -1; }); });
       if (coll === 'nf')    return items.filter(function(x){ return x.nf; });
-      if (coll === 'chegun') return items.filter(function(x){ return x.chegun; });
     } else if (seg === 'culture'){
       return items;
     } else if (seg === 'book'){
@@ -662,7 +623,7 @@ footer b{color:var(--quiet);font-weight:700}
   function searchable(m){
     return [m.title, m.orig, m.title_orig, m.author, m.publisher, m.director, m.field, m.subfield,
             m.summary, m.prep, m.era, m.based, m.guide, m.memo, m.why, m.synopsis, m.plot,
-            m.venue, m.cat, m.place, m.detail, m.tips, m.chegun ? 'chegun74 추천' : '', (m.aliases||[]).join(' '),
+            m.venue, m.cat, m.place, m.detail, m.tips, (m.aliases||[]).join(' '),
             (m.cast||[]).map(function(c){return (c.name||'')+' '+(c.role||'')+' '+(typeof c==='string'?c:'');}).join(' '),
             (m.genres||[]).join(' '), m.year].join(' ').toLowerCase();
   }
@@ -771,12 +732,6 @@ footer b{color:var(--quiet);font-weight:700}
     if (m.nf === false) return '<span class="b non">넷플릭스 없음</span>';
     return '';
   }
-  function chegunBadges(m){
-    var out = '';
-    if (m.chegun) out += '<span class="b rec">chegun74 추천</span>';
-    if (m.chegunMemo) out += '<span class="b memo">chegun74 메모 · '+esc(m.chegunMemo)+'</span>';
-    return out;
-  }
   function millieBadges(id){
     var m = millieOf(id); if (!m) return '';
     var out = '';
@@ -810,7 +765,6 @@ footer b{color:var(--quiet);font-weight:700}
     } else {
       badges += tagBadges(m, 2);
       badges += nfBadge(m);
-      badges += chegunBadges(m);
       if (m.yt) badges += '<span class="b yt">유튜브 화제</span>';
     }
     var meta;
@@ -924,7 +878,7 @@ footer b{color:var(--quiet);font-weight:700}
       '<div class="badges">'+badges+'</div>'+
       '<div class="sec"><div class="infobox">'+rows+'</div>'+
         '<a class="clink" target="_blank" rel="noopener" href="'+esc(m.link)+'">'+esc(m.linkLabel || '공식 페이지')+' 열기</a>'+
-        '<span class="src">'+esc(m.sourceNote || '2026-12-21 확인')+' · 일정·가격·상태는 바뀔 수 있어요.</span>'+
+        '<span class="src">일정·가격·상태는 바뀔 수 있어요.</span>'+
       '</div>'+
       '<div class="sec"><h4>한 줄 소개</h4><p>'+esc(m.summary)+'</p></div>'+
       '<div class="sec"><h4>자세히 보기</h4><p>'+esc(m.detail)+'</p></div>'+
@@ -944,7 +898,6 @@ footer b{color:var(--quiet);font-weight:700}
   function renderHeader(){
     var movies = itemsOf('movie'), books = itemsOf('book');
     var nf = movies.filter(function(m){ return m.nf; }).length;
-    var rec = movies.filter(function(m){ return m.snu; }).length;
     var mu = 0; books.forEach(function(b){ if (millieHas(b.id,'e') || millieHas(b.id,'a')) mu++; });
     if (S.seg === 'culture'){
       var arts = CULTURE.filter(function(x){ return x.type === 'art'; }).length;
@@ -956,7 +909,7 @@ footer b{color:var(--quiet);font-weight:700}
       $('#statNf').innerHTML = '공연 <b>'+perfs+'</b>';
       $('#statBk').innerHTML = '무료 <b>'+frees+'</b>';
       $('#statMillie').innerHTML = '주목 <b>'+hot+'</b>';
-      $('#hsub').textContent = '전시 '+arts+'개 · 공연 '+perfs+'편 · 서울에서 지금 보고 즐길 것 (2026-12-21 기준)';
+      $('#hsub').textContent = '전시 '+arts+'개 · 공연 '+perfs+'편 · 서울에서 지금 보고 즐길 것';
     } else {
       $('#statMv').innerHTML = '영화 <b>'+movies.length+'</b>편';
       $('#statNf').innerHTML = '넷플릭스 <b>'+nf+'</b>편';
@@ -965,7 +918,6 @@ footer b{color:var(--quiet);font-weight:700}
       $('#hsub').textContent = '영화 '+movies.length+'편 · 책 '+books.length+'권 · 재미와 몰입으로 고른 추천 목록';
     }
     $('#millieCounts').innerHTML = '전자책 <b>'+MILLIE.counts.ebook+'</b> · 오디오북 <b>'+MILLIE.counts.audio+'</b>';
-    $('#millieTime').textContent = fmtStamp(MILLIE.updatedAt, true) + ' 확인';
   }
   /* ---------- 목록 렌더 ---------- */
   function renderSeg(){
@@ -1135,7 +1087,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (!e && !a) {
       html += '<a class="mlink" target="_blank" rel="noopener" href="https://www.millie.co.kr/v3/search/result/' + encodeURIComponent(m.title) + '">밀리에서 찾아보기</a>';
     }
-    html += '</div><span class="src">'+esc(fmtStamp(MILLIE.updatedAt, false))+' 확인 · 밀리의서재 검색 결과에서 제목·저자를 대조한 결과이며, 제공 여부는 바뀔 수 있어요.</span></div></div>';
+    html += '</div><span class="src">제공 여부는 바뀔 수 있어요.</span></div></div>';
     return html;
   }
 
@@ -1152,7 +1104,6 @@ footer b{color:var(--quiet);font-weight:700}
     } else {
       badges += tagBadges(m);
       badges += nfBadge(m);
-      badges += chegunBadges(m);
       if (m.yt) badges += '<span class="b yt">유튜브 화제</span>';
       (m.genres||[]).slice(0,4).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
     }
@@ -1244,10 +1195,6 @@ footer b{color:var(--quiet);font-weight:700}
       }
     }
 
-    if (isBook && m.snuNote){
-      html += '<div class="sec"><div class="greenbox"><h4>왜 추천받았나</h4><p>'+esc(m.snuNote)+'</p>'+
-        (m.source ? '<span class="src">출처 · '+esc(m.source)+'</span>' : '')+'</div></div>';
-    }
     if (m.why && isBook){
       html += '<div class="sec"><div class="goldbox"><h4>추천 이유</h4><p>'+esc(m.why)+'</p></div></div>';
     }
@@ -1256,8 +1203,7 @@ footer b{color:var(--quiet);font-weight:700}
     }
 
     if (isBook){
-      html += '<div class="sec"><h4>분야</h4><p class="muted">'+esc(unique([m.field, m.subfield, m.isClassic ? '고전' : '']).join(' · '))+'</p>'+
-        (!m.snuNote && m.source ? '<span class="src">출처 · '+esc(m.source)+'</span>' : '')+'</div>';
+      html += '<div class="sec"><h4>분야</h4><p class="muted">'+esc(unique([m.field, m.subfield, m.isClassic ? '고전' : '']).join(' · '))+'</p></div>';
     } else {
       var evHtml = '';
       if ((m.awards||[]).length || m.bo || m.ev){
@@ -1282,20 +1228,14 @@ footer b{color:var(--quiet);font-weight:700}
          m.nf === false ? '<b>넷플릭스 없음</b>' : '<b>넷플릭스 여부 미확인</b>')+
         (m.watch ? ' · '+esc(m.watch) : '')+'</p>'+
         '<span class="src">'+(m.mine ? '직접 추가한 작품' :
-          (m.nf === null || m.nf === undefined ? '신규 추가작은 넷플릭스·OTT 제공 여부를 아직 확인하지 못했습니다.' : '2026-12-21 확인 · 제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
+          (m.nf === null || m.nf === undefined ? '넷플릭스·OTT 제공 여부는 아직 등록되지 않았어요.' : '제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
       if (m.yt || m.sns){
         html += '<div class="sec"><h4>리뷰 · 해설 더 보기</h4>'+
           '<a class="ytbtn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(m.title+' 영화 리뷰')+'">유튜브에서 〈'+esc(m.title)+'〉 리뷰·해설 찾기</a>'+
-          (m.yt ? '<span class="src">유튜브 영화 리뷰 채널에서 반응이 뜨거운 작품으로 골랐어요. 결말 해석까지 다룬 영상이 많으니 스포일러에 주의하세요.</span>' : '')+'</div>';
+          (m.yt ? '<span class="src">결말 해석까지 다룬 영상이 많으니 스포일러에 주의하세요.</span>' : '')+'</div>';
       }
     }
     if (m.memo) html += '<div class="sec"><h4>메모</h4><p class="muted">'+esc(m.memo)+'</p></div>';
-
-    if (!isBook && (m.snuNote || m.source)){
-      html += '<div class="sec"><h4>출처 메모</h4>'+
-        (m.snuNote ? '<p class="muted" style="font-size:12px">'+esc(m.snuNote)+'</p>' : '')+
-        (m.source ? '<span class="src">출처 · '+esc(m.source)+'</span>' : '')+'</div>';
-    }
 
     html += '<div class="dacts">'+
       '<button data-dact="wish" class="'+(w?'on':'')+'">'+(w?'♥ 찜한 목록':'♡ 찜하기')+'</button>'+
@@ -1337,7 +1277,7 @@ footer b{color:var(--quiet);font-weight:700}
       id: id, mine: true, kind: 'movie', title: title, orig: '', rank: 0,
       year: parseInt($('#ay').value, 10) || '', runtime: parseInt($('#ar').value, 10) || '',
       genres: [$('#ag').value], nf: $('#an').checked, watch: '',
-      synopsis: '', why: '', memo: $('#am').value.trim(), snu: false, snuNote: '',
+      synopsis: '', why: '', memo: $('#am').value.trim(), pick: false,
       cast: [], director: '', poster: '', ts: Date.now()
     };
     try { localStorage.setItem('movie.custom.'+id, JSON.stringify(rec)); } catch(e){}
