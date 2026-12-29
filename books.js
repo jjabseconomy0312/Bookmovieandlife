@@ -27190,7 +27190,7 @@ window.BOOKS = [
   "subfield": "수학",
   "tags": [],
   "pages": 0,
-  "cover": "",
+  "cover": "covers/bk-haeseok.jpg",
   "blurb": "대학 수학과의 해석학 입문 교재. 댓글은 ‘김김계 “해석개론”’으로 언급했다.",
   "why": "",
   "rank": null,
