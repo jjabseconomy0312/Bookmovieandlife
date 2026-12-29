@@ -35,6 +35,10 @@
   --blue:#3E55C6; --blue-bg:#E9EDFB;
   --tag-fun:#D07A22; --tag-box:#4C63D2; --tag-critic:#1E8E63; --tag-acting:#9A4BB5;
   --shadow:0 8px 28px rgb(0 0 0 / .14);
+  --seg-on:#FFFFFF; --seg-sh:0 1px 2px rgb(16 18 22 / .08), 0 4px 10px rgb(16 18 22 / .06);
+  --seg-fg:#545A63;
+  --nf:#E50914; --nf-fg:#FFFFFF;
+  --ott-bg:#E4E7EE; --ott-fg:#23272F;
   --r:20px; --r2:12px;
 }
 @media (prefers-color-scheme: dark){
@@ -51,6 +55,10 @@
     --blue:#93A6FF; --blue-bg:#18203A;
     --tag-fun:#E9A45F; --tag-box:#94A7FF; --tag-critic:#59D6A2; --tag-acting:#D09AE9;
     --shadow:0 8px 28px rgb(0 0 0 / .5);
+    --seg-on:#30343D; --seg-sh:0 1px 0 rgb(255 255 255 / .05);
+    --seg-fg:#C9CDD6;
+    --nf:#E50914; --nf-fg:#FFFFFF;
+    --ott-bg:rgb(255 255 255 / .13); --ott-fg:#F1F3F7;
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -76,15 +84,18 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .dot{width:3px;height:3px;border-radius:50%;background:var(--faint);display:inline-block;flex:0 0 auto}
 
 /* ── segmented tabs ─────────────────────── */
-.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:16px;background:var(--fill);border-radius:16px;padding:4px}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:16px;background:var(--fill);border-radius:20px;padding:4px}
 .seg button{
-  appearance:none;border:0;background:transparent;color:var(--quiet);
-  font-size:14px;font-weight:700;letter-spacing:-.3px;min-height:44px;border-radius:12px;padding:0 4px;
-  display:flex;align-items:center;justify-content:center;gap:5px;line-height:1.1;
-  transition:background .15s ease-out,color .15s ease-out,transform .12s ease-out;
+  appearance:none;border:0;background:transparent;color:var(--seg-fg);
+  min-height:56px;min-width:0;border-radius:16px;padding:6px 1px 5px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  font-size:11px;font-weight:700;letter-spacing:-.45px;line-height:1.15;white-space:nowrap;
+  transition:background .15s ease-out,color .15s ease-out,box-shadow .15s ease-out,transform .12s ease-out;
 }
-.seg button .n{font-size:11px;font-weight:700;opacity:.62;font-variant-numeric:tabular-nums}
-.seg button.on{background:var(--key);color:var(--on-key)}
+.seg button .ic{display:block;width:20px;height:20px;flex:0 0 auto}
+.seg button .lb{display:inline-flex;align-items:center;gap:3px;max-width:100%}
+.seg button .n{font-size:9.5px;font-weight:600;color:inherit;opacity:1;letter-spacing:0;font-variant-numeric:tabular-nums}
+.seg button.on{background:var(--seg-on);color:var(--text);box-shadow:var(--seg-sh)}
 .seg button:active{transform:scale(.97)}
 
 /* ── horizontal pill rows ───────────────── */
@@ -172,6 +183,10 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .b.me{background:var(--ebook-bg);color:var(--ebook)}
 .b.ma{background:var(--audio-bg);color:var(--audio)}
 .b.nf{background:var(--red-bg);color:var(--red)}
+.b.nfx{background:var(--nf);color:var(--nf-fg);font-weight:800;gap:4px;padding:5px 9px 5px 7px;letter-spacing:-.1px}
+.b.nfx .nfg{display:block;width:9px;height:12px;flex:0 0 auto}
+.b.ott{background:var(--ott-bg);color:var(--ott-fg);font-weight:700}
+.b.ott.more{padding:5px 7px;opacity:.78}
 .b.yt{background:var(--fill2);color:var(--text);font-weight:600}
 .b.non{background:transparent;color:var(--faint);font-weight:600;padding-left:0;padding-right:0}
 .b.mine{background:var(--gold-bg);color:var(--gold)}
@@ -341,10 +356,6 @@ footer b{color:var(--quiet);font-weight:700}
   pointer-events:none;transition:opacity .22s ease-out,transform .22s ease-out;z-index:60;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
-.seg{display:flex!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.seg::-webkit-scrollbar{display:none}
-.seg button{flex:1 0 auto;white-space:nowrap}
-
 .sinfo{background:var(--fill);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
 .sinfo .inforow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;font-size:13.5px;line-height:1.62;color:var(--text)}
 .sinfo .inforow b{color:var(--quiet);font-weight:700;font-size:12.5px;padding-top:1px}
@@ -389,7 +400,7 @@ footer b{color:var(--quiet);font-weight:700}
   <div class="list" id="list"></div>
 
   <footer>
-    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 기준입니다.
+    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 JustWatch KR·키노라이츠 교차 확인 기준입니다. 책 551권 밀리의서재 보유 여부는 2026-12-29 확인했습니다.
   </footer>
 </div>
 
@@ -442,22 +453,36 @@ footer b{color:var(--quiet);font-weight:700}
   var MILLIE = { counts: {ebook: META.ebook || 0, audio: META.audio || 0} };
   var MILLIE_ITEMS = {};
   BOOKS.forEach(function(b){ if (b.millie) MILLIE_ITEMS[b.id] = b.millie; });
+  var MILLIE_CHECKED = {};
+  (window.MILLIE_CHECKED || []).forEach(function(id){ MILLIE_CHECKED[id] = 1; });
 
   function millieOf(id){ return MILLIE_ITEMS[id] || null; }
   function millieHas(id, k){ var m = MILLIE_ITEMS[id]; return !!(m && m[k]); }
+  function millieKnown(id){ return !!(MILLIE_ITEMS[id] || MILLIE_CHECKED[id]); }
 
   var SEGS = [
     {k:'mv',      label:'영화'},
+    {k:'series',  label:'미드·영드'},
     {k:'book',    label:'책'},
-    {k:'culture', label:'전시·공연'},
-    {k:'series',  label:'📺 미드·영드'}
+    {k:'culture', label:'전시·공연'}
   ];
+  var SEG_ICONS = {
+    mv: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.3v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>',
+    series: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg>',
+    book: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.6C10.2 5.3 7.6 4.7 4.5 4.9v13c3.1-.2 5.7.4 7.5 1.7 1.8-1.3 4.4-1.9 7.5-1.7v-13c-3.1-.2-5.7.4-7.5 1.7z"/><path d="M12 6.6v13"/></svg>',
+    culture: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.3a2.2 2.2 0 0 0 0 4.4v1.3a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1.3a2.2 2.2 0 0 0 0-4.4z"/><path d="M14.6 6.5v11" stroke-dasharray="2 2.8"/></svg>',
+    learn: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18.2V6.4l9.5-2.1v11.3"/><circle cx="6.4" cy="18.2" r="2.6"/><circle cx="15.9" cy="15.6" r="2.6"/></svg>'
+  };
   var MOVIE_COLLS = [
     {k:'all',    label:'전체'},
+    {k:'nf',     label:'넷플릭스'},
+    {k:'tving',  label:'티빙'},
+    {k:'disney', label:'디즈니+'},
+    {k:'watcha', label:'왓챠'},
+    {k:'wavve',  label:'웨이브'},
     {k:'rec',    label:'화제의 추천작'},
     {k:'yt',     label:'유튜브 화제작'},
-    {k:'taste',  label:'취향 맞춤'},
-    {k:'nf',     label:'넷플릭스만'}
+    {k:'taste',  label:'취향 맞춤'}
   ];
   var CULTURE_CHIPS = [
     {k:'all',     label:'전체'},
@@ -500,10 +525,55 @@ footer b{color:var(--quiet);font-weight:700}
   ];
   var TASTE = ['스릴러','법정','정치','금융','미스터리'];
 
+  /* ---------- OTT 요약 ---------- */
+  var OTT_ORDER = ['넷플릭스','쿠팡플레이','티빙','디즈니+','왓챠','웨이브','프라임비디오','Apple TV'];
+  var NF_GLYPH = '<svg class="nfg" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 15V1h3.2l7.6 10V1H15v14h-3.1l-7.7-10v10z"/></svg>';
+  function ottList(m){
+    var raw = m.kind === 'series' ? (m.ott || '') : (m.watch || '');
+    var out = [];
+    if (raw && raw.indexOf('국내 정액제') !== 0){
+      raw.split(' · ').forEach(function(t){
+        t = t.trim();
+        if (!t || t.indexOf('대여') === 0 || /^국내 정액제/.test(t)) return;
+        if (out.indexOf(t) < 0) out.push(t);
+      });
+    }
+    if (m.kind !== 'series' && m.nf === true && out.indexOf('넷플릭스') < 0) out.unshift('넷플릭스');
+    return out;
+  }
+  function ottHas(m, name){ return ottList(m).indexOf(name) > -1; }
+  function ottSorted(m){
+    return ottList(m).slice().sort(function(a, b){
+      var ia = OTT_ORDER.indexOf(a), ib = OTT_ORDER.indexOf(b);
+      if (ia < 0) ia = 99; if (ib < 0) ib = 99;
+      return ia - ib;
+    });
+  }
+  function ottBadges(m, maxOther){
+    var l = ottSorted(m);
+    if (!l.length) return '';
+    var out = '';
+    var others = l.filter(function(x){ return x !== '넷플릭스'; });
+    if (l.indexOf('넷플릭스') > -1) out += '<span class="b nfx">'+NF_GLYPH+'넷플릭스</span>';
+    if (maxOther && others.length > maxOther){
+      others.slice(0, maxOther).forEach(function(x){ out += '<span class="b ott">'+esc(x)+'</span>'; });
+      out += '<span class="b ott more">+'+(others.length-maxOther)+'</span>';
+    } else {
+      others.forEach(function(x){ out += '<span class="b ott">'+esc(x)+'</span>'; });
+    }
+    return out;
+  }
+
   /* ---------- 미드·영드 ---------- */
   function findSeries(id){ return SERIES.filter(function(x){ return x.id === id; })[0]; }
   var SERIES_COLLS = [
     {k:'all',     label:'전체'},
+    {k:'sub',     label:'구독 가능 전체'},
+    {k:'nf',      label:'넷플릭스'},
+    {k:'coupang', label:'쿠팡플레이'},
+    {k:'watcha',  label:'왓챠'},
+    {k:'prime',   label:'프라임비디오'},
+    {k:'tving',   label:'티빙'},
     {k:'us',      label:'미드'},
     {k:'uk',      label:'영드'},
     {k:'body',    label:'원문 25선'},
@@ -514,7 +584,7 @@ footer b{color:var(--quiet);font-weight:700}
     var w = flag('wish', m.kind, m.id), d = doneFlag(m);
     var badges = '<span class="b yt">'+esc(m.country)+'</span>';
     (m.genres||[]).slice(0,2).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
-    badges += m.ott ? '<span class="b nf">OTT 있음</span>' : '<span class="b non">OTT 확인 필요</span>';
+    badges += ottBadges(m) || '<span class="b non">OTT 확인 필요</span>';
     var meta = [m.network, m.seasons, m.year ? m.year+'년~' : '', m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
     var orig = (m.orig && m.orig!==m.title) ? '<span class="orig">('+esc(m.orig)+')</span>' : '';
     return '<article class="card" data-id="'+esc(m.id)+'" data-kind="series">'+
@@ -537,7 +607,7 @@ footer b{color:var(--quiet);font-weight:700}
     var w = flag('wish', m.kind, id), d = doneFlag(m);
     var badges = '<span class="b yt">'+esc(m.country)+'</span>';
     (m.genres||[]).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
-    badges += m.ott ? '<span class="b nf">OTT 제공</span>' : '<span class="b non">OTT 확인 필요</span>';
+    badges += ottBadges(m) || '<span class="b non">OTT 확인 필요</span>';
     var meta = [m.year ? m.year+'년~' : '', m.seasons, m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
     var rows = '';
     rows += '<div class="inforow"><b>국가</b><span>'+esc(m.country)+'</span></div>';
@@ -638,10 +708,20 @@ footer b{color:var(--quiet);font-weight:700}
       if (coll === 'yt')    return items.filter(function(x){ return x.yt; });
       if (coll === 'rec')   return items.filter(function(x){ return x.pick; });
       if (coll === 'taste') return items.filter(function(x){ return (x.genres||[]).some(function(t){ return TASTE.indexOf(t) > -1; }); });
-      if (coll === 'nf')    return items.filter(function(x){ return x.nf; });
+      if (coll === 'nf')      return items.filter(function(x){ return ottHas(x, '넷플릭스'); });
+      if (coll === 'tving')   return items.filter(function(x){ return ottHas(x, '티빙'); });
+      if (coll === 'disney')  return items.filter(function(x){ return ottHas(x, '디즈니+'); });
+      if (coll === 'watcha')  return items.filter(function(x){ return ottHas(x, '왓챠'); });
+      if (coll === 'wavve')   return items.filter(function(x){ return ottHas(x, '웨이브'); });
     } else if (seg === 'culture'){
       return items;
     } else if (seg === 'series'){
+      if (coll === 'sub')     return items.filter(function(x){ return ottList(x).length > 0; });
+      if (coll === 'nf')      return items.filter(function(x){ return ottHas(x, '넷플릭스'); });
+      if (coll === 'coupang') return items.filter(function(x){ return ottHas(x, '쿠팡플레이'); });
+      if (coll === 'watcha')  return items.filter(function(x){ return ottHas(x, '왓챠'); });
+      if (coll === 'prime')   return items.filter(function(x){ return ottHas(x, '프라임비디오'); });
+      if (coll === 'tving')   return items.filter(function(x){ return ottHas(x, '티빙'); });
       if (coll === 'us')      return items.filter(function(x){ return (x.country||'').indexOf('미드') > -1; });
       if (coll === 'uk')      return items.filter(function(x){ return (x.country||'').indexOf('영드') > -1; });
       if (coll === 'body')    return items.filter(function(x){ return (x.src||'').indexOf('본문') === 0; });
@@ -712,7 +792,7 @@ footer b{color:var(--quiet);font-weight:700}
             m.summary, m.prep, m.era, m.based, m.guide, m.memo, m.why, m.synopsis, m.plot,
             m.venue, m.cat, m.place, m.detail, m.tips, (m.aliases||[]).join(' '),
             (m.cast||[]).map(function(c){return (c.name||'')+' '+(c.role||'')+' '+(typeof c==='string'?c:'');}).join(' '),
-            (m.genres||[]).join(' '), m.year, m.country, m.network, m.seasons, m.fun, m.src].join(' ').toLowerCase();
+            (m.genres||[]).join(' '), m.year, m.country, m.network, m.seasons, m.fun, m.src, m.ott, m.watch].join(' ').toLowerCase();
   }
   function filtered(){
     var items = collItems(S.seg, S.coll);
@@ -851,7 +931,10 @@ footer b{color:var(--quiet);font-weight:700}
       badges += millieBadges(m.id);
     } else {
       badges += tagBadges(m, 2);
-      badges += nfBadge(m);
+      var ob = ottBadges(m, 2);
+      if (ob) badges += ob;
+      else if ((m.watch || '').trim()) badges += '<span class="b non">구독 없음</span>';
+      else if (m.nf === false) badges += '<span class="b non">OTT 미확인</span>';
       if (m.yt) badges += '<span class="b yt">유튜브 화제</span>';
     }
     var meta;
@@ -1000,12 +1083,14 @@ footer b{color:var(--quiet);font-weight:700}
     } else if (S.seg === 'series'){
       var sus = SERIES.filter(function(x){ return (x.country||'').indexOf('미드') > -1; }).length;
       var suk = SERIES.filter(function(x){ return (x.country||'').indexOf('영드') > -1; }).length;
-      var sott = SERIES.filter(function(x){ return !!x.ott; }).length;
+      var sott = SERIES.filter(function(x){ return ottList(x).length > 0; }).length;
+      var snf = SERIES.filter(function(x){ return ottHas(x, '넷플릭스'); }).length;
+      var scop = SERIES.filter(function(x){ return ottHas(x, '쿠팡플레이'); }).length;
       $('#statMv').innerHTML = '미드·영드 <b>'+SERIES.length+'</b>편';
-      $('#statNf').innerHTML = '미드 <b>'+sus+'</b>편';
-      $('#statBk').innerHTML = '영드 <b>'+suk+'</b>편';
-      $('#statMillie').innerHTML = 'OTT 확인 <b>'+sott+'</b>편';
-      $('#hsub').textContent = '미드·영드 '+SERIES.length+'편 · 원문 25선과 댓글 추천작';
+      $('#statNf').innerHTML = '넷플릭스 <b>'+snf+'</b>편';
+      $('#statBk').innerHTML = '쿠팡플레이 <b>'+scop+'</b>편';
+      $('#statMillie').innerHTML = 'OTT 가능 <b>'+sott+'</b>편';
+      $('#hsub').textContent = '미드·영드 '+SERIES.length+'편 · OTT로 볼 수 있는 '+sott+'편 · 원문 25선과 댓글 추천작';
     } else {
       $('#statMv').innerHTML = '영화 <b>'+movies.length+'</b>편';
       $('#statNf').innerHTML = '넷플릭스 <b>'+nf+'</b>편';
@@ -1018,8 +1103,8 @@ footer b{color:var(--quiet);font-weight:700}
   /* ---------- 목록 렌더 ---------- */
   function renderSeg(){
     segEl.innerHTML = SEGS.map(function(s){
-      var n = segItems(s.k).length;
-      return '<button class="'+(S.seg===s.k?'on':'')+'" data-seg="'+s.k+'">'+s.label+'<span class="n">'+n+'</span></button>';
+      var n = '<span class="n">'+segItems(s.k).length+'</span>';
+      return '<button type="button" class="'+(S.seg===s.k?'on':'')+'" data-seg="'+s.k+'"'+(S.seg===s.k?' aria-current="page"':'')+'>'+(SEG_ICONS[s.k]||'')+'<span class="lb">'+s.label+n+'</span></button>';
     }).join('');
   }
   function renderColls(){
@@ -1061,7 +1146,16 @@ footer b{color:var(--quiet);font-weight:700}
       if (S.coll === 'growth') return '성장·번아웃 추천';
       return '인기 추천 순';
     }
-    if (S.seg === 'series') return '원문 25선 → 댓글 추천 순';
+    if (S.seg === 'series') {
+      if (S.coll === 'sub') return 'OTT 구독 가능';
+      if (S.coll === 'nf') return '넷플릭스 제공';
+      if (S.coll === 'coupang') return '쿠팡플레이 제공';
+      return '원문 25선 → 댓글 추천 순';
+    }
+    if (S.seg === 'mv') {
+      var mc = MOVIE_COLLS.filter(function(c){ return c.k === S.coll; })[0];
+      if (mc && S.coll !== 'all') return mc.label;
+    }
     return '추천 순서';
   }
 
@@ -1170,7 +1264,7 @@ footer b{color:var(--quiet);font-weight:700}
     var html = '<div class="sec"><div class="milliebox"><h4>밀리의서재</h4><div class="mchips">';
     if (e) html += '<span class="mchip me">전자책 있음</span>';
     if (a) html += '<span class="mchip ma">오디오북 있음</span>';
-    if (!e && !a) html += m.millie ? '<span class="mchip none">아직 없음</span>' : '<span class="mchip none">보유 여부 미확인</span>';
+    if (!e && !a) html += millieKnown(m.id) ? '<span class="mchip none">아직 없음</span>' : '<span class="mchip none">보유 여부 미확인</span>';
     html += '</div><div class="mlinks">';
     if (e) {
       var eh = mm.eId ? 'https://www.millie.co.kr/v3/book/detail/' + encodeURIComponent(mm.eId)
@@ -1202,7 +1296,7 @@ footer b{color:var(--quiet);font-weight:700}
       badges += millieBadges(m.id);
     } else {
       badges += tagBadges(m);
-      badges += nfBadge(m);
+      badges += ottBadges(m);
       if (m.yt) badges += '<span class="b yt">유튜브 화제</span>';
       (m.genres||[]).slice(0,4).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
     }
@@ -1322,12 +1416,13 @@ footer b{color:var(--quiet);font-weight:700}
       }).join('');
       if (cast) html += '<div class="sec"><h4>배우 · 연기 포인트</h4><div class="cast">'+cast+'</div></div>';
 
-      html += '<div class="sec"><h4>어디서 볼 수 있나 (한국)</h4><p class="muted">'+
-        (m.nf === true ? '<b style="color:var(--red)">넷플릭스</b>' :
-         m.nf === false ? '<b>넷플릭스 없음</b>' : '<b>넷플릭스 여부 미확인</b>')+
-        (m.watch ? ' · '+esc(m.watch) : '')+'</p>'+
+      var olig = ottSorted(m);
+      html += '<div class="sec"><h4>어디서 볼 수 있나 (한국)</h4>'+
+        (olig.length ? '<div class="badges" style="margin-top:0">'+ottBadges(m)+'</div>' :
+          '<p class="muted">'+((m.watch || '').trim() ? '<b>구독 정액제 없음</b>' : '<b>OTT 정보 미확인</b>')+'</p>')+
+        (m.watch ? '<p class="muted" style="margin-top:6px">'+esc(m.watch)+'</p>' : '')+
         '<span class="src">'+(m.mine ? '직접 추가한 작품' :
-          (m.nf === null || m.nf === undefined ? '넷플릭스·OTT 제공 여부는 아직 등록되지 않았어요.' : '제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
+          (m.nf === null || m.nf === undefined ? '넷플릭스·OTT 제공 여부는 아직 등록되지 않았어요.' : '2026-12-21 확인 · JustWatch KR 기준 · 제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
       if (m.yt || m.sns){
         html += '<div class="sec"><h4>리뷰 · 해설 더 보기</h4>'+
           '<a class="ytbtn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(m.title+' 영화 리뷰')+'">유튜브에서 〈'+esc(m.title)+'〉 리뷰·해설 찾기</a>'+

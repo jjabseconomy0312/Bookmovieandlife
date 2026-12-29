@@ -1,5 +1,6 @@
 window.BOOK_FIELDS = ["전체", "소설·문학", "인문·철학", "사회·정치·역사", "경제·경영", "과학·교양", "에세이·자기계발"];
-window.MILLIE_META = {"ebook": 203, "audio": 84};
+window.MILLIE_META = {"updatedAt": "2026-12-29T13:41:56+09:00", "checked": 551, "ebook": 225, "audio": 92};
+window.MILLIE_CHECKED = ["snb-1","snb-2","snb-9","snb-11","snb-14","snb-16","snb-17","snb-24","snb-26","snb-34","snb-38","snb-39","snb-41","snb-47","snb-50","snb-51","snb-53","snb-54","snb-57","snb-59","snb-60","snb-62","snb-64","snb-65","snb-66","snb-68","snb-74","snb-76","snb-77","snb-78","snb-79","snb-82","snb-83","snb-87","snb-91","snb-94","snb-95","snb-103","snb-104","snb-110","snb-111","snb-113","snb-114","snb-115","snb-116","snb-117","snb-119","snb-120","snb-122","snb-123","snb-124","snb-125","snb-129","snb-130","b-chaesik","snb-135","snb-136","snb-139","snb-143","snb-144","snb-145","snb-147","snb-150","snb-152","snb-153","snb-155","snb-156","snb-157","snb-159","snb-160","snb-161","snb-162","snb-164","snb-166","snb-168","snb-169","snb-170","snb-171","snb-172","snb-173","snb-174","snb-176","snb-177","snb-179","snb-180","snb-182","snb-183","snb-184","snb-187","snb-190","snb-191","snb-194","snb-196","snb-197","snb-198","snb-199","snb-200","snb-203","snb-204","snb-207","snb-208","snb-211","snb-213","snb-215","snb-216","snb-217","snb-219","snb-220","snb-222","snb-223","snb-225","snb-227","snb-228","snb-229","snb-230","snb-235","snb-236","snb-237","snb-238","snb-239","snb-240","snb-241","snb-242","snb-244","snb-245","snb-246","snb-248","snb-249","snb-250","snb-251","snb-252","snb-253","snb-254","snb-256","snb-257","snb-258","snb-259","snb-260","snb-262","snb-264","snb-265","snb-267","snb-269","snb-270","snb-271","snb-273","snb-274","snb-275","snb-276","snb-277","snb-278","snb-279","snb-280","snb-281","b-sonyeo","snb-284","snb-286","snb-287","snb-289","snb-290","snb-291","snb-293","snb-294","snb-295","snb-300","snb-302","snb-303","snb-306","snb-307","snb-308","snb-310","snb-314","snb-315","snb-316","snb-317","snb-318","snb-319","snb-321","snb-322","snb-325","snb-326","snb-327","snb-329","snb-330","snb-331","snb-332","snb-335","snb-336","snb-337","snb-342","snb-343","snb-344","snb-345","snb-346","snb-348","snb-350","snb-352","snb-353","snb-355","snb-357","snb-361","snb-362","snb-363","snb-364","snb-365","snb-368","snb-370","snb-372","snb-373","snb-377","snb-378","snb-379","snb-380","snb-381","snb-383","snb-384","snb-385","snb-386","snb-388","snb-389","snb-390","snb-394","snb-395","snb-396","snb-397","snb-398","snb-399","snb-402","snb-403","snb-405","snb-406","snb-407","snb-408","snb-409","snb-410","snb-413","snb-416","snb-417","snb-418","snb-420","snb-421","snb-422","snb-423","snb-424","snb-426","snb-429","snb-430","snb-431","snb-432","snb-434","snb-435","snb-436","snb-437","snb-438","snb-439","snb-440","snb-445","snb-446","snb-448","snb-449","snb-450","b-jeongui","snb-g1","clb-2","snb-x459","clb-4","clb-1","clb-3","clb-7","clb-17","clb-8","snb-x460","snb-x457","b-minjujuui","snb-x461","clb-6","clb-109","clb-9","clb-12","snb-x456","snb-x455","snb-x458","bk-miracle","bk-mujingihang","bk-ridiculouslove","bk-samgukjeontugi","bk-flowers","bk-poop","bk-politicalorder","bk-heaven","bk-10kg","bk-moneylove","bk-tdd","bk-pragmatic","bk-trial","bk-porno","bk-mathstat","bk-calmbright","bk-linalg","bk-fma","bk-lunheng","bk-lifelesson","bk-losslesson","bk-womantwenty","bk-mohohan","bk-mathjeongseok","bk-kimjiyoung","bk-philosopherwolf","bk-loveend","bk-haeseok","bk-betternever","bk-hume","bk-whyhard","bk-3dayshappy","bk-suicide","bk-worldneighbors","bk-hope","bk-rightit","bk-snowpath","bk-completetruth","bk-ordinaryfuture"];
 window.BOOKS = [
  {
   "id": "snb-1",
@@ -25887,7 +25888,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "7ec5ee11e5694fbe"
+  }
  },
  {
   "id": "bk-unsugoodday",
@@ -25917,7 +25922,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "7ee4946bdabf4d23",
+   "a": 1,
+   "aId": "55cf2bb0b5214501"
+  }
  },
  {
   "id": "bk-miracle",
@@ -26007,7 +26018,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "cb2b9106d2384fd1",
+   "a": 1,
+   "aId": "438d9fcad8d540e2"
+  }
  },
  {
   "id": "bk-warrenbuffett",
@@ -26037,7 +26054,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "87a57cd0e86746a3"
+  }
  },
  {
   "id": "bk-artofloving",
@@ -26067,7 +26088,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "eb878ff9c91b416a",
+   "a": 1,
+   "aId": "89ac2db745a2402d"
+  }
  },
  {
   "id": "bk-ridiculouslove",
@@ -26187,7 +26214,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "d1d9f48b817d42ba",
+   "a": 1,
+   "aId": "941f039c04d9428c"
+  }
  },
  {
   "id": "bk-poop",
@@ -26277,7 +26310,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "fc58f7f16c4a4a0d"
+  }
  },
  {
   "id": "bk-heaven",
@@ -26367,7 +26404,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "fa4dc245073341ea"
+  }
  },
  {
   "id": "bk-studyaswork",
@@ -26397,7 +26438,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "2e74713c3a54441a",
+   "a": 1,
+   "aId": "47aded534d3740d4"
+  }
  },
  {
   "id": "bk-whale",
@@ -26427,7 +26474,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "aa0c3af9dc984e05",
+   "a": 1,
+   "aId": "c68632f783e94b3f"
+  }
  },
  {
   "id": "bk-moneylove",
@@ -26547,7 +26600,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "189628de5b644085"
+  }
  },
  {
   "id": "bk-trial",
@@ -26637,7 +26694,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "cb7fa3b9c6164a4b"
+  }
  },
  {
   "id": "bk-mathstat",
@@ -26697,7 +26758,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "cc8af9756348487a"
+  }
  },
  {
   "id": "bk-calmbright",
@@ -26757,7 +26822,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "11cc0683f74c4665",
+   "a": 1,
+   "aId": "4bec964be00e4917"
+  }
  },
  {
   "id": "bk-linalg",
@@ -26967,7 +27038,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "3e558f9ca5754726"
+  }
  },
  {
   "id": "bk-mohohan",
@@ -27057,7 +27132,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "9ea9250c247e4966"
+  }
  },
  {
   "id": "bk-kimjiyoung",
@@ -27177,7 +27256,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "fd1344c481424e7c"
+  }
  },
  {
   "id": "bk-haeseok",
@@ -27267,7 +27350,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "d9becfe9c1d94dac"
+  }
  },
  {
   "id": "bk-richdad",
@@ -27297,7 +27384,13 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "ed9aba76ac324b7f",
+   "a": 1,
+   "aId": "48a6f4dde04b4261"
+  }
  },
  {
   "id": "bk-hume",
@@ -27477,7 +27570,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "af2f721424fc4956"
+  }
  },
  {
   "id": "bk-hope",
@@ -27657,7 +27754,11 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "553b6ce816df4b00"
+  }
  },
  {
   "id": "bk-parentingmyth",
@@ -27687,6 +27788,10 @@ window.BOOKS = [
   "points": [],
   "otherWorks": "",
   "questions": [],
-  "meaning": ""
+  "meaning": "",
+  "millie": {
+   "e": 1,
+   "eId": "f6d7191ea8ee4106"
+  }
  }
 ];
