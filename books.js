@@ -2990,7 +2990,7 @@ window.BOOKS = [
   "guide": "힘으로 밀어붙이는 삶이 지겹게 느껴질 때. 한 장씩 천천히 읽기.",
   "millie": {
    "e": 1,
-   "eId": "92fc6ab07f3a4ae2",
+   "eId": "bc8c4ebf46cc47ab",
    "a": 1,
    "aId": "f4c406b02e0b4563"
   },
@@ -5241,7 +5241,7 @@ window.BOOKS = [
   "guide": "대작을 완독하고 싶은 사람. 분량이 크니 1부와 마지막 부분을 먼저 읽기도 한다.",
   "millie": {
    "e": 1,
-   "eId": "ff153f8c48df4b00",
+   "eId": "7dced8156a0641be",
    "a": 1,
    "aId": "a7868ca94f4f4ca1"
   },
@@ -5788,7 +5788,7 @@ window.BOOKS = [
   "guide": "톨스토이의 후기 사유를 알고 싶은 사람.",
   "millie": {
    "e": 1,
-   "eId": "f1668ff23fe2461e"
+   "eId": "af1dc56b58f54881"
   },
   "spec": [
    "장르 — 사회·도덕소설",
@@ -7056,7 +7056,7 @@ window.BOOKS = [
   "guide": "국제 뉴스의 배경을 지도로 이해하고 싶은 사람.",
   "millie": {
    "e": 1,
-   "eId": "521f8c9f778a4f8f"
+   "eId": "530a0892eb8c4a2d"
   },
   "spec": [
    "장르 — 지정학·국제정치",
@@ -23370,7 +23370,7 @@ window.BOOKS = [
   "guide": "풍자 문학의 고전을 읽고 싶은 사람.",
   "millie": {
    "e": 1,
-   "eId": "a1cb6ac03b5c4240",
+   "eId": "d963a404cf01440c",
    "a": 1,
    "aId": "92b4d05a7ee4490f"
   },
