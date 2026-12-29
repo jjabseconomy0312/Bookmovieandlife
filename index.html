@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>영화 · 책 · 전시·공연 — 추천 목록</title>
-<meta name="description" content="재미·몰입으로 고른 영화 137편, 책 490권, 전시·공연 21곳을 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
+<meta name="description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳을 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
 <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영화 · 책 · 전시·공연">
 <meta property="og:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta property="og:description" content="재미·몰입으로 고른 영화 137편, 책 490권, 전시·공연 21곳. 표지·포스터와 밀리의서재 보유 여부까지 한 화면에서.">
+<meta property="og:description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳. 표지·포스터와 밀리의서재 보유 여부까지 한 화면에서.">
 <meta property="og:url" content="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta name="twitter:description" content="재미·몰입으로 고른 영화 137편, 책 490권, 전시·공연 21곳.">
+<meta name="twitter:description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳.">
 <meta name="twitter:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <style>
 :root{
@@ -340,6 +340,14 @@ footer b{color:var(--quiet);font-weight:700}
   background:var(--key);color:var(--on-key);font-size:13px;font-weight:600;padding:11px 17px;border-radius:999px;opacity:0;
   pointer-events:none;transition:opacity .22s ease-out,transform .22s ease-out;z-index:60;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+
+.seg{display:flex!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:1 0 auto;white-space:nowrap}
+
+.sinfo{background:var(--fill);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
+.sinfo .inforow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;font-size:13.5px;line-height:1.62;color:var(--text)}
+.sinfo .inforow b{color:var(--quiet);font-weight:700;font-size:12.5px;padding-top:1px}
 </style>
 </head>
 <body>
@@ -381,7 +389,7 @@ footer b{color:var(--quiet);font-weight:700}
   <div class="list" id="list"></div>
 
   <footer>
-    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요.
+    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 기준입니다.
   </footer>
 </div>
 
@@ -420,12 +428,14 @@ footer b{color:var(--quiet);font-weight:700}
 <script src="movies.js"></script>
 <script src="culture.js"></script>
 <script src="books.js"></script>
+<script src="series.js"></script>
 <script>
 (function(){
   var MOVIES = (window.MOVIES || []).map(function(m){ m.kind = 'movie'; return m; });
   var BOOKS  = (window.BOOKS  || []).map(function(b){ b.kind = 'book'; return b; });
   var BOOK_FIELDS = window.BOOK_FIELDS || ['전체'];
   var CULTURE = (window.CULTURE || []).map(function(c){ c.kind = 'culture'; return c; });
+  var SERIES = (window.SERIES || []).map(function(c){ c.kind = 'series'; return c; });
 
   /* ---------- 밀리의서재 보유 현황 ---------- */
   var META = window.MILLIE_META || {};
@@ -439,7 +449,8 @@ footer b{color:var(--quiet);font-weight:700}
   var SEGS = [
     {k:'mv',      label:'영화'},
     {k:'book',    label:'책'},
-    {k:'culture', label:'전시·공연'}
+    {k:'culture', label:'전시·공연'},
+    {k:'series',  label:'📺 미드·영드'}
   ];
   var MOVIE_COLLS = [
     {k:'all',    label:'전체'},
@@ -471,7 +482,8 @@ footer b{color:var(--quiet);font-weight:700}
   var LIB_TYPES = [
     {k:'all',   label:'전체'},
     {k:'movie', label:'영화'},
-    {k:'book',  label:'책'}
+    {k:'book',  label:'책'},
+    {k:'series', label:'미드·영드'}
   ];
   var MOVIE_GENRE_GROUPS = [
     {k:'스릴러·미스터리', from:['스릴러','미스터리','액션']},
@@ -487,6 +499,72 @@ footer b{color:var(--quiet);font-weight:700}
     {k:'acting', label:'연기'}
   ];
   var TASTE = ['스릴러','법정','정치','금융','미스터리'];
+
+  /* ---------- 미드·영드 ---------- */
+  function findSeries(id){ return SERIES.filter(function(x){ return x.id === id; })[0]; }
+  var SERIES_COLLS = [
+    {k:'all',     label:'전체'},
+    {k:'us',      label:'미드'},
+    {k:'uk',      label:'영드'},
+    {k:'body',    label:'원문 25선'},
+    {k:'comment', label:'댓글 추천'}
+  ];
+  var SERIES_GENRES = (function(){ var out=[], seen={}; SERIES.forEach(function(s){ (s.genres||[]).forEach(function(g){ if(!seen[g]){ seen[g]=1; out.push(g); } }); }); return out; })();
+  function seriesCard(m){
+    var w = flag('wish', m.kind, m.id), d = doneFlag(m);
+    var badges = '<span class="b yt">'+esc(m.country)+'</span>';
+    (m.genres||[]).slice(0,2).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
+    badges += m.ott ? '<span class="b nf">OTT 있음</span>' : '<span class="b non">OTT 확인 필요</span>';
+    var meta = [m.network, m.seasons, m.year ? m.year+'년~' : '', m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
+    var orig = (m.orig && m.orig!==m.title) ? '<span class="orig">('+esc(m.orig)+')</span>' : '';
+    return '<article class="card" data-id="'+esc(m.id)+'" data-kind="series">'+
+      thumb(m)+
+      '<div class="body">'+
+        '<div class="kick"><b class="rk'+(m.rank<=3?' r'+m.rank:'')+'">'+m.rank+'위</b><i class="sep"></i><span>'+esc(m.src)+'</span></div>'+
+        '<h3 class="ttl">'+esc(m.title)+orig+'</h3>'+
+        (meta ? '<div class="meta">'+esc(meta)+'</div>' : '')+
+        (badges ? '<div class="badges">'+badges+'</div>' : '')+
+      '</div>'+
+      '<div class="actions">'+
+        '<button class="act wish'+(w?' on':'')+'" data-act="wish" data-id="'+esc(m.id)+'" data-kind="series">'+(w?'♥ 찜함':'♡ 찜')+'</button>'+
+        '<button class="act watch'+(d?' on':'')+'" data-act="done" data-id="'+esc(m.id)+'" data-kind="series">'+(d?'✓ ':'')+'시청 완료</button>'+
+        '<button class="act detail" data-act="detail" data-id="'+esc(m.id)+'" data-kind="series">상세 보기</button>'+
+      '</div>'+
+    '</article>';
+  }
+  function openSeriesDetail(id){
+    var m = findSeries(id); if (!m) return;
+    var w = flag('wish', m.kind, id), d = doneFlag(m);
+    var badges = '<span class="b yt">'+esc(m.country)+'</span>';
+    (m.genres||[]).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
+    badges += m.ott ? '<span class="b nf">OTT 제공</span>' : '<span class="b non">OTT 확인 필요</span>';
+    var meta = [m.year ? m.year+'년~' : '', m.seasons, m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
+    var rows = '';
+    rows += '<div class="inforow"><b>국가</b><span>'+esc(m.country)+'</span></div>';
+    rows += '<div class="inforow"><b>방영</b><span>'+esc(m.network||'')+' · '+(m.year||'')+'년~ · '+esc(m.seasons||'')+'</span></div>';
+    rows += '<div class="inforow"><b>장르</b><span>'+esc((m.genres||[]).join(' · '))+'</span></div>';
+    if (m.runtime) rows += '<div class="inforow"><b>러닝타임</b><span>회당 약 '+m.runtime+'분</span></div>';
+    rows += '<div class="inforow"><b>시청 OTT</b><span>'+(m.ott ? esc(m.ott) : '확인 필요')+'</span></div>';
+    var html = '<div class="dhead">'+thumb(m, 92, 138)+
+      '<div class="dh"><h2>'+esc(m.title)+'</h2>'+
+        ((m.orig && m.orig!==m.title) ? '<div class="o">'+esc(m.orig)+'</div>' : '')+
+        '<div class="dmeta">'+esc(meta)+'</div>'+
+        (m.network ? '<div class="dmeta">'+esc(m.network)+'</div>' : '')+
+        '<div class="badges">'+badges+'</div>'+
+      '</div></div>';
+    html += '<div class="sec"><div class="infobox sinfo">'+rows+'</div><span class="src">'+esc(m.ottNote||'')+'</span></div>';
+    if (m.synopsis) html += '<div class="sec"><h4>줄거리</h4><p>'+esc(m.synopsis)+'</p></div>';
+    if (m.fun) html += '<div class="sec"><div class="goldbox"><h4>왜 꿀잼인가</h4><p>'+esc(m.fun)+'</p></div></div>';
+    html += '<div class="sec"><h4>추천 맥락</h4><p class="muted" style="font-size:12px">'+esc(m.src)+'</p>'+
+      '<span class="src">「사람들이 잘 모르는 꿀잼 미드/영드 추천 25선」(2019) 본문 25선과 댓글 추천작을 정리했습니다.</span></div>';
+    html += '<div class="dacts">'+
+      '<button data-dact="wish" class="'+(w?'on':'')+'">'+(w?'♥ 찜한 목록':'♡ 찜하기')+'</button>'+
+      '<button data-dact="done" class="'+(d?'on w':'')+'">'+(d?'✓ 시청 완료':'시청 완료')+'</button>'+
+      '</div>';
+    var db = $('#detailBody');
+    db.innerHTML = html; db.dataset.id = id; db.dataset.kind = 'series';
+    show(dsheet);
+  }
   var PAGE = 30;
 
   var S = {
@@ -496,7 +574,7 @@ footer b{color:var(--quiet);font-weight:700}
     q:    sessionStorage.getItem('app.q')    || '',
     limit: PAGE
   };
-  if (['mv','book','culture'].indexOf(S.seg) < 0) S.seg = 'mv';
+  if (['mv','book','culture','series'].indexOf(S.seg) < 0) S.seg = 'mv';
 
   var $ = function(s){ return document.querySelector(s); };
   var listEl = $('#list'), segEl = $('#seg'), collsEl = $('#colls'), chipsEl = $('#chips'), qEl = $('#q');
@@ -518,7 +596,7 @@ footer b{color:var(--quiet);font-weight:700}
     out.sort(function(a,b){ return (b.ts||0)-(a.ts||0); });
     return out;
   }
-  function allItems(){ return customMovies().concat(MOVIES).concat(BOOKS); }
+  function allItems(){ return customMovies().concat(MOVIES).concat(SERIES).concat(BOOKS); }
   function itemsOf(kind){ return allItems().filter(function(m){ return m.kind === kind; }); }
 
   function prefix(kind){ return kind === 'book' ? 'book' : 'movie'; }
@@ -544,6 +622,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (seg === 'mv') return itemsOf('movie');
     if (seg === 'book') return itemsOf('book');
     if (seg === 'culture') return CULTURE.slice();
+    if (seg === 'series') return SERIES.slice();
     return allItems().filter(function(x){ return flag('wish',x.kind,x.id) || doneFlag(x); });
   }
   function inMovieGroup(x, groupKey){
@@ -562,6 +641,11 @@ footer b{color:var(--quiet);font-weight:700}
       if (coll === 'nf')    return items.filter(function(x){ return x.nf; });
     } else if (seg === 'culture'){
       return items;
+    } else if (seg === 'series'){
+      if (coll === 'us')      return items.filter(function(x){ return (x.country||'').indexOf('미드') > -1; });
+      if (coll === 'uk')      return items.filter(function(x){ return (x.country||'').indexOf('영드') > -1; });
+      if (coll === 'body')    return items.filter(function(x){ return (x.src||'').indexOf('본문') === 0; });
+      if (coll === 'comment') return items.filter(function(x){ return (x.src||'').indexOf('본문') !== 0; });
     } else if (seg === 'book'){
       if (coll === 'top')     return items.filter(function(x){ return !!x.rank; });
       if (coll === 'classic') return items.filter(function(x){ return !!x.isClassic; });
@@ -582,6 +666,7 @@ footer b{color:var(--quiet);font-weight:700}
       return items.filter(function(x){ return inMovieGroup(x, chip); });
     }
     if (seg === 'book') return items.filter(function(x){ return x.field === chip; });
+    if (seg === 'series') return items.filter(function(x){ return (x.genres||[]).indexOf(chip) > -1; });
     if (seg === 'culture'){
       if (chip === 'all' || chip === '전체') return items;
       if (chip === 'art')     return items.filter(function(x){ return x.type === 'art'; });
@@ -597,6 +682,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (seg === 'mv') return MOVIE_COLLS;
     if (seg === 'book') return BOOK_COLLS;
     if (seg === 'culture') return cultureColls();
+    if (seg === 'series') return SERIES_COLLS;
     return LIB_COLLS;
   }
   function chipsFor(seg){
@@ -604,6 +690,7 @@ footer b{color:var(--quiet);font-weight:700}
       .concat(MOVIE_GENRE_GROUPS.map(function(g){ return g.k; }));
     if (seg === 'book') return BOOK_FIELDS;
     if (seg === 'culture') return CULTURE_CHIPS.map(function(c){ return c.k; });
+    if (seg === 'series') return ['전체'].concat(SERIES_GENRES);
     return LIB_TYPES.map(function(t){ return t.k; });
   }
   function chipLabel(seg, c){
@@ -625,7 +712,7 @@ footer b{color:var(--quiet);font-weight:700}
             m.summary, m.prep, m.era, m.based, m.guide, m.memo, m.why, m.synopsis, m.plot,
             m.venue, m.cat, m.place, m.detail, m.tips, (m.aliases||[]).join(' '),
             (m.cast||[]).map(function(c){return (c.name||'')+' '+(c.role||'')+' '+(typeof c==='string'?c:'');}).join(' '),
-            (m.genres||[]).join(' '), m.year].join(' ').toLowerCase();
+            (m.genres||[]).join(' '), m.year, m.country, m.network, m.seasons, m.fun, m.src].join(' ').toLowerCase();
   }
   function filtered(){
     var items = collItems(S.seg, S.coll);
@@ -752,7 +839,7 @@ footer b{color:var(--quiet);font-weight:700}
       if (m.year) out.push('<span>'+m.year+'년</span>');
       if (m.runtime) out.push('<span>'+m.runtime+'분</span>');
     }
-    if (S.seg === 'lib') out.push('<span>'+(m.kind==='book'?'책':'영화')+'</span>');
+    if (S.seg === 'lib') out.push('<span>'+(m.kind==='book'?'책':(m.kind==='series'?'미드·영드':'영화'))+'</span>');
     return out.join('<i class="sep"></i>');
   }
   function card(m, idx){
@@ -910,6 +997,15 @@ footer b{color:var(--quiet);font-weight:700}
       $('#statBk').innerHTML = '무료 <b>'+frees+'</b>';
       $('#statMillie').innerHTML = '주목 <b>'+hot+'</b>';
       $('#hsub').textContent = '전시 '+arts+'개 · 공연 '+perfs+'편 · 서울에서 지금 보고 즐길 것';
+    } else if (S.seg === 'series'){
+      var sus = SERIES.filter(function(x){ return (x.country||'').indexOf('미드') > -1; }).length;
+      var suk = SERIES.filter(function(x){ return (x.country||'').indexOf('영드') > -1; }).length;
+      var sott = SERIES.filter(function(x){ return !!x.ott; }).length;
+      $('#statMv').innerHTML = '미드·영드 <b>'+SERIES.length+'</b>편';
+      $('#statNf').innerHTML = '미드 <b>'+sus+'</b>편';
+      $('#statBk').innerHTML = '영드 <b>'+suk+'</b>편';
+      $('#statMillie').innerHTML = 'OTT 확인 <b>'+sott+'</b>편';
+      $('#hsub').textContent = '미드·영드 '+SERIES.length+'편 · 원문 25선과 댓글 추천작';
     } else {
       $('#statMv').innerHTML = '영화 <b>'+movies.length+'</b>편';
       $('#statNf').innerHTML = '넷플릭스 <b>'+nf+'</b>편';
@@ -947,6 +1043,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (S.seg === 'book' && S.coll === 'ma') return ['밀리 오디오북이 있는 책이 없어요','다른 목록을 골라 보세요.'];
     if (S.seg === 'book') return ['조건에 맞는 책이 없어요','검색어나 분야를 바꿔 보세요.'];
     if (S.seg === 'culture') return ['조건에 맞는 전시·공연이 없어요','검색어나 필터를 바꿔 보세요.'];
+    if (S.seg === 'series') return ['조건에 맞는 미드·영드가 없어요','검색어나 필터를 바꿔 보세요.'];
     return ['조건에 맞는 항목이 없어요','검색어나 필터를 바꿔 보세요.'];
   }
   function sortNote(){
@@ -964,6 +1061,7 @@ footer b{color:var(--quiet);font-weight:700}
       if (S.coll === 'growth') return '성장·번아웃 추천';
       return '인기 추천 순';
     }
+    if (S.seg === 'series') return '원문 25선 → 댓글 추천 순';
     return '추천 순서';
   }
 
@@ -981,20 +1079,20 @@ footer b{color:var(--quiet);font-weight:700}
     var paged = !S.q.trim() && items.length > S.limit;
     var shown = paged ? items.slice(0, S.limit) : items;
 
-    var unit = S.seg === 'mv' ? '편' : (S.seg === 'book' ? '권' : '개');
+    var unit = (S.seg === 'mv' || S.seg === 'series') ? '편' : (S.seg === 'book' ? '권' : '개');
     $('#count').textContent = paged
       ? shown.length + ' / ' + items.length + unit
       : items.length + unit;
     $('#sortNote').textContent = sortNote();
     $('#addOpen').hidden = S.seg !== 'mv';
-    qEl.placeholder = S.seg === 'book' ? '책·저자·분야 검색...' : (S.seg === 'mv' ? '작품·배우·감독 검색...' : '전시·공연·미술관 검색...');
+    qEl.placeholder = S.seg === 'book' ? '책·저자·분야 검색...' : (S.seg === 'mv' ? '작품·배우·감독 검색...' : (S.seg === 'series' ? '미드·영드·배우·감독 검색...' : '전시·공연·미술관 검색...'));
 
     if (!items.length){
       var msg = emptyMsg();
       listEl.innerHTML = '<div class="empty"><b>'+msg[0]+'</b>'+msg[1]+'</div>';
       return;
     }
-    var html = shown.map(function(m){ return m.kind === 'culture' ? cultureCard(m) : card(m); }).join('');
+    var html = shown.map(function(m){ return m.kind === 'culture' ? cultureCard(m) : (m.kind === 'series' ? seriesCard(m) : card(m)); }).join('');
     if (paged){
       html += '<button class="morebtn" data-more="1">더 보기 (+'+Math.min(PAGE, items.length - shown.length)+unit+')'+
               '<span>'+shown.length+' / '+items.length+'</span></button>';
@@ -1072,7 +1170,7 @@ footer b{color:var(--quiet);font-weight:700}
     var html = '<div class="sec"><div class="milliebox"><h4>밀리의서재</h4><div class="mchips">';
     if (e) html += '<span class="mchip me">전자책 있음</span>';
     if (a) html += '<span class="mchip ma">오디오북 있음</span>';
-    if (!e && !a) html += '<span class="mchip none">아직 없음</span>';
+    if (!e && !a) html += m.millie ? '<span class="mchip none">아직 없음</span>' : '<span class="mchip none">보유 여부 미확인</span>';
     html += '</div><div class="mlinks">';
     if (e) {
       var eh = mm.eId ? 'https://www.millie.co.kr/v3/book/detail/' + encodeURIComponent(mm.eId)
@@ -1092,6 +1190,7 @@ footer b{color:var(--quiet);font-weight:700}
   }
 
   function openDetail(kind, id){
+    if (kind === 'series'){ openSeriesDetail(id); return; }
     var m = findItem(kind, id); if (!m) return;
     var isBook = kind === 'book';
     var w = flag('wish', kind, id), d = doneFlag(m);

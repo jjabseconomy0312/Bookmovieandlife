@@ -8815,5 +8815,12126 @@ window.MOVIES = [
   "poster": "",
   "pick": false,
   "yt": false
+ },
+ {
+  "id": "killbill",
+  "rank": 138,
+  "title": "킬 빌: 1부",
+  "orig": "Kill Bill: Vol. 1",
+  "year": 2003,
+  "runtime": 111,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "어느 한적한 오후, 행복한 결혼식을 앞둔 더 브라이드와 그녀의 신랑, 그리고 모든 하객들이 의문의 조직에 의해 처참하게 살해당한다. 그로부터 5년 후, 코마상태의 더 브라이드는 죽음 직전까지 갔다가 어렵게 깨어난다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Uma Thurman",
+    "role": "The Bride",
+    "note": ""
+   },
+   {
+    "name": "Lucy Liu",
+    "role": "O-Ren Ishii",
+    "note": ""
+   },
+   {
+    "name": "Vivica A. Fox",
+    "role": "Vernita Green",
+    "note": ""
+   },
+   {
+    "name": "Daryl Hannah",
+    "role": "Elle Driver",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/killbill.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그리고 피로 얼룩진 과거가 그녀의 뇌리에 스치면서 서서히 복수의 리스트를 작성하기 시작한다. 그녀는 전세계적으로 악명높은 살인조직 데들리 바이퍼의 일원이었고, 조직의 보스인 빌을 포함한 5명의 일원이 새로운 삶을 앞둔 그녀를 처참하게 무너뜨렸음이 밝혀지자, 그녀는 텍사스, 멕시코, 일본을 방문하며 가장 잔인한 복수를 실행하게 되는데...",
+  "yt": false,
+  "aliases": [
+   "킬빌"
+  ],
+  "pick": true
+ },
+ {
+  "id": "django",
+  "rank": 139,
+  "title": "장고: 분노의 추적자",
+  "orig": "Django Unchained",
+  "year": 2012,
+  "runtime": 165,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "wsn"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "흑인 노예 장고는 착한 사마리아인 같은 독일인 현금사냥꾼 닥터 킹의 도움을 받아 멋진 말을 타고 미국 평원을 달리며 헤어진 아내 브룸힐다를 찾아다니는 총잡이 낭만주의자로 변신한다. 그는 브룸힐다가 미시시피에서 가장 악독한 농장 캔디랜드의 노예로 일하고 있다",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jamie Foxx",
+    "role": "Django Freeman",
+    "note": ""
+   },
+   {
+    "name": "Christoph Waltz",
+    "role": "Dr. King Schultz",
+    "note": ""
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Calvin J. Candie",
+    "note": ""
+   },
+   {
+    "name": "Kerry Washington",
+    "role": "Broomhilda von Shaft",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/django.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 소식을 듣고 농장주 캔디를 찾아간다. 아내를 구해야 하는 분노의 로맨티스트 장고, 그를 돕는 정의의 바운티 헌터 닥터 킹, 그리고 그들의 표적이 된 욕망의 마스터 캔디. 복수의 사슬이 풀리면, 세 남자의 피도 눈물도 없는 대결이 시작된다.",
+  "yt": false,
+  "aliases": [
+   "장고"
+  ],
+  "pick": true
+ },
+ {
+  "id": "nocountry",
+  "rank": 140,
+  "title": "노인을 위한 나라는 없다",
+  "orig": "No Country for Old Men",
+  "year": 2007,
+  "runtime": 122,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러",
+   "wsn"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "사막 한 가운데서 사냥을 즐기던 모스는 총격전이 벌어진 듯 출혈이 낭자한 사건 현장을 발견한다. 모스는 물 한 모금을 갈구하는 단 한명의 생존자를 외면한 채 떠나다가 우연히 200만 달러가 들어있는 가방을 발견한다.",
+  "why": "글쓴이가 본 작품으로 언급했고, 댓글에서도 “쿠엔틴 타란티노꺼에서는 킬빌, 재밌었구요 펄프픽션은 별로,, 조디악 세븐 파이트클럽 다 재밌고 봤고 와이드 아이즈셧은 이게멍미…”(추천 4)로 이어졌다.",
+  "cast": [
+   {
+    "name": "Javier Bardem",
+    "role": "Anton Chigurh",
+    "note": ""
+   },
+   {
+    "name": "Tommy Lee Jones",
+    "role": "Ed Tom Bell",
+    "note": ""
+   },
+   {
+    "name": "Josh Brolin",
+    "role": "Llewelyn Moss",
+    "note": ""
+   },
+   {
+    "name": "Woody Harrelson",
+    "role": "Carson Wells",
+    "note": ""
+   }
+  ],
+  "director": "Ethan Coen",
+  "poster": "posters/nocountry.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "횡재를 했지만 물을 달라는 요구를 거절한 게 내심 꺼림칙했던 모스는 새벽녘에 현장을 다시 방문하게 되고, 때마침 마주친 경찰에게 쫓기는 신세가 되고 만다. 여기에 200만 달러가 든 가방을 찾는 살인마 안톤 시거와 보안관 벨이 끼어들면서 이야기는 혼돈과 폭력의 결말로 치달아 간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "zodiac",
+  "rank": 141,
+  "title": "조디악",
+  "orig": "Zodiac",
+  "year": 2007,
+  "runtime": 157,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠",
+  "synopsis": "1969년 샌프란시스코의 신문사에 살인범 조디악의 편지와 암호문이 도착하고, 이를 싣지 않으면 다시 살인하겠다는 협박이 뒤따른다. 사건 기자 폴 에이버리와 형사 데이브 토스키는 범행과 제보를 대조하며 모습을 드러내지 않는 범인을 추적한다.",
+  "why": "글쓴이가 본 작품으로 언급했고, 댓글에서도 “조디악, 세븐, 파이트 클럽을 재밌게 보셨다면 같은 감독 작품인 <소셜 네트워크> 추천합니다 ㅎㅎ 톰 크루즈를 좋아하신다면 매…”(추천 21)로 이어졌다.",
+  "cast": [
+   {
+    "name": "Jake Gyllenhaal",
+    "role": "Robert Graysmith",
+    "note": ""
+   },
+   {
+    "name": "Mark Ruffalo",
+    "role": "David Toschi",
+    "note": ""
+   },
+   {
+    "name": "Anthony Edwards",
+    "role": "William Armstrong",
+    "note": ""
+   },
+   {
+    "name": "Robert Downey Jr.",
+    "role": "Paul Avery",
+    "note": ""
+   }
+  ],
+  "director": "David Fincher",
+  "poster": "posters/zodiac.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "같은 신문사의 만평가 로버트 그레이스미스도 암호문에 관심을 품지만, 전문 수사관이 아닌 그의 추리는 대수롭지 않게 취급된다. 살인이 이어지고 범인의 도발이 대담해질수록 각 지역 경찰이 가진 증거와 증언은 서로 쉽게 맞아떨어지지 않는다. 시간이 흘러 수사에 지친 이들이 물러나도 그레이스미스는 자료를 모으고 관계자들을 찾아다니며 의문을 놓지 않는다. 끝내 얼굴을 확인해야 한다는 집념은 어느새 그의 일과 가족의 시간까지 바꾸어 놓는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "collateral",
+  "rank": 142,
+  "title": "콜래트럴",
+  "orig": "Collateral",
+  "year": 2004,
+  "runtime": 120,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "로스앤젤레스의 야간 택시 운전사 맥스는 언젠가 리무진 회사를 차리겠다는 꿈을 품고 매일 익숙한 거리를 달린다. 어느 밤 말끔한 차림의 승객 빈센트가 여러 약속 장소를 돌고 공항까지 가는 조건으로 거액을 제안한다.",
+  "why": "글쓴이가 본 작품으로 언급했고, 댓글에서도 “조디악, 세븐, 파이트 클럽을 재밌게 보셨다면 같은 감독 작품인 <소셜 네트워크> 추천합니다 ㅎㅎ 톰 크루즈를 좋아하신다면 매…”(추천 21)로 이어졌다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Vincent",
+    "note": ""
+   },
+   {
+    "name": "Jamie Foxx",
+    "role": "Max Durocher",
+    "note": ""
+   },
+   {
+    "name": "Jada Pinkett Smith",
+    "role": "Annie Farrell",
+    "note": ""
+   },
+   {
+    "name": "Mark Ruffalo",
+    "role": "Det. Ray Fanning",
+    "note": ""
+   }
+  ],
+  "director": "Michael Mann",
+  "poster": "posters/collateral.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "쉽게 돈을 벌 기회라고 여겼던 맥스는 첫 목적지에서 시체가 차 위로 떨어지는 순간 끔찍한 진실을 알게 된다. 빈센트는 하룻밤에 여러 표적을 처리해야 하는 청부살인자이며, 맥스에게 시체를 숨기고 계속 운전하라고 강요한다. 도움을 청하거나 도망치려는 시도는 번번이 막히고, 살인 현장을 잇는 택시는 경찰과 범죄조직의 시선까지 끌어들인다. 평생 미뤄온 꿈처럼 위기마저 지나가기를 기다릴 수 없게 된 맥스는, 다음 목적지를 지시하는 승객 곁에서 살아남을 틈을 찾는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "eyeswide",
+  "rank": 143,
+  "title": "아이즈 와이드 셧",
+  "orig": "Eyes Wide Shut",
+  "year": 1999,
+  "runtime": 160,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "뉴욕의 크리스마스, 성공한 의사 빌 하퍼드와 그의 아름다운 아내 앨리스는 빌의 친구 지글러가 여는 크리스마스 파티에 참석한다. 파티에서 두 사람은 각각 이성으로부터 강한 성적 유혹을 받는다. 그 다음날 앨리스는 빌에게 숨겨왔던 비밀을 털어 놓는다.",
+  "why": "글쓴이가 본 작품으로 언급했고, 댓글에서도 “쿠엔틴 타란티노꺼에서는 킬빌, 재밌었구요 펄프픽션은 별로,, 조디악 세븐 파이트클럽 다 재밌고 봤고 와이드 아이즈셧은 이게멍미…”(추천 4)로 이어졌다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Dr. William Harford",
+    "note": ""
+   },
+   {
+    "name": "Nicole Kidman",
+    "role": "Alice Harford",
+    "note": ""
+   },
+   {
+    "name": "Sydney Pollack",
+    "role": "Victor Ziegler",
+    "note": ""
+   },
+   {
+    "name": "Marie Richardson",
+    "role": "Marion",
+    "note": ""
+   }
+  ],
+  "director": "Stanley Kubrick",
+  "poster": "posters/eyeswide.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "여름 휴가 때 우연히 마주친 한 해군 장교의 매력에 반해 그에게 강한 충동을 느껴 그와 하루밤만 보낼 수 있다면 남편과 딸 모두를 포기할 수 있을 것만 같다는 것이 그 내용이다. 평소에 아내를 정숙한 여자라 믿어 왔던 빌은 커다란 충격을 받는다. 그날 밤 환자의 부음 소식을 듣고 집을 나선 그는 앨리스가 장교와 정사를 나누는 환상에 시달린다. 얼마 후 빌은 대학 동창인 닉으로부터 부자들의 비밀 섹스 파티에 대한 이야기를 듣게 되고 닉의 반대를 무시한 채 파티장에 찾아간다. 그러나 빌의 위장 침입이 곧 밝혀지는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "vanillasky",
+  "rank": 144,
+  "title": "바닐라 스카이",
+  "orig": "Vanilla Sky",
+  "year": 2001,
+  "runtime": 136,
+  "genres": [
+   "fnt",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "fnt",
+   "스릴러",
+   "rma",
+   "SF"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "맨해튼의 출판사 상속인 데이비드 에임스는 번거로운 일은 남에게 맡겨도 원하는 삶을 즐길 수 있다고 믿는다. 생일 파티에서 절친한 친구가 데려온 소피아에게 마음을 빼앗긴 그는, 오랫동안 애매한 관계를 이어온 줄리가 보는 앞에서 소피아에게 다가간다. 다",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "David Aames",
+    "note": ""
+   },
+   {
+    "name": "Penélope Cruz",
+    "role": "Sofia Serrano",
+    "note": ""
+   },
+   {
+    "name": "Cameron Diaz",
+    "role": "Julie Gianni",
+    "note": ""
+   },
+   {
+    "name": "Kurt Russell",
+    "role": "Curtis McCabe",
+    "note": ""
+   }
+  ],
+  "director": "Cameron Crowe",
+  "poster": "posters/vanillasky.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "음 날 줄리가 모는 차에 올라탄 데이비드는 뜻밖의 사고로 얼굴을 크게 다치고, 가면을 써야 하는 생활에 익숙해지지 못한다. 친구와 소피아를 다시 만나도 예전처럼 사람들 앞에 서는 일이 쉽지 않다. 소피아의 마음이 가까워지면서 되찾을 수 있으리라 믿었던 일상에는, 자신이 겪은 일과 설명이 맞지 않는 순간이 하나씩 끼어든다. 그토록 돌아가고 싶었던 일상에 다시 가까워졌는데, 왜 데이비드에게는 자기 기억부터 낯설게 느껴지는가?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "meetjoeblack",
+  "rank": 145,
+  "title": "조 블랙의 사랑",
+  "orig": "Meet Joe Black",
+  "year": 1998,
+  "runtime": 178,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "65번째 생일을 앞둔 미디어 재벌 빌 패리시는 언제부터인가 자신에게만 들리는 정체 모를 목소리에 시달린다. 큰딸 앨리슨은 아버지를 위한 성대한 생일 파티를 준비하고, 내과 레지던트인 작은딸 수잔은 아버지의 오른팔 드루와 사귀고 있지만 빌은 딸이 진정으로 사랑에 빠지길…",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Brad Pitt",
+    "role": "Joe Black / Young Man in Coffee Shop",
+    "note": ""
+   },
+   {
+    "name": "Anthony Hopkins",
+    "role": "William Parrish",
+    "note": ""
+   },
+   {
+    "name": "Claire Forlani",
+    "role": "Susan Parrish",
+    "note": ""
+   },
+   {
+    "name": "Jake Weber",
+    "role": "Drew",
+    "note": ""
+   }
+  ],
+  "director": "Martin Brest",
+  "poster": "posters/meetjoeblack.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "65번째 생일을 앞둔 미디어 재벌 빌 패리시는 언제부터인가 자신에게만 들리는 정체 모를 목소리에 시달린다. 큰딸 앨리슨은 아버지를 위한 성대한 생일 파티를 준비하고, 내과 레지던트인 작은딸 수잔은 아버지의 오른팔 드루와 사귀고 있지만 빌은 딸이 진정으로 사랑에 빠지길 바란다. 그날 아침 수잔은 커피숍에서 만난 매력적인 청년과 짧지만 강렬한 대화를 나누고 이름도 묻지 못한 채 헤어진다. 그리고 그날 밤, 빌 앞에 그 청년의 모습을 한 죽음이 찾아온다. 인간의 삶이 궁금해진 죽음은 빌이 이 세상의 안내자가 되어 주는 동안만 그의 죽음을 미뤄 주겠다는 거래를 제안하고, 빌은 그를 '조 블랙'이라 소개하며 가족 곁에 머물게 한다. 땅콩버터 한 숟가락에도 감탄하는 조에게 수잔은 점점 끌리고, 조 역시 처음 느끼는 감정에 빠져든다. 한편 회사에서는 드루가 빌을 몰아내기 위한 음모를 꾸미기 시작한다.",
+  "yt": false,
+  "aliases": [
+   "조 블랙의 사랑"
+  ],
+  "pick": true
+ },
+ {
+  "id": "hitmansbodyguard",
+  "rank": 146,
+  "title": "킬러의 보디가드",
+  "orig": "The Hitman's Bodyguard",
+  "year": 2017,
+  "runtime": 111,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy",
+   "범죄",
+   "스릴러",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "티빙",
+  "synopsis": "경호원 마이클 브라이스는 의뢰인을 잃는 사건 이후 명성과 일거리를 함께 잃고 초라한 처지가 된다. 한편 헤이그에서 재판을 받는 벨라루스의 독재자 두코비치는 범죄를 증언할 사람들이 차례로 사라지면서 법의 심판을 피할 기회를 얻는다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Ryan Reynolds",
+    "role": "Michael Bryce",
+    "note": ""
+   },
+   {
+    "name": "Samuel L. Jackson",
+    "role": "Darius Kincaid",
+    "note": ""
+   },
+   {
+    "name": "Gary Oldman",
+    "role": "Vladislav Dukhovich",
+    "note": ""
+   },
+   {
+    "name": "Salma Hayek Pinault",
+    "role": "Sonia Kincaid",
+    "note": ""
+   }
+  ],
+  "director": "Patrick Hughes",
+  "poster": "posters/hitmansbodyguard.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "증언을 확보하려는 인터폴은 수감 중인 악명 높은 킬러 다리우스 킨케이드를 법정에 세우려 하고, 브라이스는 그의 안전을 맡게 된다. 사람을 지키는 데 익숙한 남자와 사람을 죽이며 살아온 남자는 상대의 방식부터 말투까지 사사건건 충돌한다. 하지만 증인을 없애려는 적들이 길을 막는 상황에서, 서로를 못마땅해하는 두 사람에게도 함께 움직이는 것 외에는 선택지가 없다. 브라이스는 제멋대로 구는 의뢰인을 살아 있는 채로 법정까지 데려가야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "babydriver",
+  "rank": 147,
+  "title": "베이비 드라이버",
+  "orig": "Baby Driver",
+  "year": 2017,
+  "runtime": 113,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "뮤지컬",
+   "스릴러",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "어린 시절 사고 뒤 귀의 이상 때문에 음악을 듣는 베이비는 놀라운 운전 실력으로 강도들의 탈출을 책임진다. 범죄를 설계하는 박사에게 약점이 잡혀 위험한 일을 이어 가지만, 얽힌 관계를 끝내고 평범하게 살 날을 기다리고 있다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Ansel Elgort",
+    "role": "Baby",
+    "note": ""
+   },
+   {
+    "name": "Kevin Spacey",
+    "role": "Doc",
+    "note": ""
+   },
+   {
+    "name": "Lily James",
+    "role": "Debora",
+    "note": ""
+   },
+   {
+    "name": "Jon Hamm",
+    "role": "Buddy",
+    "note": ""
+   }
+  ],
+  "director": "Edgar Wright",
+  "poster": "posters/babydriver.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "자주 찾는 식당에서 일하는 데보라를 만나 마음을 나누면서, 음악과 자동차밖에 없던 일상에는 함께 떠나고 싶은 사람이 생긴다. 그러나 마지막이라고 생각했던 일이 끝나도 박사는 그를 놓아주지 않고, 베이비는 배츠와 버디, 달링이 합류한 새로운 범행에 끌려간다. 예측하기 어려운 동료들의 행동과 커지는 폭력은 그가 지키고 싶은 사람의 삶까지 위협하기 시작한다. 언제나 완벽한 탈출로를 골랐던 베이비는 이제 범죄에서 벗어날 단 한 번의 길을 찾아야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "fastfurious",
+  "rank": 148,
+  "title": "분노의 질주",
+  "orig": "The Fast and the Furious",
+  "year": 2001,
+  "runtime": 106,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브",
+  "synopsis": "매일 밤 LA 뒷골목에서는 폭주족들이 스트리트 레이스를 펼친다. 경찰과 FBI는 스트리트 레이서들의 대부 도미니크를 최근 일어난 일련의 컨테이너 트럭 도난사고 용의자로 지목한다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Paul Walker",
+    "role": "Brian O'Conner",
+    "note": ""
+   },
+   {
+    "name": "Vin Diesel",
+    "role": "Dominic Toretto",
+    "note": ""
+   },
+   {
+    "name": "Michelle Rodriguez",
+    "role": "Letty Ortiz",
+    "note": ""
+   },
+   {
+    "name": "Jordana Brewster",
+    "role": "Mia Toretto",
+    "note": ""
+   }
+  ],
+  "director": "Rob Cohen",
+  "poster": "posters/fastfurious.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 폭주족으로 위장해 무리에 잠입한 사복경찰 브라이언은 도리어 스트리트 레이스에 매료된다. 게다가 그는 도미니크의 여동생 미아와 사랑에 빠진다. 그가 또다른 폭주족 조니 일당을 의심하는 사이 마지막으로 트레일러 약탈을 계획하던 도미닉은 산탄총으로 무장한 트레일러 운전사와 힘겨운 싸움을 벌이게 되고 그 와중에 동료인 빈스가 위급한 상황에 빠지게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "blade2049",
+  "rank": 149,
+  "title": "블레이드 러너 2049",
+  "orig": "Blade Runner 2049",
+  "year": 2017,
+  "runtime": 164,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "인간과 리플리컨트가 혼재된 2049년. 인간의 통제를 벗어난 리플리컨트를 쫓는 블레이드 러너 K는 임무 수행 도중 약 30년 전 여자 리플리컨트의 유골을 발견하고 충격적으로 출산의 흔적까지 찾아낸다. 리플리컨트가 출산까지 가능하다",
+  "why": "댓글에서 “시카리오1 만든 드니 빌뇌브 감독 작품 추천합니다. 뭐 영화 몇개 만들지도 않아서.. 블레이드러너 2049 탐크루즈 좋아하시면…”(추천 11)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ryan Gosling",
+    "role": "'K'",
+    "note": ""
+   },
+   {
+    "name": "Harrison Ford",
+    "role": "Rick Deckard",
+    "note": ""
+   },
+   {
+    "name": "Ana de Armas",
+    "role": "Joi",
+    "note": ""
+   },
+   {
+    "name": "Dave Bautista",
+    "role": "Sapper Morton",
+    "note": ""
+   }
+  ],
+  "director": "Denis Villeneuve",
+  "poster": "posters/blade2049.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 사실이 알려지면사회에 큰 혼란이 야기되므로 이를 덮으려는 경찰 조직과, 그 비밀의 단서를 찾아내 더욱 완벽한 리플리컨트를 거느리고 세상을 장악하기 위해 K를 쫓는 니안더 월레스. 리플리컨트의 숨겨진 진실에 접근할수록 점차 정체성의 혼란을 겪게 되는 K는 과거 블레이드 러너였던 릭 데커드를 만나 전혀 상상치 못한 진실을 마주하게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "colorofmoney",
+  "rank": 150,
+  "title": "컬러 오브 머니",
+  "orig": "The Color of Money",
+  "year": 1986,
+  "runtime": 119,
+  "genres": [
+   "드라마",
+   "spt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "spt"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "당구 도박꾼인 에디 펠슨은 어느 날 작은 바에서 촉망되는 당구인 빈센트를 만난다. 에디는 마치 자신의 젊었을 적 모습을 보는 것 같아 그에게 당구 도박의 기술을 가르치기로 결심한다. 빈센트는 처음에 망설이지만 곧 에디를 따라 여자 친구 카르멘과 함께 그 곳을 떠난다.",
+  "why": "댓글에서 “시카리오1 만든 드니 빌뇌브 감독 작품 추천합니다. 뭐 영화 몇개 만들지도 않아서.. 블레이드러너 2049 탐크루즈 좋아하시면…”(추천 11)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Paul Newman",
+    "role": "Eddie Felson",
+    "note": ""
+   },
+   {
+    "name": "Tom Cruise",
+    "role": "Vincent Lauria",
+    "note": ""
+   },
+   {
+    "name": "Mary Elizabeth Mastrantonio",
+    "role": "Carmen",
+    "note": ""
+   },
+   {
+    "name": "Helen Shaver",
+    "role": "Janelle",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/colorofmoney.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이곳 저곳을 돌아다니면서 빈센트는 멋진 솜씨를 선보이지만, 마지막 순간에 쇼맨쉽이 발동해서 번번히 경기에서 지고 만다. 돈은 점점 줄어들고 에디와 빈센트는 다투기 시작하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "rounders",
+  "rank": 151,
+  "title": "라운더스",
+  "orig": "Rounders",
+  "year": 1998,
+  "runtime": 121,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "뛰어난 포커 실력을 지닌 법대생 마이크는 러시아계 도박사 테디에게 가진 돈을 모두 잃은 뒤 카드판을 떠나기로 한다. 여자친구 조와의 약속을 지키며 안정된 삶을 준비하던 그 앞에, 감옥에서 막 나온 친구 웜이 나타난다.",
+  "why": "댓글에서 “시카리오1 만든 드니 빌뇌브 감독 작품 추천합니다. 뭐 영화 몇개 만들지도 않아서.. 블레이드러너 2049 탐크루즈 좋아하시면…”(추천 11)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Matt Damon",
+    "role": "Mike McDermott",
+    "note": ""
+   },
+   {
+    "name": "Edward Norton",
+    "role": "Lester 'Worm' Murphy",
+    "note": ""
+   },
+   {
+    "name": "John Turturro",
+    "role": "Joey Knish",
+    "note": ""
+   },
+   {
+    "name": "Gretchen Mol",
+    "role": "Jo",
+    "note": ""
+   }
+  ],
+  "director": "John Dahl",
+  "poster": "posters/rounders.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "큰 도박빚을 안고 돌아온 웜은 위험한 사람들의 독촉을 받고 있으며, 친구를 외면하지 못한 마이크도 그 빚에 얽혀든다. 정해진 시간 안에 돈을 마련할 방법을 찾던 두 사람은 다시 뉴욕의 포커판을 돌며 손에 잡히는 기회를 노린다. 상대의 표정을 읽는 재능과 승부에 대한 열망이 되살아날수록 마이크는 조와의 미래, 웜과의 의리 사이에서 흔들린다. 실력으로 이길 수 있다는 믿음과 다시 모든 것을 잃을지 모른다는 두려움을 안고, 그는 다음 패가 놓일 자리에 앉는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "rainman",
+  "rank": 152,
+  "title": "레인 맨",
+  "orig": "Rain Man",
+  "year": 1988,
+  "runtime": 133,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "자동차 거래로 빚에 시달리던 찰리는 사이가 나빴던 아버지가 세상을 떠났다는 소식을 듣고 유산을 확인하러 간다. 그러나 거액의 재산은 자신이 아니라 존재조차 몰랐던 형 레이먼드를 위한 신탁에 남겨져 있어 찰리를 당혹스럽게 한다.",
+  "why": "댓글에서 “프라이멀 피어 강추 꼭 보세요. 에드워드 노튼, 리차드 기어 출현이구요. 레인맨도 보시구요. 더스틴 호프만, 탐 크루즈 출현…”(추천 8)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Dustin Hoffman",
+    "role": "Raymond Babbitt",
+    "note": ""
+   },
+   {
+    "name": "Tom Cruise",
+    "role": "Charlie Babbitt",
+    "note": ""
+   },
+   {
+    "name": "Valeria Golino",
+    "role": "Susanna",
+    "note": ""
+   },
+   {
+    "name": "Gerald R. Molen",
+    "role": "Dr. Bruner",
+    "note": ""
+   }
+  ],
+  "director": "Barry Levinson",
+  "poster": "posters/rainman.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시설에서 살아가는 형을 찾아간 그는 레이먼드가 자폐 특성과 뛰어난 기억력을 지녔으며 일정한 생활 습관을 지켜야 한다는 것을 알게 된다. 자신의 몫을 받아내려는 찰리는 형을 데리고 길을 나서지만 비행기 탑승을 거부하는 레이먼드 때문에 자동차 여행을 시작한다. 빨리 목적지에 도착하려는 동생과 낯선 변화가 버거운 형은 식사와 잠자리 같은 일에서도 번번이 부딪친다. 돈 때문에 시작된 동행 속에서 찰리는 서두르기만 해서는 알 수 없는 형의 세계와 마주한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "arrival",
+  "rank": 153,
+  "title": "컨택트",
+  "orig": "Arrival",
+  "year": 2016,
+  "runtime": 116,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "어느 날 전 세계 12개 지역에 외계 비행물체 셸이 동시다발로 출현한다. 450m에 달하는 거대 비행체가 가만히 서 있을 뿐 어떤 행동도 하지 않자 각국 정부는 각자의 방식으로 외계인과 접촉을 시작하지만, 완전히 다른 언어 체계 때문에 첫 단계부터 난항을 겪는다.",
+  "why": "댓글에서 “드니 빌뇌브 감독 저도 정말 좋아하는데.. 하나 더 추천하자면 컨택트, 원제는 Arrival입니다. 연출이 기가 막혀요”(추천 19)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Amy Adams",
+    "role": "Louise Banks",
+    "note": ""
+   },
+   {
+    "name": "Jeremy Renner",
+    "role": "Ian Donnelly",
+    "note": ""
+   },
+   {
+    "name": "Forest Whitaker",
+    "role": "Colonel Weber",
+    "note": ""
+   },
+   {
+    "name": "Michael Stuhlbarg",
+    "role": "Agent Halpern",
+    "note": ""
+   }
+  ],
+  "director": "Denis Villeneuve",
+  "poster": "posters/arrival.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "미국 정부의 요청을 받은 언어학자 루이스와 물리학자 이안은 말과 글이 통하지 않는 상황에서, 신체의 모든 기관과 감정을 이용해 미지의 생명체와 대화를 시도하고 서로의 문자를 배워나간다. 마침내 대화의 물꼬가 트이게 되지만 그때부터 루이스는 이해하기 어려운 환상을 연이어 보기 시작하는데...",
+  "yt": false,
+  "aliases": [
+   "컨택트"
+  ],
+  "pick": true
+ },
+ {
+  "id": "killbill2",
+  "rank": 154,
+  "title": "킬 빌: 2부",
+  "orig": "Kill Bill: Vol. 2",
+  "year": 2004,
+  "runtime": 136,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "악명높은 데들리 바이퍼의 최고 암살단원 더 브라이드는 임신 사실을 알고 태어날 아이를 위해 피묻은 과거를 청산하고자 한다. 동료들의 눈을 피해 평범한 남자와 결혼식을 올리려는 찰나, 다섯명의 데들리 바이퍼가 그녀를 찾아와 총알세례를 퍼부었다.",
+  "why": "댓글에서 “킬빌 2 봐야죠.”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Uma Thurman",
+    "role": "Beatrix Kiddo / The Bride / 'Black Mamba' / Mommy",
+    "note": ""
+   },
+   {
+    "name": "David Carradine",
+    "role": "Bill 'Snake Charmer'",
+    "note": ""
+   },
+   {
+    "name": "Daryl Hannah",
+    "role": "Elle Driver 'California Mountain Snake'",
+    "note": ""
+   },
+   {
+    "name": "Michael Madsen",
+    "role": "Budd 'Sidewinder'",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/killbill2.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "5년간의 혼수상태에서 깨어난 더 브라이드는 아이가 죽었다는 사실에 분노의 눈물을 흘리고 복수를 맹세한다. 버니타 그린과 오렌 이시이를 처치한 그녀에게 이제 버드와 엘, 그리고 최종목표인 빌 이렇게 셋이 남았다. 그런데 죽은 줄 알았던 자신의 딸이 살아있다는 소식을 접하게 되고...",
+  "yt": false,
+  "aliases": [
+   "킬빌 2"
+  ],
+  "pick": true
+ },
+ {
+  "id": "topgun",
+  "rank": 155,
+  "title": "탑건",
+  "orig": "Top Gun",
+  "year": 1986,
+  "runtime": 110,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "해군 최신예 전투기인 F-14기를 모는 젊은 조종사 매버릭 대위는 훌륭한 전투기 조종사였던 아버지를 둔 패기만만한 파일럿 청년. 솜씨가 거칠기로 소문난 그는 탑 건 훈련학교에 입학하면서 인생의 전환을 맞게 된다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Maverick",
+    "note": ""
+   },
+   {
+    "name": "Kelly McGillis",
+    "role": "Charlie",
+    "note": ""
+   },
+   {
+    "name": "Val Kilmer",
+    "role": "Ice",
+    "note": ""
+   },
+   {
+    "name": "Anthony Edwards",
+    "role": "Goose",
+    "note": ""
+   }
+  ],
+  "director": "Tony Scott",
+  "poster": "posters/topgun.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가장 큰 변화는 항공물리학을 강의하는 여교관 찰리와 사랑에 빠진 것. 하지만 매버릭이 조종하던 F-14 전투기가 비행 훈련 도중 그만 제트 기류에 빠지면서 엔진 고장을 일으키고, 이때 함께 탈출을 시도하던 구즈가 사망하는 사고가 발생하고 마는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "crimsontide",
+  "rank": 156,
+  "title": "크림슨 타이드",
+  "orig": "Crimson Tide",
+  "year": 1995,
+  "runtime": 116,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "스릴러",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "러시아의 강경파 반군이 핵미사일 기지를 장악하고 미국을 위협하자, 미 해군 잠수함 앨라배마호가 긴급 출항한다. 오랜 실전 경험을 지닌 램지 함장은 명령의 신속한 집행을 중시하지만, 새로 부임한 헌터 부함장은 상황을 검토한 뒤 판단하려 한다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Denzel Washington",
+    "role": "Lt. Commander Ronald 'Ron' Hunter",
+    "note": ""
+   },
+   {
+    "name": "Gene Hackman",
+    "role": "Captain Franklin 'Frank' Ramsey",
+    "note": ""
+   },
+   {
+    "name": "Matt Craven",
+    "role": "Lt. Roy Zimmer",
+    "note": ""
+   },
+   {
+    "name": "George Dzundza",
+    "role": "Chief of the Boat Cob",
+    "note": ""
+   }
+  ],
+  "director": "Tony Scott",
+  "poster": "posters/crimsontide.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "적 잠수함의 공격을 받는 가운데 핵미사일 발사 명령이 도착하고, 승조원들은 정해진 절차에 따라 전투를 준비한다. 그러나 곧이어 들어온 추가 통신이 중간에 끊기면서, 앞선 명령이 여전히 유효한지 확인할 수 없게 된다. 램지는 발사를 강행하려 하고 헌터는 후속 지시를 확인해야 한다며 맞서자, 좁은 함정 안의 지휘체계와 신뢰가 흔들린다. 바깥의 적을 상대하는 동시에 서로의 판단을 의심해야 하는 이들에게, 발사 시각은 계속 다가온다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "enemystate",
+  "rank": 157,
+  "title": "에너미 오브 스테이트",
+  "orig": "Enemy of the State",
+  "year": 1998,
+  "runtime": 132,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "워싱턴의 변호사 로버트 딘은 가족의 선물을 사러 나갔다가 대학 동창과 우연히 마주친 뒤 설명할 수 없는 불행에 휘말린다. 직장을 잃고 신용카드가 막히는가 하면, 사생활이 폭로되고 정체 모를 사람들이 그의 주변을 맴돌기 시작한다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Will Smith",
+    "role": "Robert Clayton Dean",
+    "note": ""
+   },
+   {
+    "name": "Gene Hackman",
+    "role": "Brill",
+    "note": ""
+   },
+   {
+    "name": "Jon Voight",
+    "role": "Reynolds",
+    "note": ""
+   },
+   {
+    "name": "Regina King",
+    "role": "Carla Dean",
+    "note": ""
+   }
+  ],
+  "director": "Tony Scott",
+  "poster": "posters/enemystate.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "딘이 모르는 사이 쇼핑백에 들어온 것은 국가안보국 고위 인사가 연루된 의원 살해 장면을 담은 영상이다. 사건을 덮으려는 이들은 위성과 감청 장비로 그의 움직임을 추적하며 사회적 신용과 가족의 믿음까지 무너뜨린다. 궁지에 몰린 딘은 감시망의 작동 방식을 아는 은둔자 브릴에게 도움을 구하지만, 그 역시 쉽게 정체를 밝히지 않는다. 자신을 지켜줄 것이라 믿었던 조직에 쫓기는 변호사는 일상에 숨어 있는 감시의 흔적부터 하나씩 찾아내야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "daysofthunder",
+  "rank": 158,
+  "title": "폭풍의 질주",
+  "orig": "Days of Thunder",
+  "year": 1990,
+  "runtime": 107,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "spt"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "팀은 은퇴한 유명한 레이서 해리를 설득해 데이토나 레이스에 팀을 결성하기로 한다. 이러한 이들 앞에 현역 최고의 레이서 로디의 기록을 능가하는 콜이 나타난다.",
+  "why": "댓글에서 “폭풍의 질주 오타났네요..ㅋㅋ”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Cole Trickle",
+    "note": ""
+   },
+   {
+    "name": "Robert Duvall",
+    "role": "Harry Hogge",
+    "note": ""
+   },
+   {
+    "name": "Nicole Kidman",
+    "role": "Dr. Claire Lewicki",
+    "note": ""
+   },
+   {
+    "name": "Randy Quaid",
+    "role": "Tim Dalander",
+    "note": ""
+   }
+  ],
+  "director": "Tony Scott",
+  "poster": "posters/daysofthunder.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 콜이 시간에 지나치게 신경을 써서 실력을 발휘하지 못하자 해리는 엄한 훈련을 실시, 그를 훌륭한 레이서로 키운다. 그런데, 사고로 중상을 입은 콜은 병원에서 아름다운 클레어를 만나 사랑에 빠진다. 로디와의 사고로 레이스에 대한 공포를 갖게 된 데다, 새로 팀에 합류한 팀과의 라이벌 관계로 괴로워하는 그를 보살펴 준 것도 클레어였다. 다시 일어선 콜은 해리가 조립한 새 차로 데이트너 레이스에 도전하고...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "trainingday",
+  "rank": 159,
+  "title": "트레이닝 데이",
+  "orig": "Training Day",
+  "year": 2001,
+  "runtime": 122,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "마약반에 새로 배치된 신참 경찰. LA 거리에서 잔뼈가 굵은 베테랑 형사 밑에서 하루 동안 집중 훈련을 받게 된다. 그러나 들뜬 마음도 잠시, 고참에 대한 존경심은 의심으로 바뀌고 마는데. 그는 추악한 진실을 마주할 수 있을까?",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Denzel Washington",
+    "role": "Alonzo",
+    "note": ""
+   },
+   {
+    "name": "Ethan Hawke",
+    "role": "Jake",
+    "note": ""
+   },
+   {
+    "name": "Scott Glenn",
+    "role": "Roger",
+    "note": ""
+   },
+   {
+    "name": "Tom Berenger",
+    "role": "Stan Gursky",
+    "note": ""
+   }
+  ],
+  "director": "Antoine Fuqua",
+  "poster": "posters/trainingday.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "gattaca",
+  "rank": 160,
+  "title": "가타카",
+  "orig": "Gattaca",
+  "year": 1997,
+  "runtime": 107,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "태어나는 순간 유전자로 능력과 수명을 평가받는 사회에서, 자연적으로 태어난 빈센트는 우주비행사의 꿈을 가졌지만 부적격자로 분류된다. 우주항공 회사 가타카에서 청소 일을 하던 그는 사고로 다리를 쓰지 못하게 된 우수한 유전자의 소유자 제롬을 소개받는다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ethan Hawke",
+    "role": "Vincent Freeman",
+    "note": ""
+   },
+   {
+    "name": "Uma Thurman",
+    "role": "Irene Cassini",
+    "note": ""
+   },
+   {
+    "name": "Jude Law",
+    "role": "Jerome Eugene Morrow",
+    "note": ""
+   },
+   {
+    "name": "Alan Arkin",
+    "role": "Detective Hugo",
+    "note": ""
+   }
+  ],
+  "director": "Andrew Niccol",
+  "poster": "posters/gattaca.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "제롬의 혈액과 소변을 빌리고 자신의 흔적을 철저히 지운 빈센트는 다른 사람의 이름으로 가타카의 선발 과정을 통과한다. 토성 탐사를 앞두고 동료 아이린과 가까워지지만, 회사에서 발생한 살인 사건이 그의 계획을 뒤흔든다. 현장에 남은 미세한 신체 흔적을 쫓는 수사가 시작되면서 매일 이어온 신분 위장이 더욱 위험해진다. 우주로 떠날 자격을 증명하려는 빈센트에게는 자신이 누구인지 드러낼 수 없다는 단 하나의 조건이 있다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ikiru",
+  "rank": 161,
+  "title": "이키루",
+  "orig": "生きる",
+  "year": 1952,
+  "runtime": 143,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "시민과 과장 와타나베 간지는 30년 동안 하루도 빠짐없이 서류에 도장만 찍으며 살아왔다. 그의 부서에는 웅덩이를 메워 아이들 놀이터를 만들어 달라는 주민들의 민원이 이 부서 저 부서로 떠넘겨지고 있지만, 누구도 책임지려 하지 않는다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Takashi Shimura",
+    "role": "Kanji Watanabe",
+    "note": ""
+   },
+   {
+    "name": "Haruo Tanaka",
+    "role": "Sakai",
+    "note": ""
+   },
+   {
+    "name": "Nobuo Kaneko",
+    "role": "Mitsuo, son of Kanji",
+    "note": ""
+   },
+   {
+    "name": "Bokuzen Hidari",
+    "role": "Ohara",
+    "note": ""
+   }
+  ],
+  "director": "Akira Kurosawa",
+  "poster": "posters/ikiru.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 병원에서 위암에 걸려 남은 시간이 길지 않다는 사실을 알게 된 그는 큰 충격에 빠진다. 하나뿐인 아들에게 마음을 털어놓으려 하지만, 아들 부부는 그의 퇴직금과 재산에만 관심을 둘 뿐이다. 홀로 남겨진 그는 술집과 환락가를 전전하며 잃어버린 시간을 되찾으려 하나 공허함만 깊어진다. 그러던 중 활기 넘치는 젊은 부하 직원 도요를 만나 지금껏 잊고 살았던 무언가를 떠올리기 시작한 그는, 남은 시간을 어떻게 살아가려 할까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "afterlife",
+  "rank": 162,
+  "title": "원더풀 라이프",
+  "orig": "ワンダフルライフ",
+  "year": 1998,
+  "runtime": 118,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "죽은 사람이라면 누구나 1주일간 머물러야 하는 저승과의 경계 지역 림보. 이곳의 면접관들은 매주 월요일마다 찾아오는 죽은 사람들에게 살아온 생애 중 가장 행복했던 한순간을 선택하라고 말한다.",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Arata Iura",
+    "role": "Takashi Mochizuki",
+    "note": ""
+   },
+   {
+    "name": "Erika Oda",
+    "role": "Shiori Satonaka",
+    "note": ""
+   },
+   {
+    "name": "Susumu Terajima",
+    "role": "Satoru Kawashima",
+    "note": ""
+   },
+   {
+    "name": "Takashi Naito",
+    "role": "Takuro Sugie",
+    "note": ""
+   }
+  ],
+  "director": "Hirokazu Kore-eda",
+  "poster": "posters/afterlife.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "면접관들은 그들이 선택한 기억을 영상에 담아 1주일 뒤 영원한 시간 속으로 사라질 때 마음속에 간직하고 떠날 수 있도록 도와준다. 만일 하나의 추억을 선택하지 못한 자는 계속해서 림보에 머물 수밖에 없다.  면접관들 중 첫사랑의 연인을 이승에 남겨두고 1945년 필리핀 해전에서 전사한 모치즈키도 그런 경우. 한편 후배 면접관 시오리는 그를 사랑하는데...",
+  "yt": false,
+  "aliases": [
+   "After Life"
+  ],
+  "pick": true
+ },
+ {
+  "id": "groundhog",
+  "rank": 163,
+  "title": "사랑의 블랙홀",
+  "orig": "Groundhog Day",
+  "year": 1993,
+  "runtime": 101,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "fnt",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "잘나가는 기상 캐스터 필 코너스는 매해 펑서토니에서 열리는 성촉절 취재를 위해 촬영을 나갔다가 이상한 경험을 하게된다. 취재를 건성으로 끝내고 돌아가려는데 기상 예보에도 없었던 폭설을 만나 발이 묶이게 되고, 다",
+  "why": "댓글에서 “토니 스콧 작품들 (리들리 스콧 동생) 탑건, 크림슨 타이드, 에너미 오브 스테이트, 폭풍의 질 등 덴젤 워싱턴 나오는 작품들…”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Bill Murray",
+    "role": "Phil",
+    "note": ""
+   },
+   {
+    "name": "Andie MacDowell",
+    "role": "Rita",
+    "note": ""
+   },
+   {
+    "name": "Chris Elliott",
+    "role": "Larry",
+    "note": ""
+   },
+   {
+    "name": "Stephen Tobolowsky",
+    "role": "Ned",
+    "note": ""
+   }
+  ],
+  "director": "Harold Ramis",
+  "poster": "posters/groundhog.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "음날 일어났더니 날짜가 하루 지난 것이 아닌 바로 어제의 그날, 그 장소였던 것이다. 어제와 똑같은 오늘이 반복되자 필 코너스는 매일 매일을 관찰하여 여자를 꼬시기도 하고, 금고 수송 차량을 털어 멋진차를 사기도 한다. 하지만 반복되는 나날들에 환멸을 느끼게 되고 결국 자살을 시도하지만 여전히 일어나면 바로 어제의 그 시간, 그 장소로 돌아간다. 그런 가운데 그는 함께 온 신임 프로듀서 리타의 착하고 순수한 마음을 알게되고, 그녀를 진심으로 사랑하게 된다. 매일 그녀의 생각과 행동들을 익히게 되고, 그녀의 마음을 얻으려하지만 하루만에 이루어지지 않는 사랑도 있는 법, 필 코너스는 언제까지 같은 시간 같은 장소에 묶여있게 될까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "titane",
+  "rank": 164,
+  "title": "티탄",
+  "orig": "Titane",
+  "year": 2021,
+  "runtime": 108,
+  "genres": [
+   "드라마",
+   "hrr"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hrr",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "어린 시절 교통사고로 두개골에 티타늄판을 넣은 알렉시아는 자동차 전시장에서 춤을 추며 다른 사람들과 거리를 둔 채 살아간다. 기이한 욕망과 충동에 이끌리던 그녀는 잔혹한 사건들을 일으킨 뒤 경찰의 추적을 피해 자신의 흔적을 지워야 한다.",
+  "why": "댓글에서 “줄리아 드쿠르노의 '티탄' 리처드 클레이터의 '보이후드'”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Vincent Lindon",
+    "role": "Vincent",
+    "note": ""
+   },
+   {
+    "name": "Agathe Rousselle",
+    "role": "Alexia / Adrien",
+    "note": ""
+   },
+   {
+    "name": "Garance Marillier",
+    "role": "Justine",
+    "note": ""
+   },
+   {
+    "name": "Laïs Salameh",
+    "role": "Rayane",
+    "note": ""
+   }
+  ],
+  "director": "Julia Ducournau",
+  "poster": "posters/titane.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "도망칠 곳을 찾던 알렉시아는 오래전에 실종된 소년의 얼굴을 보고, 몸과 외모를 바꾸어 그 아이인 척하기로 한다. 아들이 돌아오기만을 기다려 온 소방대장 뱅상은 수상한 침묵과 낯선 모습에도 불구하고 그녀를 가족으로 받아들인다. 두 사람은 같은 집에서 서로에게 기대기 시작하지만, 숨겨 둔 정체와 설명할 수 없는 몸의 변화는 거짓된 일상을 위태롭게 만든다. 아무도 믿지 않던 여자와 끝내 믿고 싶은 남자가 불가능해 보이는 가족의 모습을 더듬는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "boyhood",
+  "rank": 165,
+  "title": "보이후드",
+  "orig": "Boyhood",
+  "year": 2014,
+  "runtime": 165,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "텍사스에서 엄마 올리비아와 누나 사만다와 함께 사는 여섯 살 메이슨에게, 세상은 아직 궁금한 것들로 가득하다. 따로 사는 아빠와 보내는 시간은 즐겁지만, 엄마의 공부와 일 때문에 집을 옮길 때마다 익숙한 친구들과 헤어져야 한다.",
+  "why": "댓글에서 “줄리아 드쿠르노의 '티탄' 리처드 클레이터의 '보이후드'”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ellar Coltrane",
+    "role": "Mason",
+    "note": ""
+   },
+   {
+    "name": "Patricia Arquette",
+    "role": "Mom",
+    "note": ""
+   },
+   {
+    "name": "Ethan Hawke",
+    "role": "Dad",
+    "note": ""
+   },
+   {
+    "name": "Lorelei Linklater",
+    "role": "Samantha",
+    "note": ""
+   }
+  ],
+  "director": "Richard Linklater",
+  "poster": "posters/boyhood.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "엄마의 새로운 결혼과 달라지는 가족 관계 속에서 메이슨은 어른들의 선택이 자신의 일상까지 바꾼다는 것을 알아간다. 학교에서 만나는 친구들, 처음 가까워진 이성, 카메라로 바라본 풍경은 말수가 적던 소년에게 조금씩 다른 가능성을 보여 준다. 몸과 생각이 자라는 동안 가족에게 기대고 싶은 마음과 자신만의 길을 찾고 싶은 마음도 나란히 커진다. 당장 특별해 보이지 않던 하루들이 쌓이며, 메이슨은 누구의 계획에도 없는 자신의 다음 장면을 기다린다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "hanabi",
+  "rank": 166,
+  "title": "하나비",
+  "orig": "HANA-BI",
+  "year": 1997,
+  "runtime": 103,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 티빙",
+  "synopsis": "범인을 체포하던 작전에서 동료를 잃고 친구 호리베마저 하반신을 쓰지 못하게 된 뒤, 형사 니시는 죄책감을 안고 경찰을 그만둔다. 집에서는 불치병을 앓는 아내 미유키의 시간이 얼마 남지 않았고, 치료비 때문에 빌린 돈은 야쿠자의 집요한 독촉으로 돌아온다.",
+  "why": "댓글에서 “기타노 다케시의 하나비 좋아합니다. 구조사와 아키라 영화도 재밌어요.”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Takeshi Kitano",
+    "role": "Yoshitaka Nishi",
+    "note": ""
+   },
+   {
+    "name": "Kayoko Kishimoto",
+    "role": "Nishi's Wife",
+    "note": ""
+   },
+   {
+    "name": "Ren Osugi",
+    "role": "Horibe",
+    "note": ""
+   },
+   {
+    "name": "Susumu Terajima",
+    "role": "Nakamura",
+    "note": ""
+   }
+  ],
+  "director": "Takeshi Kitano",
+  "poster": "posters/hanabi.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가족에게도 버림받은 호리베가 그림을 그리고 싶다고 하자 니시는 말없이 화구를 보내며 지키지 못한 사람들을 돌보려 한다. 그러나 감당할 수 없는 현실 앞에서 그는 위험한 범행을 계획하고 아내와 함께 길을 떠난다. 낯선 풍경 속의 작은 웃음과 침묵이 두 사람을 잠시 감싸지만, 그가 남긴 흔적을 좇는 시선도 가까워진다. 미유키와 나란히 걷는 순간을 지키려는 니시의 바람은 자신이 떠나온 폭력과 끝내 분리되지 않는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ichi",
+  "rank": 167,
+  "title": "이치, 더 킬러",
+  "orig": "殺し屋1",
+  "year": 2001,
+  "runtime": 129,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "hrr"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "보스가 거액의 돈을 가지고 사라지자 중간보스인 카키하라는 그의 뒤를 쫓고, 그런 카키하라를 죽이기 위해 이치라는 킬러가 나선다. 키카하라는 새디즘과 메저키즘을 모두 가지고 있는 인물로 어린 시절의 기억 때문에 자폐적인 성향을 나타내며 불안정한 정서 상태를 가지고 있다.",
+  "why": "댓글에서 “기타노 다케시의 하나비 좋아합니다. 구조사와 아키라 영화도 재밌어요.”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tadanobu Asano",
+    "role": "Kakihara",
+    "note": ""
+   },
+   {
+    "name": "Nao Omori",
+    "role": "Ichi",
+    "note": ""
+   },
+   {
+    "name": "Shinya Tsukamoto",
+    "role": "Jijii",
+    "note": ""
+   },
+   {
+    "name": "SABU",
+    "role": "Kaneko",
+    "note": ""
+   }
+  ],
+  "director": "Takashi Miike",
+  "poster": "posters/ichi.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그는 보스가 사라진 것과 관련이 있다고 생각되는 사람들은 모두 잡아들여 고문을 하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "akira",
+  "rank": 168,
+  "title": "아키라",
+  "orig": "AKIRA",
+  "year": 1988,
+  "runtime": 125,
+  "genres": [
+   "액션",
+   "애니메이션"
+  ],
+  "genresRaw": [
+   "액션",
+   "애니메이션",
+   "드라마",
+   "fnt",
+   "스릴러",
+   "SF"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠 · 티빙",
+  "synopsis": "알 수 없는 폭발로 도쿄가 폐허가 된 지 31년이 지난 2019년의 일본. 신도시 네오도쿄는 정치와 자본의 결탁으로 첨단의 경제적 풍요를 누리고 있지만 이면에서는 퇴폐, 약물, 폭력, 광신으로 몸살을 앓고 있으며 반정부 시위가 곳곳에서 일어나고 있다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Mitsuo Iwata",
+    "role": "Shotaro Kaneda (voice)",
+    "note": ""
+   },
+   {
+    "name": "Nozomu Sasaki",
+    "role": "Tetsuo Shima (voice)",
+    "note": ""
+   },
+   {
+    "name": "Mami Koyama",
+    "role": "Kei (voice)",
+    "note": ""
+   },
+   {
+    "name": "Taro Ishida",
+    "role": "Colonel Shikishima",
+    "note": ""
+   }
+  ],
+  "director": "Katsuhiro Otomo",
+  "poster": "posters/akira.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "고아이자 직업학교 출신 폭주족인 카네다 패거리는 오토바이로 거리를 누비며 아슬아슬한 심야의 레이싱을 즐긴다. 그중 한명인 테츠오는 자신에게 통제할 수 없는 엄청난 힘이 내재해 있음을 알고는 세상에 복수하듯 그 힘을 남용하기 시작한다. 과학자들은 진화된 인간에 도달하기 위해 아이들을 대상으로 능력을 각성시킬 실험을 자행하고, 30년 전의 도쿄 폭발은 실험대상 중 아키라라는 미지의 아이와 연관되어 있는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "hurtlocker",
+  "rank": 169,
+  "title": "허트 로커",
+  "orig": "The Hurt Locker",
+  "year": 2008,
+  "runtime": 131,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "이라크 바그다드의 폭발물 제거반은 임무 중 팀장을 잃고 부임한 윌리엄 제임스와 함께 현장에 투입된다. 폭탄 앞에서도 주저하지 않는 제임스는 뛰어난 기술을 지녔지만, 동료와 상의하지 않는 독단적인 행동으로 팀 전체를 불안하게 만든다.",
+  "why": "댓글에서 “허트 로커 쉰들러 리스트”(추천 5)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jeremy Renner",
+    "role": "Staff Sergeant William James",
+    "note": ""
+   },
+   {
+    "name": "Anthony Mackie",
+    "role": "Sergeant JT Sanborn",
+    "note": ""
+   },
+   {
+    "name": "Brian Geraghty",
+    "role": "Specialist Owen Eldridge",
+    "note": ""
+   },
+   {
+    "name": "David Morse",
+    "role": "Colonel Reed",
+    "note": ""
+   }
+  ],
+  "director": "Kathryn Bigelow",
+  "poster": "posters/hurtlocker.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그를 엄호해야 하는 샌본과 엘드리지는 폭발물의 위험뿐 아니라 새 팀장의 다음 행동까지 경계해야 하는 처지가 된다. 도로와 자동차에 숨은 급조폭발물, 멀리서 지켜보는 군중 속의 알 수 없는 시선은 매번의 출동을 생사를 건 판단으로 바꾼다. 무사히 돌아갈 날을 세는 대원들과 달리 제임스는 아슬아슬한 순간마다 더 깊이 현장에 몰두하며 갈등을 키운다. 눈앞의 폭탄을 해체하는 데 성공하더라도 이들이 다음 출동을 함께 견딜 수 있으리라는 보장은 없다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "schindler",
+  "rank": 170,
+  "title": "쉰들러 리스트",
+  "orig": "Schindler's List",
+  "year": 1993,
+  "runtime": 195,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "2차 세계대전 당시 독일군이 점령한 폴란드. 시류에 맞춰 자신의 성공을 추구하는 기회주의자 쉰들러는 유태인이 경영하는 그릇 공장을 인수한다. 그는 공장을 인수하기 위해 나찌 당원이 되고 독일군에게 뇌물을 바치는 등 갖은 방법을 동원한다.",
+  "why": "댓글에서 “허트 로커 쉰들러 리스트”(추천 5)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Liam Neeson",
+    "role": "Oskar Schindler",
+    "note": ""
+   },
+   {
+    "name": "Ben Kingsley",
+    "role": "Itzhak Stern",
+    "note": ""
+   },
+   {
+    "name": "Ralph Fiennes",
+    "role": "Amon Goeth",
+    "note": ""
+   },
+   {
+    "name": "Caroline Goodall",
+    "role": "Emilie Schindler",
+    "note": ""
+   }
+  ],
+  "director": "Steven Spielberg",
+  "poster": "posters/schindler.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 냉혹한 기회주의자였던 쉰들러는 유태인 회계사인 스턴과 친분을 맺으면서 냉혹한 유태인 학살에 대한 양심의 소리를 듣기 시작한다. 마침내 그는 강제 수용소로 끌려가 죽음을 맞게될 유태인들을 구해내기로 결심하고, 독일군 장교에게 빼내는 사람 숫자대로 뇌물을 주는 방법으로 유태인들을 구해내려는 계획을 세우는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "incendies",
+  "rank": 171,
+  "title": "그을린 사랑",
+  "orig": "Incendies",
+  "year": 2010,
+  "runtime": 131,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "전쟁",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "쌍둥이 남매인 잔느와 시몽은 어느 날 갑자기 의식을 잃은 어머니 나왈의 유언을 전해 듣고 혼란에 빠진다. 유언의 내용은 죽은 줄로만 알았던 생부와 존재조차 몰랐던 형제를 찾아 자신이 남긴 편지를 전해달라는 것.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Lubna Azabal",
+    "role": "Nawal",
+    "note": ""
+   },
+   {
+    "name": "Mélissa Désormeaux-Poulin",
+    "role": "Jeanne Marwan",
+    "note": ""
+   },
+   {
+    "name": "Maxim Gaudette",
+    "role": "Simon Marwan",
+    "note": ""
+   },
+   {
+    "name": "Rémy Girard",
+    "role": "Notary Lebel",
+    "note": ""
+   }
+  ],
+  "director": "Denis Villeneuve",
+  "poster": "posters/incendies.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "또한 편지를 전하기 전까지는 절대 장례를 치르지 말라는 당부도 함께 담겨있다.  시몬은 유언을 따르길 거부하지만 진실이 궁금한 잔느는 지도교수의 도움을 얻어 중동에 있는 어머니의 고향으로 떠난다. 베일에 싸여 있던 그녀의 과거와 마주한 잔느. 어둠 속에 묻혀 있던 어머니의 과거의 끝에는 충격적인 진실이 기다리고 있는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "meanstreets",
+  "rank": 172,
+  "title": "비열한 거리",
+  "orig": "Mean Streets",
+  "year": 1973,
+  "runtime": 112,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "뉴욕 리틀이탈리아에서 마피아 삼촌의 일을 돕는 찰리는 조직 안에서 자리를 잡으려 하면서도 신앙이 요구하는 양심 때문에 괴로워한다. 그는 충동적인 친구 자니 보이를 돌보는 일이 자신이 해야 할 책임이라고 믿지만, 자니는 빚을 늘리고 말썽을 일으키기 일쑤다.",
+  "why": "댓글에서 “마틴스콜세지 시리즈 추천합니다. 로버트 드니로 나오는것들.. 비열한 거리 택시드라이버 성난 황소 좋은 친구들 카지노”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert De Niro",
+    "role": "John 'Johnny Boy' Civello",
+    "note": ""
+   },
+   {
+    "name": "Harvey Keitel",
+    "role": "Charlie Cappa",
+    "note": ""
+   },
+   {
+    "name": "David Proval",
+    "role": "Tony DeVienazo",
+    "note": ""
+   },
+   {
+    "name": "Amy Robinson",
+    "role": "Teresa Ronchelli",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/meanstreets.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "찰리가 몰래 사랑하는 테레사 역시 삼촌이 가까이하지 말라고 경고한 사람이다. 삼촌의 인정을 받아 미래를 보장받고 싶은 마음과 소중한 이들을 버릴 수 없다는 마음이 그를 서로 다른 쪽으로 끌어당긴다. 고리대금업자 마이클이 돈을 갚으라며 압박해 오는데도 자니는 찰리의 중재를 무시하고 위험한 도발을 거듭한다. 우정과 사랑, 출세와 속죄를 모두 붙들려는 찰리의 발밑에서 익숙했던 동네의 질서가 무너져 간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "taxidriver",
+  "rank": 173,
+  "title": "택시 드라이버",
+  "orig": "Taxi Driver",
+  "year": 1976,
+  "runtime": 114,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "전쟁에서 돌아온 트래비스는 불면증을 견디기 위해 뉴욕의 야간 택시 운전사가 되어 밤거리를 돌아다닌다. 손님들을 태우고 도시를 오가지만 누구와도 가까워지지 못하고, 매일 마주치는 범죄와 타락에 대한 혐오만 일기에 쌓인다.",
+  "why": "댓글에서 “마틴스콜세지 시리즈 추천합니다. 로버트 드니로 나오는것들.. 비열한 거리 택시드라이버 성난 황소 좋은 친구들 카지노”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert De Niro",
+    "role": "Travis Bickle",
+    "note": ""
+   },
+   {
+    "name": "Jodie Foster",
+    "role": "Iris",
+    "note": ""
+   },
+   {
+    "name": "Cybill Shepherd",
+    "role": "Betsy",
+    "note": ""
+   },
+   {
+    "name": "Harvey Keitel",
+    "role": "Sport",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/taxidriver.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "선거운동 사무실에서 일하는 벳시에게 호감을 느껴 다가가지만, 사람들과 어울리기 서툰 그는 관계를 이어가지 못한다. 거리에서 성매매에 내몰린 어린 아이리스가 눈에 들어오자, 트래비스는 그녀를 그곳에서 벗어나게 해야 한다고 생각한다. 타인과 연결되려는 시도가 어긋날수록 자신의 분노를 정의라고 믿기 시작한 그는 몸을 단련하고 무기를 구하며 행동할 준비를 한다. 차창 너머의 세상을 바꾸겠다는 확신 속에서, 외로운 운전사의 시선은 점점 위험한 방향으로 좁아진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ragingbull",
+  "rank": 174,
+  "title": "분노의 주먹",
+  "orig": "Raging Bull",
+  "year": 1980,
+  "runtime": 129,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst",
+   "spt"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "브롱크스 출신 권투 선수 제이크 라모타는 거친 맷집과 집요한 투지로 챔피언의 자리를 노린다. 동생이 곁에서 경력을 관리하고 새로운 사랑도 찾아오지만, 승리를 향한 집착과 끊임없는 의심은 링 밖에서도 멈추지 않는다.",
+  "why": "댓글에서 “마틴스콜세지 시리즈 추천합니다. 로버트 드니로 나오는것들.. 비열한 거리 택시드라이버 성난 황소 좋은 친구들 카지노”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert De Niro",
+    "role": "Jake LaMotta",
+    "note": ""
+   },
+   {
+    "name": "Cathy Moriarty",
+    "role": "Vickie LaMotta",
+    "note": ""
+   },
+   {
+    "name": "Joe Pesci",
+    "role": "Joey LaMotta",
+    "note": ""
+   },
+   {
+    "name": "Frank Vincent",
+    "role": "Salvy Batts",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/ragingbull.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가장 가까운 사람들마저 믿기 어려워진 제이크에게 싸움은 더 이상 경기장의 로프 안에만 머물지 않는다.",
+  "yt": false,
+  "aliases": [
+   "성난 황소"
+  ],
+  "pick": true
+ },
+ {
+  "id": "casino",
+  "rank": 175,
+  "title": "카지노",
+  "orig": "Casino",
+  "year": 1995,
+  "runtime": 179,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "조그만 동네에서 자란 에이스는 도박에서 언제나 이기는 재주를 타고 났다. 그 때문에 그는 마피아 보스들에게 알려지고, 보스들은 그를 보호하기 위해 니키를 붙여준다. 니키는 비록 몸집은 작지만 상대가 얼마나 크든지간에 먼저 제압해 버리는 능력을 갖고 있는 갱.",
+  "why": "댓글에서 “마틴스콜세지 시리즈 추천합니다. 로버트 드니로 나오는것들.. 비열한 거리 택시드라이버 성난 황소 좋은 친구들 카지노”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert De Niro",
+    "role": "Sam 'Ace' Rothstein",
+    "note": ""
+   },
+   {
+    "name": "Sharon Stone",
+    "role": "Ginger McKenna",
+    "note": ""
+   },
+   {
+    "name": "Joe Pesci",
+    "role": "Nicky Santoro",
+    "note": ""
+   },
+   {
+    "name": "James Woods",
+    "role": "Lester Diamond",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/casino.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "오랫동안 니키와 에이스는 완벽한 팀을 이루게 된다. 그러나 라스베가스로 진출한 에이스는 니키가 라스베가스로 온다는 소식을 접하고 니키의 포악한 성질이 걱정돼 꺼려한다. 에이스의 심정을 눈치채고 있던 니키는 라스베가스에서 자신의 독특한 방법인 폭력으로 나름대로의 영역을 넓혀나가고, 에이스는 합법적인 카지노를 운영하면서 자신의 입지를 굳혀 가는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "panslabyrinth",
+  "rank": 176,
+  "title": "판의 미로: 오필리아와 세 개의 열쇠",
+  "orig": "El laberinto del fauno",
+  "year": 2006,
+  "runtime": 118,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt",
+   "전쟁",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "먼 옛날 인간들은 모르던 지하 왕국, 행복과 평화로 가득 찬 환상의 세계에 공주가 있었다. 햇빛과 푸른 하늘이 그리웠던 공주는 인간 세계로의 문을 열고 만다. 하지만 너무나 눈부신 햇살에 공주는 기억을 잃은 채로 죽어갔다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ivana Baquero",
+    "role": "Ofelia",
+    "note": ""
+   },
+   {
+    "name": "Sergi López",
+    "role": "Capitán Vidal",
+    "note": ""
+   },
+   {
+    "name": "Maribel Verdú",
+    "role": "Mercedes",
+    "note": ""
+   },
+   {
+    "name": "Doug Jones",
+    "role": "Fauno / Pale Man",
+    "note": ""
+   }
+  ],
+  "director": "Guillermo del Toro",
+  "poster": "posters/panslabyrinth.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "꿈 많은 소녀 오필리아는 만삭인 엄마와 함께 군인인 새아버지의 부대 저택으로 이사를 간다. 하지만 자신을 못마땅해 하는 냉혹한 새아버지에게 두려움을 느끼는 데다, 신비한 숲으로 둘러싸인 저택의 이상한 분위기에 잠을 못 이루던 오필리아에게 요정이 나타난다. 신비로운 모습에 이끌린 오필리아는 요정을 따라 미로로 들어가게 되고 거기서 판이라는 기괴한 요정을 만나는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "pinocchio",
+  "rank": 177,
+  "title": "피노키오",
+  "orig": "Pinocchio",
+  "year": 2022,
+  "runtime": 105,
+  "genres": [
+   "애니메이션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "애니메이션",
+   "cmy",
+   "드라마",
+   "fnt",
+   "fml"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "목수 ‘제페토’의 간절한 소원으로 태어난 나무 인형 ‘피노키오’는  진짜 사람이 되기 위해 자신의 양심이 되어줄 귀뚜라미 ‘지미니’와 함께  진실되고 용감한 마음을 가지기로 약속한다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Joseph Gordon-Levitt",
+    "role": "Jiminy Cricket (voice)",
+    "note": ""
+   },
+   {
+    "name": "Tom Hanks",
+    "role": "Geppetto",
+    "note": ""
+   },
+   {
+    "name": "Benjamin Evan Ainsworth",
+    "role": "Pinocchio (voice)",
+    "note": ""
+   },
+   {
+    "name": "Angus Wright",
+    "role": "Sig. Rizzi",
+    "note": ""
+   }
+  ],
+  "director": "Robert Zemeckis",
+  "poster": "posters/pinocchio.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 거리의 교활한 여우의 꾀임에 넘어간 피노키오는 서커스단에 들어가게 되고, 이기적인 어른들의 욕심으로 철장에 갇혀버리고 만다.  한편, 사라진 피노키오를 찾기 위해 길을 나선 ‘제페토’는 폭우 속에 목숨을 잃을 위기에 처하고 마는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "hobbit",
+  "rank": 178,
+  "title": "호빗: 뜻밖의 여정",
+  "orig": "The Hobbit: An Unexpected Journey",
+  "year": 2012,
+  "runtime": 170,
+  "genres": [
+   "액션",
+   "fnt"
+  ],
+  "genresRaw": [
+   "액션",
+   "fnt"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "호빗족 빌보 배긴스는 어느 날 찾아온 회색의 마법사 간달프로부터 뜻밖의 제안을 받는다. 오래 전 난쟁이족의 영토였지만 무시무시한 용 스마우그에게 빼앗겨 지금은 황무지로 변한 동쪽의 외로운 산 에레보르 왕국을 되찾기 위해 함께 떠나자는 것.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Martin Freeman",
+    "role": "Bilbo Baggins",
+    "note": ""
+   },
+   {
+    "name": "Ian McKellen",
+    "role": "Gandalf the Grey",
+    "note": ""
+   },
+   {
+    "name": "Richard Armitage",
+    "role": "Thorin Oakenshield",
+    "note": ""
+   },
+   {
+    "name": "James Nesbitt",
+    "role": "Bofur",
+    "note": ""
+   }
+  ],
+  "director": "Peter Jackson",
+  "poster": "posters/hobbit.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "빌보는 전설의 용사 소린이 이끄는 13명의 난쟁이족과 함께 위험 가득한 여정에 오른다. 외로운 산에 가기 위해서 반드시 거쳐야 하는 고블린 동굴에서 일행과 떨어져 헤매던 빌보는 그의 일생을 뒤바꿔놓는 존재인 골룸과 마주치게 되고, 골룸과의 수수께끼 대결 중에 대단한 힘을 지닌 골룸의 보물 절대반지를 얻게 되는데...",
+  "yt": false,
+  "aliases": [
+   "호빗"
+  ],
+  "pick": true
+ },
+ {
+  "id": "leon",
+  "rank": 179,
+  "title": "레옹",
+  "orig": "Léon",
+  "year": 1994,
+  "runtime": 110,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "한 손엔 우유 2팩이 든 가방, 다른 한 손엔 화분을 들고 뿌리 없이 떠도는 킬러 레옹은 어느 날 옆 집 소녀 마틸다의 일가족이 몰살 당하는 것을 목격한다. 그 사이 심부름을 갔다 돌아 온 마틸다는 가족들이 처참히 몰살 당하자 레옹에게 도움을 청한다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jean Reno",
+    "role": "Léon Montana",
+    "note": ""
+   },
+   {
+    "name": "Natalie Portman",
+    "role": "Mathilda Lando",
+    "note": ""
+   },
+   {
+    "name": "Gary Oldman",
+    "role": "Norman Stansfield",
+    "note": ""
+   },
+   {
+    "name": "Danny Aiello",
+    "role": "Old Tony",
+    "note": ""
+   }
+  ],
+  "director": "Luc Besson",
+  "poster": "posters/leon.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가족의 원수를 갚기 위해 킬러가 되기로 결심한 12세 소녀 마틸다는 레옹에게 글을 알려주는 대신 복수하는 법을 배우고, 그 사이 레옹에 대한 사랑을 키워나간다. 드디어 그녀는 가족을 죽인 사람이 부패한 마약 경찰 스탠스임을 알게 되고, 홀로 그의 사무실로 향하게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "batmanbegins",
+  "rank": 180,
+  "title": "배트맨 비긴즈",
+  "orig": "Batman Begins",
+  "year": 2005,
+  "runtime": 140,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠",
+  "synopsis": "어린 시절 눈앞에서 부모가 살해된 브루스 웨인은 막대한 재산을 물려받고도 죄책감과 분노에서 벗어나지 못한다. 복수하고 싶은 마음과 부모가 남긴 가르침 사이에서 갈등하던 그는 범죄의 실체를 알고 맞설 힘을 얻기 위해 고담을 떠난다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Christian Bale",
+    "role": "Bruce Wayne / Batman",
+    "note": ""
+   },
+   {
+    "name": "Michael Caine",
+    "role": "Alfred",
+    "note": ""
+   },
+   {
+    "name": "Liam Neeson",
+    "role": "Ducard",
+    "note": ""
+   },
+   {
+    "name": "Katie Holmes",
+    "role": "Rachel Dawes",
+    "note": ""
+   }
+  ],
+  "director": "Christopher Nolan",
+  "poster": "posters/batmanbegins.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "세상을 떠돌던 브루스는 수수께끼의 인물 듀커드에게 훈련을 받지만, 악을 없앤다는 명분으로 가차 없이 처단하는 방식에는 동의할 수 없다. 부패가 깊어진 고향으로 돌아온 그는 법과 제도만으로 보호받지 못하는 사람들을 위해 다른 수단을 모색한다. 충실한 조력자들의 도움으로 장비와 새로운 신분을 갖춘 브루스는 자신을 괴롭히던 공포를 범죄자들에게 돌려줄 상징으로 바꾼다. 고담의 어둠 속에 박쥐의 모습을 한 낯선 수호자가 나타난다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "lastemperor",
+  "rank": 181,
+  "title": "마지막 황제",
+  "orig": "The Last Emperor",
+  "year": 1987,
+  "runtime": 163,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "1950년, 44세의 푸이는 소련군의 감시 아래 중국인 800명과 함께 조국으로 돌아가는 동안 자기 비판의 생애를 기록하며 황제였던 과거를 회상한다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "John Lone",
+    "role": "Pu Yi (Adult)",
+    "note": ""
+   },
+   {
+    "name": "Joan Chen",
+    "role": "Wan Jung",
+    "note": ""
+   },
+   {
+    "name": "Peter O'Toole",
+    "role": "Reginald Johnston (R.J.)",
+    "note": ""
+   },
+   {
+    "name": "Ruocheng Ying",
+    "role": "The Governor",
+    "note": ""
+   }
+  ],
+  "director": "Bernardo Bertolucci",
+  "poster": "posters/lastemperor.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "1906년 자식이 없는 광서제의 뒤를 이어 황제가 된 4살의 푸이는 즉위 3년째에 발발한 신해 혁명으로 궁중 생활의 마지막을 맞는다. 자금성에서 연금 생활을 하며 결혼을 하고 시대 상황을 깨달은 푸이는 영국인 가정교사의 영향으로 유학의 꿈을 가진다. 그러나 1924년의 군사 쿠데타로 일본으로 도피한 푸이는 유학의 꿈을 상실한 채 일본 특무기간원의 감언에 넘어가 만주국의 집정이 되고 2년 후에는 황제로 등극하게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "comrades",
+  "rank": 182,
+  "title": "첨밀밀",
+  "orig": "甜蜜蜜",
+  "year": 1996,
+  "runtime": 118,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "고향의 연인과 결혼할 돈을 벌려는 여소군은 홍콩에 도착하지만, 낯선 도시의 생활은 생각처럼 쉽지 않다. 순박한 그 앞에 같은 대륙 출신인 이요가 나타나고, 두 사람은 서로 다른 방식으로 도시를 견딘다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Maggie Cheung Man-yuk",
+    "role": "Lee Kiu",
+    "note": ""
+   },
+   {
+    "name": "Leon Lai Ming",
+    "role": "Lai Siu Gwan",
+    "note": ""
+   },
+   {
+    "name": "Eric Tsang Chi-wai",
+    "role": "Au Yeung Pao",
+    "note": ""
+   },
+   {
+    "name": "Kristy Yang Gongru",
+    "role": "Fong Siu Ting",
+    "note": ""
+   }
+  ],
+  "director": "Peter Chan",
+  "poster": "posters/comrades.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "여러 일을 하며 악착같이 돈을 모으는 이요와 새로운 환경에 서툰 여소군은 티격태격하면서도 의지할 수 있는 친구가 된다. 함께하는 시간이 늘수록 우정은 다른 감정으로 번지지만, 여소군에게는 고향의 약속이 있고 이요에게도 포기하기 어려운 꿈이 있다. 마음이 가까워지는 것만으로 현실의 선택까지 같아지지는 않아, 두 사람은 서로를 향하면서도 다른 미래를 바라본다. 더 나은 삶을 얻기 위해 찾아온 도시에서, 이들에게 가장 어려운 일은 사랑을 인정하는 일이 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "cthd",
+  "rank": 183,
+  "title": "와호장룡",
+  "orig": "卧虎藏龍",
+  "year": 2000,
+  "runtime": 120,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "fnt",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "청조 말엽, 당대 최고의 문파인 무당파의 수장이 자객 푸른 여우에게 목숨을 잃자, 무당파의 무인 리무바이는 강호를 떠날 결심으로 선대부터 전해내려오는 보검 청명검을 오랜 연인이자 동료인 수련에게 맡긴다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Chow Yun-Fat",
+    "role": "Li Mu Bai",
+    "note": ""
+   },
+   {
+    "name": "Michelle Yeoh",
+    "role": "Yu Shu Lien",
+    "note": ""
+   },
+   {
+    "name": "Zhang Ziyi",
+    "role": "Jen",
+    "note": ""
+   },
+   {
+    "name": "Chang Chen",
+    "role": "Lo",
+    "note": ""
+   }
+  ],
+  "director": "Ang Lee",
+  "poster": "posters/cthd.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "수련은 베이징의 호족 페이러에게 청명검을 전해주려던 자리에서, 고관 옥대인의 딸 용과 첫 만남을 갖는다. 강호의 삶을 동경하는 용은 한때 그녀를 납치했던 마적단 두목 호를 사랑하지만, 집안의 강요로 원치 않는 혼인을 앞두고 있는 처지. 그날 밤, 정체 모를 자객이 청명검에 손을 대고, 수련은 범인의 뒤를 쫓아 결투를 벌이지만, 결국 검을 놓치고 마는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "infernal",
+  "rank": 184,
+  "title": "무간도",
+  "orig": "無間道",
+  "year": 2002,
+  "runtime": 101,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 디즈니+ · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "경찰학교에서 비밀 임무에 발탁된 진영인은 범죄 조직에 잠입한 뒤 오랫동안 조직원으로 살며 보스 한침의 신임을 얻는다. 범죄자로 지내는 시간이 길어질수록 본래의 신분으로 돌아가고 싶은 마음도 커지지만, 정체를 드러낼 수는 없다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Andy Lau Tak-wah",
+    "role": "Senior Inspector Lau Kin-ming",
+    "note": ""
+   },
+   {
+    "name": "Tony Leung Chiu-wai",
+    "role": "Chan Wing-yan",
+    "note": ""
+   },
+   {
+    "name": "Anthony Wong Chau-sang",
+    "role": "Superintendent Wong Chi-shing",
+    "note": ""
+   },
+   {
+    "name": "Eric Tsang Chi-wai",
+    "role": "Hon Sam",
+    "note": ""
+   }
+  ],
+  "director": "Alan Mak Siu-fai",
+  "poster": "posters/infernal.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "한편 한침이 경찰 내부로 보낸 유건명은 뛰어난 강력반 요원으로 인정받으며 조직과 경찰 사이의 정보를 은밀하게 전달한다. 겉으로는 성공한 경찰인 그 역시 지금의 삶을 지키기 위해 범죄 조직과의 연결을 끊고 싶어 한다. 반대편에 숨어 살아온 두 남자는 내부에 침입한 첩자를 찾아내야 하는 상황에 놓이고, 보이지 않는 상대를 향해 수사를 좁혀 간다. 남의 이름으로 버텨 온 시간이 무너지는 순간을 피하려면, 누가 먼저 상대의 진짜 얼굴을 알아볼 것인가?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "lawrence",
+  "rank": 185,
+  "title": "아라비아의 로렌스",
+  "orig": "Lawrence of Arabia",
+  "year": 1962,
+  "runtime": 228,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "hst",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "영국 정보국 소속 장교 로렌스 는 1차대전 중 중동지역의 전투에서 아랍 부족의 지원을 받기 위해 아랍 지역으로 파견된다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Peter O'Toole",
+    "role": "T.E. Lawrence",
+    "note": ""
+   },
+   {
+    "name": "Alec Guinness",
+    "role": "Prince Feisal",
+    "note": ""
+   },
+   {
+    "name": "Anthony Quinn",
+    "role": "Auda abu Tayi",
+    "note": ""
+   },
+   {
+    "name": "Jack Hawkins",
+    "role": "General Edmund Allenby",
+    "note": ""
+   }
+  ],
+  "director": "David Lean",
+  "poster": "posters/lawrence.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그런데 그는 영국 정부가 바라던 것 이상으로 아랍의 지도자들을 사로 잡고 아랍의 독립을 위해 열심히 싸워 아랍 민족으로 부터 ‘아라비아의 로렌스’라는 영웅적인 칭호를 받게 된다. 그는 아랍 전사들을 이끌고 터키군들과 싸우면서 규율을 잡기 위해 남의 마을의 우물물을 마신 병사를 과감히 처형하는 등 독한 모습을 보여준다. 그러나 그의 그런 용맹성은 터키 군에게 포로로 잡힌 후 그곳에서 받은 성적 학대를 통해 병적으로 발전된다. 그리고 마침내 영국 정부의 소환을 받고 런던으로 돌아오지만 중동으로 보내 줄 것을 요구하면서 사막으로 돌아가길 원한다. 그러나 이미 정치적으로 타결이 된 아라비아 사막은 그를 원치 않았는데.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "troy",
+  "rank": 186,
+  "title": "트로이",
+  "orig": "Troy",
+  "year": 2004,
+  "runtime": 163,
+  "genres": [
+   "액션",
+   "eur"
+  ],
+  "genresRaw": [
+   "액션",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "고대 그리스 시대, 가장 잔인하고 불운한 사랑에 빠지고 만 비련의 두 주인공 트로이의 왕자 파리스와 스파르타의 왕비 헬레네.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Brad Pitt",
+    "role": "Achilles",
+    "note": ""
+   },
+   {
+    "name": "Orlando Bloom",
+    "role": "Paris",
+    "note": ""
+   },
+   {
+    "name": "Eric Bana",
+    "role": "Hector",
+    "note": ""
+   },
+   {
+    "name": "Brian Cox",
+    "role": "Agamemnon",
+    "note": ""
+   }
+  ],
+  "director": "Wolfgang Petersen",
+  "poster": "posters/troy.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "사랑에 눈 먼 두 남녀는 트로이로 도주하고, 파리스에게 아내를 빼앗긴 스파르타의 왕 메넬라오스는 미케네의 왕이자 자신의 형인 아가멤논에게 복수를 부탁한다. 아가멤논은 그리스 도시 국가들을 규합해 트로이로부터 헬레네를 되찾기 위한 전쟁을 일으킨다. 그러나 전쟁의 명분은 동생의 복수였지만, 진짜 이유는 모든 도시 국가들을 통합하여 거대한 그리스 제국을 건설하려는 야심이었다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "tencommandments",
+  "rank": 187,
+  "title": "십계",
+  "orig": "The Ten Commandments",
+  "year": 1956,
+  "runtime": 220,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst",
+   "fml",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "히브리 노예들이 번성하는 것을 두려워한 이집트의 파라오는 그들의 갓난 남자아이를 모두 죽이라고 명령한다. 아들을 살리기 위해 바구니에 담아 나일강에 띄워 보낸 어머니의 손을 떠난 아기는 파라오의 딸 비티아에게 발견되어 모세라는 이름을 얻고 이집트의 왕자로 자란다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Charlton Heston",
+    "role": "Moses",
+    "note": ""
+   },
+   {
+    "name": "Yul Brynner",
+    "role": "Rameses",
+    "note": ""
+   },
+   {
+    "name": "Anne Baxter",
+    "role": "Nefretiri",
+    "note": ""
+   },
+   {
+    "name": "Edward G. Robinson",
+    "role": "Dathan",
+    "note": ""
+   }
+  ],
+  "director": "Cecil B. DeMille",
+  "poster": "posters/tencommandments.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "용맹하고 지혜로운 청년으로 성장한 모세는 세티 왕의 총애와 공주 네페르타리의 사랑을 받지만, 왕위를 노리는 람세스는 그를 끊임없이 견제한다. 그러던 중 모세는 자신이 히브리 노예의 아들이라는 출생의 비밀을 알게 되고, 부귀영화를 뒤로한 채 고통받는 동족의 곁으로 향한다. 광야로 쫓겨난 그는 시나이 산에서 신의 부름을 받고 다시 이집트로 돌아간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "benhur",
+  "rank": 188,
+  "title": "벤허",
+  "orig": "Ben-Hur",
+  "year": 1959,
+  "runtime": 212,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "hst"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "로마의 지배를 받는 예루살렘에서 귀족 유다 벤허는 어린 시절의 친구 멧살라가 로마군 지휘관이 되어 돌아오자 반갑게 맞이한다. 그러나 제국에 대한 충성을 요구하는 멧살라와 동족을 저버릴 수 없는 벤허 사이에서 오랜 우정은 빠르게 무너진다. 신임 총독의 행렬을 내려다",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Charlton Heston",
+    "role": "Judah Ben-Hur",
+    "note": ""
+   },
+   {
+    "name": "Stephen Boyd",
+    "role": "Messala",
+    "note": ""
+   },
+   {
+    "name": "Hugh Griffith",
+    "role": "Scheich Ildirim",
+    "note": ""
+   },
+   {
+    "name": "Jack Hawkins",
+    "role": "Quintus Arrius",
+    "note": ""
+   }
+  ],
+  "director": "William Wyler",
+  "poster": "posters/benhur.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "보던 집 지붕에서 기왓장이 떨어지는 사고가 벌어지자, 멧살라는 이를 벤허 가족을 처벌할 구실로 삼는다. 어머니와 여동생은 감옥에 갇히고 벤허는 노를 젓는 노예가 되어 이름과 재산을 모두 빼앗긴다. 언제 다시 고향을 볼 수 있을지 모르는 고통 속에서도 그는 가족을 찾겠다는 뜻과 친구를 향한 분노를 버리지 않는다. 제국이 짓밟은 한 사람의 삶이 복수와 신앙 사이의 긴 여정으로 나아간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "breakfastattiffanys",
+  "rank": 189,
+  "title": "티파니에서 아침을",
+  "orig": "Breakfast at Tiffany's",
+  "year": 1961,
+  "runtime": 115,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "1940년대 초 뉴욕, 검은 선글라스에 화려한 장신구로 치장한 한 여성이 택시에서 내려 보석상 티파니 앞을 활보한다. 그녀는 뉴욕의 한 아파트에서 홀로 살아가며 부유한 남자들과의 만남을 통해 화려한 신분 상승을 꿈꾸는 홀리.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Audrey Hepburn",
+    "role": "Holly Golightly",
+    "note": ""
+   },
+   {
+    "name": "George Peppard",
+    "role": "Paul Varjak",
+    "note": ""
+   },
+   {
+    "name": "Patricia Neal",
+    "role": "2E Failenson",
+    "note": ""
+   },
+   {
+    "name": "Buddy Ebsen",
+    "role": "Doc Golightly",
+    "note": ""
+   }
+  ],
+  "director": "Blake Edwards",
+  "poster": "posters/breakfastattiffanys.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 같은 아파트에 폴이라는 별 볼 일 없는 작가가 이사를 오면서 이들의 만남이 시작된다. 폴은 이웃에 사는 우아하고 귀여운 홀리를 보고 매료당하고, 센트럴 파크에서 둘이서 승마를 타기도 하는 등 점점 친해진다. 하지만 그녀는 가난한 현실을 벗어나 꿈같은 상류 사회, 부와 풍요를 동경한다. 신분 상승을 꿈꾸는 그녀에게 폴은 말이 통하는 좋은 친구일 뿐...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "sabrina",
+  "rank": 190,
+  "title": "사브리나",
+  "orig": "Sabrina",
+  "year": 1954,
+  "runtime": 114,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "아일랜드의 부유한 래러비 저택. 이 집안에서 운전기사로 일하는 사람에게는 사브리나라는 딸이 있다. 사브리나는 래러비 집안의 둘째 아들 데이비드를 짝사랑하고 있다. 둘째 아들인 데이비드는 아버지 소유의 회사에서일을 하긴 하지만, 일은 열심히 하지 않고 바람둥이로 유명하다",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Humphrey Bogart",
+    "role": "Linus Larrabee",
+    "note": ""
+   },
+   {
+    "name": "Audrey Hepburn",
+    "role": "Sabrina Fairchild",
+    "note": ""
+   },
+   {
+    "name": "William Holden",
+    "role": "David Larrabee",
+    "note": ""
+   },
+   {
+    "name": "Walter Hampden",
+    "role": "Oliver Larrabee",
+    "note": ""
+   }
+  ],
+  "director": "Billy Wilder",
+  "poster": "posters/sabrina.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": ". 반면 첫째 아들인 라이너스는 동생과는 정반대로 일만 하는 매우 냉정한 사업가이다. 결국, 데이비드의 관심을 전혀 받지 못한 사브리나는 데이비드에 대한 마음을 접고 파리 유학을 간다. 파리에서 2년간의 유학생활을 마친 사브리나는 예전과는 딴판으로 매우 아름답고 세련된 여성으로 변해 돌아온다. 그러자 데이비드가 그녀에게 관심을 갖기 시작하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "romanholiday",
+  "rank": 191,
+  "title": "로마의 휴일",
+  "orig": "Roman Holiday",
+  "year": 1953,
+  "runtime": 119,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "유럽 순방 중 로마를 방문한 공주 ‘앤’. 끝없는 일정에 지쳐버린 그녀는 한밤중 몰래 침실을 빠져나와 처음으로 자유롭게 로마의 거리를 거닌다. 로마에서 생활 중인 미국인 기자 ‘조 브래들리’.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Gregory Peck",
+    "role": "Joe Bradley",
+    "note": ""
+   },
+   {
+    "name": "Audrey Hepburn",
+    "role": "Princess Ann",
+    "note": ""
+   },
+   {
+    "name": "Eddie Albert",
+    "role": "Irving Radovich",
+    "note": ""
+   },
+   {
+    "name": "Hartley Power",
+    "role": "Mr. Hennessy",
+    "note": ""
+   }
+  ],
+  "director": "William Wyler",
+  "poster": "posters/romanholiday.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "공주와의 인터뷰를 맡게 된 그는 집으로 돌아가는 길에 술에 취해 잠든 한 여성을 발견하고 하룻밤 재워주게 된다. 다음 날, 신문사에 출근한 ‘조’는 공주와의 인터뷰가 돌연 취소됐다는 소식을 듣게 되고, 신문 1면에서 낯익은 얼굴을 마주하게 되는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "gonewiththewind",
+  "rank": 192,
+  "title": "바람과 함께 사라지다",
+  "orig": "Gone with the Wind",
+  "year": 1939,
+  "runtime": 238,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "옛 전통과 관습에 묻혀 살아가는 미국 남부. 그러나 북부가 노예 제도를 폐지하고 이를 남부에도 강요하자 두 지역은 남북전쟁이란 소용돌이에 휘말린다. 아름다운 미모와 당당한 성격으로 마을 청년들의 선망의 대상이 되던 스칼렛 오하라는 애슐리 윌크스를 사랑하고 있었다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Vivien Leigh",
+    "role": "Scarlett O'Hara",
+    "note": ""
+   },
+   {
+    "name": "Clark Gable",
+    "role": "Rhett Butler",
+    "note": ""
+   },
+   {
+    "name": "Olivia de Havilland",
+    "role": "Melanie Hamilton",
+    "note": ""
+   },
+   {
+    "name": "Leslie Howard",
+    "role": "Ashley Wilkes",
+    "note": ""
+   }
+  ],
+  "director": "Victor Fleming",
+  "poster": "posters/gonewiththewind.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 그녀가 사랑하는 애슐리는 멜라니와 결혼을 해버리고 화가 난 스칼렛은 자신의 여동생이 좋아하는 멜라니의 남동생 찰스와 결혼을 한다. 얼마 후 애슐리와 찰스는 입대를 하게 되고, 결국 찰스는 전사하고 마는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "rebel",
+  "rank": 193,
+  "title": "이유 없는 반항",
+  "orig": "Rebel Without a Cause",
+  "year": 1955,
+  "runtime": 111,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "친구를 사귀지 못하고 학교에 적응 못하는 소년 짐 스타크가 술을 마시고 경찰서에 잡혀 온다. 짐은 경찰서에서 밤길을 헤매다 잡혀온 주디와 강아지를 총으로 쏘아죽여 잡혀온 소년 플라토를 만난다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "James Dean",
+    "role": "Jim Stark",
+    "note": ""
+   },
+   {
+    "name": "Natalie Wood",
+    "role": "Judy",
+    "note": ""
+   },
+   {
+    "name": "Sal Mineo",
+    "role": "John 'Plato' Crawford",
+    "note": ""
+   },
+   {
+    "name": "Jim Backus",
+    "role": "Frank Stark",
+    "note": ""
+   }
+  ],
+  "director": "Nicholas Ray",
+  "poster": "posters/rebel.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "청소년과의 경찰 레이는 짐이 부모에 대한 불만으로 괴로워하는 것을 알고 어려움이 있으면 자기를 찾아오라고 말한다. 며칠 후 새 학교에 등교한 짐은 주디와 버즈 일당과 부딪힌다. 패거리를 몰고 다니는 버즈는 짐이 만만치 않음을 느끼고 경주를 하자고 도전하는데..",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "goodbadugly",
+  "rank": 194,
+  "title": "석양의 건맨",
+  "orig": "Per qualche dollaro in più",
+  "year": 1965,
+  "runtime": 130,
+  "genres": [
+   "드라마",
+   "wsn"
+  ],
+  "genresRaw": [
+   "드라마",
+   "wsn",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "감옥을 탈출해 나온 산적 두목이자 은행강도인 현상범 인디오는 부하들과 함께 살인과 강탈을 일삼고 다닌다. 회중시계와 뮤직박스에 병적인 집착을 보이는 그는 누군가를 죽일 때마다 회중시계를 꺼내 보는 버릇이 있다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Clint Eastwood",
+    "role": "Manco",
+    "note": ""
+   },
+   {
+    "name": "Lee Van Cleef",
+    "role": "Col. Douglas Mortimer",
+    "note": ""
+   },
+   {
+    "name": "Gian Maria Volonté",
+    "role": "El Indio",
+    "note": ""
+   },
+   {
+    "name": "Mara Krupp",
+    "role": "Mary",
+    "note": ""
+   }
+  ],
+  "director": "Sergio Leone",
+  "poster": "posters/goodbadugly.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그를 잡기 위해 두 명의 사나이가 서부의 작은 도시에 등장한다. 한 명은 이름을 알 수 없는 차갑고 냉정한 총잡이인 '이름없는 자'로 현상금을 목적으로 이 곳에 왔으며, 또 한 명은 육군대장인 몰티머인데, 그는 인디오에게 청산해야할 빚이 있어 그것을 완수하기위해 그를 찾아온다. 이 범죄자는 그의 여동생의 죽음과 관련이 있었다.  인디오가 돈을 얻기위해 엘파소의 은행을 털 것이라는 직감을 갖고 이 두 명의 총잡이는 그곳으로 돌린다. 이들은 서로를 믿지 않았으나 보다 효과적으로 인디오를 잡기위해 '이름 없는 자'가 악당과 한 패가 된 것처럼 가장해 그들의 비밀 소굴로 쳐들어가 인디오를 사로잡기로 하는 기막힌 음모를 꾸미는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "fistoflegend",
+  "rank": 195,
+  "title": "이연걸의 정무문",
+  "orig": "精武英雄",
+  "year": 1994,
+  "runtime": 98,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "1914년, 일본에서 공부하던 중국인 무술가 진진은 사부 곽원갑이 일본인 무술가와 겨루다 숨졌다는 소식을 듣고 상해로 돌아온다. 사부가 이끌던 정무관은 슬픔과 분노에 잠겨 있고, 일본 세력과의 대립은 제자들의 일상까지 짓누른다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jet Li",
+    "role": "Chen Zhen",
+    "note": ""
+   },
+   {
+    "name": "Shinobu Nakayama",
+    "role": "Mitsuko Yamada",
+    "note": ""
+   },
+   {
+    "name": "Chin Siu-Ho",
+    "role": "Hou Ting-En",
+    "note": ""
+   },
+   {
+    "name": "Billy Chow Bei-lei",
+    "role": "General Fujita",
+    "note": ""
+   }
+  ],
+  "director": "Gordon Chan",
+  "poster": "posters/fistoflegend.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "직접 상대의 실력을 확인한 진진은 곽원갑의 죽음에 의문을 품고, 단순한 패배로 설명할 수 없는 흔적을 조사한다. 하지만 뛰어난 실력으로 주목받을수록 정무관을 맡은 사부의 아들과 긴장이 생기고, 일본인 연인 미쓰코와의 관계마저 주변의 반발을 부른다. 사부의 명예를 되찾으려는 움직임은 정무관을 겨냥한 더 큰 모략과 맞물리며 진진을 궁지로 몰아넣는다. 그는 국적만으로 적과 아군을 나누는 시선 속에서 자신이 지켜야 할 무도와 사람을 선택해야 한다.",
+  "yt": false,
+  "aliases": [
+   "정무문"
+  ],
+  "pick": true
+ },
+ {
+  "id": "loveletter",
+  "rank": 196,
+  "title": "러브레터",
+  "orig": "Love Letter",
+  "year": 1995,
+  "runtime": 117,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "사랑했던 연인 후지이 이츠키가 죽은 지 2년. 그의 약혼녀 와타나베 히로코는 여전히 그를 잊지 못하고 있다. 추모식 날, 히로코는 그의 중학교 졸업 앨범에서 지금은 이미 국도가 되어 버린 그의 중학교 시절 주소를 발견한다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Miho Nakayama",
+    "role": "Hiroko Watanabe / Female Itsuki Fujii",
+    "note": ""
+   },
+   {
+    "name": "Etsushi Toyokawa",
+    "role": "Shigeru Akiba",
+    "note": ""
+   },
+   {
+    "name": "Miki Sakai",
+    "role": "Young Female Itsuki Fujii",
+    "note": ""
+   },
+   {
+    "name": "Takashi Kashiwabara",
+    "role": "Young Male Itsuki Fujii",
+    "note": ""
+   }
+  ],
+  "director": "Shunji Iwai",
+  "poster": "posters/loveletter.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그리운 마음에 안부를 묻는 편지를 띄우는 히로코. 하지만 며칠 후, 후지이 이츠키로부터 거짓말처럼 답장이 날아오고, 히로코는 편지를 보낸 그 사람이 그와 같은 이름을 지닌 여자이며 그의 중학교 동창이라는 것을 알게 된다. 후지이는 히로코의 부탁으로 중학교 시절을 추억하고, 아름다웠던 중학교 시절의 이야기가 히로코에게 편지를 통해 들려진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "reunion",
+  "rank": 197,
+  "title": "냉정과 열정 사이",
+  "orig": "冷静と情熱のあいだ",
+  "year": 2001,
+  "runtime": 125,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠",
+  "synopsis": "피렌체에서 미술품 복원사로 살아가는 준세이는 새로운 연인이 곁에 있어도 오래전 헤어진 아오이의 기억에서 벗어나지 못한다. 그녀가 밀라노에 있다는 소식에 찾아가지만, 아오이에게도 이미 함께 살아가는 다른 남자가 있다. 다",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Yutaka Takenouchi",
+    "role": "Agata Junsei",
+    "note": ""
+   },
+   {
+    "name": "Kelly Chen Hui-lin",
+    "role": "Aoi",
+    "note": ""
+   },
+   {
+    "name": "Yusuke Santamaria",
+    "role": "Takashi",
+    "note": ""
+   },
+   {
+    "name": "Ryoko Shinohara",
+    "role": "Memi",
+    "note": ""
+   }
+  ],
+  "director": "Isamu Nakae",
+  "poster": "posters/reunion.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시 일상으로 돌아온 준세이는 정성껏 복원하던 그림이 훼손되는 사건까지 겪으며 자신이 머물 곳을 잃은 듯한 혼란에 빠진다. 일본으로 돌아온 그의 마음에는 젊은 날의 사랑과 이별 당시 미처 이해하지 못했던 감정들이 되살아난다. 서로 다른 삶을 이어가던 두 사람에게 남은 것은 아오이가 서른 살이 되는 날 피렌체 두오모에서 만나기로 한 오래된 약속이다. 되돌릴 수 없는 시간 속에서, 그 약속은 두 사람이 다시 서로를 향할 이유가 될 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "pianist",
+  "rank": 198,
+  "title": "피아니스트",
+  "orig": "The Pianist",
+  "year": 2002,
+  "runtime": 150,
+  "genres": [
+   "드라마",
+   "뮤지컬"
+  ],
+  "genresRaw": [
+   "드라마",
+   "뮤지컬",
+   "전쟁",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "1939년 폴란드 바르샤바, 유명한 유대계 피아니스트 블라디슬로프 스필만은 한 인기 라디오 프로그램에서 쇼팽의 야상곡을 연주하다 폭격을 당한다. 이후 유태인인 스필만과 가족들은 게토에서 생활하지만, 결국 수용소로 향하는 기차에 몸을 싣게 된다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Adrien Brody",
+    "role": "Władysław 'Władek' Szpilman",
+    "note": ""
+   },
+   {
+    "name": "Thomas Kretschmann",
+    "role": "Captain Wilm Hosenfeld",
+    "note": ""
+   },
+   {
+    "name": "Frank Finlay",
+    "role": "Father",
+    "note": ""
+   },
+   {
+    "name": "Maureen Lipman",
+    "role": "Mother",
+    "note": ""
+   }
+  ],
+  "director": "Roman Polanski",
+  "poster": "posters/pianist.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가족들을 죽음으로 내보내고 간신히 목숨을 구한 스필만은 허기와 추위, 고독과 공포 속에서 마지막까지 생존해 나간다. 자신을 도와주던 몇몇의 사람마저 떠나고, 자신만의 은신처에서 끈질기게 생존을 유지하는 스필만. 어둠과 추위로 가득한 폐건물 속에서 은신생활 중 스필만은 우연찮게 순찰을 돌던 독일 장교에게 발각되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "grandbudapest",
+  "rank": 199,
+  "title": "그랜드 부다페스트 호텔",
+  "orig": "The Grand Budapest Hotel",
+  "year": 2014,
+  "runtime": 100,
+  "genres": [
+   "cmy",
+   "범죄"
+  ],
+  "genresRaw": [
+   "cmy",
+   "범죄",
+   "드라마",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "유럽의 그랜드 부다페스트 호텔에서 손님들을 빈틈없이 모시는 구스타브는 신입 로비보이 제로에게 일을 가르친다. 그러던 중 오랜 단골이자 연인인 부호 마담 D가 세상을 떠나고, 뜻밖에도 귀중한 명화 한 점을 그에게 남겼다는 소식이 전해진다.",
+  "why": "댓글에서 “기예르모 델 토로의 판의 미로, 피노키오 호빗-반지의 제왕 대부 시리즈 레옹 배트맨 트릴로지 마지막 황제 첨밀밀 와호장룡 무간…”(추천 22)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ralph Fiennes",
+    "role": "M. Gustave",
+    "note": ""
+   },
+   {
+    "name": "F. Murray Abraham",
+    "role": "Mr. Moustafa",
+    "note": ""
+   },
+   {
+    "name": "Tony Revolori",
+    "role": "Zero",
+    "note": ""
+   },
+   {
+    "name": "Adrien Brody",
+    "role": "Dmitri",
+    "note": ""
+   }
+  ],
+  "director": "Wes Anderson",
+  "poster": "posters/grandbudapest.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "유산을 차지하려던 아들 드미트리는 이를 받아들이지 못하고 구스타브를 어머니의 죽음과 연결된 용의자로 몰아간다. 손님을 응대하던 일상에서 밀려나 누명을 벗어야 하는 구스타브에게는, 자신을 믿고 따르는 제로가 힘이 된다. 두 사람은 거대한 재산을 둘러싼 다툼과 살인 혐의가 뒤엉킨 상황을 헤쳐 나가며 명화와 유언에 얽힌 사정을 좇는다. 품위와 예절을 놓지 않으려는 호텔 지배인과 풋내기 직원의 동행은 점점 예측하기 어려운 모험으로 번진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "lifeofpi",
+  "rank": 200,
+  "title": "라이프 오브 파이",
+  "orig": "Life of Pi",
+  "year": 2012,
+  "runtime": 127,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "fnt",
+   "fml"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "인도에서 동물원을 운영하던 ‘파이’의 가족들은 정부의 지원이 끊기자 캐나다로 이민을 준비한다.  동물들을 싣고 캐나다로 떠나는 배에 탑승한 가족들.  하지만 상상치 못한 폭풍우에 화물선은 침몰하고 가까스로 구명선에 탄 파이만 목숨을 건지게 된다.  구명 보트에는 다",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Suraj Sharma",
+    "role": "Pi Patel",
+    "note": ""
+   },
+   {
+    "name": "Irrfan Khan",
+    "role": "Adult Pi Patel",
+    "note": ""
+   },
+   {
+    "name": "Ayush Tandon",
+    "role": "Pi Patel (11-12 Years)",
+    "note": ""
+   },
+   {
+    "name": "Gautam Belur",
+    "role": "Pi Patel (5 Years)",
+    "note": ""
+   }
+  ],
+  "director": "Ang Lee",
+  "poster": "posters/lifeofpi.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "리를 다친 얼룩말과 굶주린 하이에나,  그리고 바나나 뭉치를 타고 구명보트로 뛰어든 오랑우탄이 함께 탑승해 긴장감이 감돈다.  하지만 이들 모두를 놀라게 만든 진짜 주인공은  보트 아래에 몸을 숨기고 있었던 벵갈 호랑이 ‘리처드 파커’!  시간이 갈수록 배고픔에 허덕이는 동물들은 서로를 공격하고  결국 리처드 파커와 파이만이 배에 남게 된다.  파이는 배에서 발견한 생존 지침서를 바탕으로  점차 ‘리처드 파커’와 함께 바다 위에서 살아가는 법을 습득하게 된다.  그리고 태평양 한가운데서..  집채 만한 고래와 빛을 내는 해파리, 하늘을 나는 물고기, 그리고 미어캣이 사는 신비의 섬 등  그 누구도 보지 않고서는 믿을 수 없는 놀라운 사건들을 겪게 되는데…!",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dune",
+  "rank": 201,
+  "title": "듄",
+  "orig": "Dune",
+  "year": 2021,
+  "runtime": 155,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "SF"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "10191년, 아트레이데스 가문의 후계자인 폴은 시간과 공간을 초월해 과거와 미래를 모두 볼 수 있고, 더 나은 미래를 만들 유일한 구원자인 예지된 자의 운명을 타고났다. 그리고 어떤 계시처럼 매일 꿈에서 아라키스의 행성에 있는 한 여인을 만난다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Timothée Chalamet",
+    "role": "Paul Atreides",
+    "note": ""
+   },
+   {
+    "name": "Rebecca Ferguson",
+    "role": "Lady Jessica Atreides",
+    "note": ""
+   },
+   {
+    "name": "Oscar Isaac",
+    "role": "Duke Leto Atreides",
+    "note": ""
+   },
+   {
+    "name": "Jason Momoa",
+    "role": "Duncan Idaho",
+    "note": ""
+   }
+  ],
+  "director": "Denis Villeneuve",
+  "poster": "posters/dune.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "귀족들이 지지하는 아트레이데스 가문에 대한 황제의 질투는 폴과 그 일족들을 죽음이 기다리는 아라키스로 이끄는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "gonegirl",
+  "rank": 202,
+  "title": "나를 찾아줘",
+  "orig": "Gone Girl",
+  "year": 2014,
+  "runtime": 149,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "모두가 부러워하는 삶을 살아가는 완벽한 커플인 닉과 에이미. 결혼 5주년 기념일 아침, 에이미가 흔적도 없이 실종된다. 유년시절 어린이 동화 시리즈 어메이징 에이미의 실제 여주인공이었던  유명인사 아내가 사라지자, 세상은 그녀의 실종사건으로 떠들썩해진다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ben Affleck",
+    "role": "Nick Dunne",
+    "note": ""
+   },
+   {
+    "name": "Rosamund Pike",
+    "role": "Amy Dunne",
+    "note": ""
+   },
+   {
+    "name": "Neil Patrick Harris",
+    "role": "Desi Collings",
+    "note": ""
+   },
+   {
+    "name": "Tyler Perry",
+    "role": "Tanner Bolt",
+    "note": ""
+   }
+  ],
+  "director": "David Fincher",
+  "poster": "posters/gonegirl.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "한편 경찰은 에이미가 결혼기념일 선물로 숨겨뒀던 편지와 함께  곳곳에서 드러나는 단서들로 남편 닉을 유력한 용의자로 지목한다. 미디어들이 살인 용의자 닉의 일거수일투족을 보도하기 시작하고, 시간이 갈수록 세상의 관심이 그에게 더욱 집중되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "inglorious",
+  "rank": 203,
+  "title": "바스터즈: 거친 녀석들",
+  "orig": "Inglourious Basterds",
+  "year": 2009,
+  "runtime": 153,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "2차 세계 대전, 나치의 잔인하고 폭력적인 행태에 분개한 미군 알도 레인 중위는 당한 만큼 돌려준다는 강렬한 신념으로 최고의 재능을 가진 8명의 대원을 모아 바스터즈란 군단을 만들어 나치가 점령한 프랑스에 잠입해 복수를 시작한다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Brad Pitt",
+    "role": "LT. Aldo Raine",
+    "note": ""
+   },
+   {
+    "name": "Mélanie Laurent",
+    "role": "Shosanna",
+    "note": ""
+   },
+   {
+    "name": "Christoph Waltz",
+    "role": "COL. Hans Landa",
+    "note": ""
+   },
+   {
+    "name": "Eli Roth",
+    "role": "SGT. Donny Donowitz",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/inglorious.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 알도 레인 중위는 독일의 여배우이자 영국의 더블 스파이인 브리짓에게 뜻밖의 소식을 듣는다. 나치 수뇌부가 모두 참석하는 독일 전쟁 영화의 프리미어에 히틀러도 참석을 한다는 것. 한 번에 나치를 모두 쓸어버릴 계획으로 바스터즈는 이탈리아 영화 관계자로 분장해 극장으로 향하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "therewillbeblood",
+  "rank": 204,
+  "title": "데어 윌 비 블러드",
+  "orig": "There Will Be Blood",
+  "year": 2007,
+  "runtime": 158,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "은을 찾아 땅속으로 내려갔다 올라오길 반복하는 남자 다니엘 플레인뷰는 갑작스런 사고로 다리를 다친다. 이후 그는 또 다른 사고로 목숨을 잃은 동료의 아들과 함께 산다. 석유가 있는 곳을 찾아 미국의 서부를 오가는 그는 리틀 보스턴에 석유가 있다",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Daniel Day-Lewis",
+    "role": "Daniel Plainview",
+    "note": ""
+   },
+   {
+    "name": "Paul Dano",
+    "role": "Paul Sunday / Eli Sunday",
+    "note": ""
+   },
+   {
+    "name": "Kevin J. O'Connor",
+    "role": "Henry",
+    "note": ""
+   },
+   {
+    "name": "Ciarán Hinds",
+    "role": "Fletcher Hamilton",
+    "note": ""
+   }
+  ],
+  "director": "Paul Thomas Anderson",
+  "poster": "posters/therewillbeblood.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 엘라이의 제보에 아들과 함께 리틀 보스턴으로 향한다. 리틀 보스턴은 목사 엘라이를 중심으로 한 광신도적 교인들이 주민의 대부분이다. 다니엘은 주민들의 반대에 부딪히며 땅을 사고, 유정탑을 쌓으며, 배송관을 만들어 석유 발굴에 나서는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "requiem",
+  "rank": 205,
+  "title": "레퀴엠",
+  "orig": "Requiem for a Dream",
+  "year": 2000,
+  "runtime": 102,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "뉴욕 코니아일랜드에 홀로 사는 미망인 사라는 TV 퀴즈 쇼를 보는 것이 유일한 낙이다. 어느 날 그 쇼에 출연할 기회가 생겼다는 연락을 받은 사라는 아들의 졸업식 때 입었던 빨간 드레스를 다시 입기 위해 다이어트 약에 손을 댄다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ellen Burstyn",
+    "role": "Sara Goldfarb",
+    "note": ""
+   },
+   {
+    "name": "Jared Leto",
+    "role": "Harry Goldfarb",
+    "note": ""
+   },
+   {
+    "name": "Jennifer Connelly",
+    "role": "Marion Silver",
+    "note": ""
+   },
+   {
+    "name": "Marlon Wayans",
+    "role": "Tyrone C. Love",
+    "note": ""
+   }
+  ],
+  "director": "Darren Aronofsky",
+  "poster": "posters/requiem.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "한편 사라의 아들 해리는 연인 마리온, 친구 타이론과 함께 마약 거래로 한몫 잡아 새 인생을 시작하겠다는 꿈을 꾼다. 처음에는 모든 것이 순조로워 보이고 각자의 꿈도 손에 잡힐 듯하지만, 약에 대한 의존이 깊어질수록 네 사람의 일상과 정신은 조금씩 균열을 일으키기 시작한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "blackswan",
+  "rank": 206,
+  "title": "블랙스완",
+  "orig": "Black Swan",
+  "year": 2010,
+  "runtime": 108,
+  "genres": [
+   "드라마",
+   "hrr"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hrr",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "뉴욕 발레단의 니나는 엄격한 어머니와 함께 살며 연습에만 몰두해 왔고, 새로운 백조의 호수에서 주역을 맡을 기회를 기다린다. 예술감독 토마스는 순수한 백조와 관능적인 흑조를 모두 표현할 무용수를 원하지만, 니나의 정교한 춤에서는 통제를 벗어나는 힘을 찾지 못한다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Natalie Portman",
+    "role": "Nina Sayers / The Swan Queen",
+    "note": ""
+   },
+   {
+    "name": "Mila Kunis",
+    "role": "Lily / The Black Swan",
+    "note": ""
+   },
+   {
+    "name": "Vincent Cassel",
+    "role": "Thomas Leroy / The Gentleman",
+    "note": ""
+   },
+   {
+    "name": "Barbara Hershey",
+    "role": "Erica Sayers / The Queen",
+    "note": ""
+   }
+  ],
+  "director": "Darren Aronofsky",
+  "poster": "posters/blackswan.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "마침내 배역을 얻은 니나는 기대에 부응하려 애쓰면서도 자신에게 없는 흑조의 감각 때문에 점점 더 압박을 느낀다. 자유롭고 대담한 신입 단원 릴리는 그런 니나에게 가까이 다가오는 동시에 역할을 빼앗을 수도 있는 경쟁자로 보인다. 연습실의 긴장과 어머니의 간섭이 일상까지 파고들자, 니나는 자신의 몸과 주변에서 이상한 변화를 감지한다. 무대에 오를 날이 다가올수록 완벽함을 향한 집착과 두려움은 구분하기 어려워진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "spygame",
+  "rank": 207,
+  "title": "스파이 게임",
+  "orig": "Spy Game",
+  "year": 2001,
+  "runtime": 126,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "은퇴를 앞둔 CIA 요원 네이선 뮈어는 자신이 발탁하고 훈련시킨 톰 비숍이 중국에서 붙잡혀 하루 뒤 처형된다는 소식을 듣는다. 비숍이 승인받지 않은 구출 작전을 벌인 탓에, 중국과의 무역 협상을 앞둔 수뇌부는 개입을 피할 명분부터 찾는다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert Redford",
+    "role": "Nathan Muir",
+    "note": ""
+   },
+   {
+    "name": "Brad Pitt",
+    "role": "Tom Bishop",
+    "note": ""
+   },
+   {
+    "name": "Catherine McCormack",
+    "role": "Elizabeth Hadley",
+    "note": ""
+   },
+   {
+    "name": "Stephen Dillane",
+    "role": "Charles Harker",
+    "note": ""
+   }
+  ],
+  "director": "Tony Scott",
+  "poster": "posters/spygame.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "회의실로 불려 간 뮈어는 비숍을 처음 만난 베트남부터 베를린과 베이루트에서 함께 수행했던 임무를 설명한다. 그 기억 속에는 목숨을 걸고 쌓은 신뢰와, 임무를 위해 사람을 희생시킬 수 있는지를 둘러싼 두 사람의 충돌이 남아 있다. 뮈어는 과거를 이야기하는 동안에도 감시의 눈을 피해 정보를 모으며 제자를 살릴 방법을 계산한다. 적지의 감옥과 본부의 회의실을 사이에 두고, 그의 마지막 근무일이 숨 가쁘게 흘러간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "saw",
+  "rank": 208,
+  "title": "쏘우",
+  "orig": "Saw",
+  "year": 2004,
+  "runtime": 103,
+  "genres": [
+   "범죄",
+   "hrr"
+  ],
+  "genresRaw": [
+   "범죄",
+   "hrr",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "낡은 욕실에서 깨어난 아담은 발목이 쇠사슬로 묶여 있고, 방 반대편에는 의사 고든이 같은 처지로 갇혀 있음을 알게 된다. 두 사람 사이에는 피투성이 시신과 총, 녹음기가 놓여 있지만 누구도 자신들이 이곳에 온 이유를 기억하지 못한다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Leigh Whannell",
+    "role": "Adam",
+    "note": ""
+   },
+   {
+    "name": "Cary Elwes",
+    "role": "Lawrence Gordon",
+    "note": ""
+   },
+   {
+    "name": "Tobin Bell",
+    "role": "Jigsaw",
+    "note": ""
+   },
+   {
+    "name": "Danny Glover",
+    "role": "David Tapp",
+    "note": ""
+   }
+  ],
+  "director": "James Wan",
+  "poster": "posters/saw.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "주머니 속 테이프는 고든에게 정해진 시간 안에 아담을 죽이지 않으면 가족이 위험해진다는 잔혹한 조건을 전한다. 고든은 이 상황이 사람들을 극한의 선택으로 몰아넣는 연쇄범죄와 닮았다는 사실을 깨닫고, 둘은 기억과 단서를 맞추기 시작한다. 그러나 방 안에 숨겨진 물건들이 하나씩 드러날수록 협력해야 할 상대를 향한 의심도 커진다. 문은 닫혀 있고 시간은 줄어드는 가운데, 누군가 설계한 게임이 두 사람의 생존 본능을 끝까지 몰아붙인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "mist",
+  "rank": 209,
+  "title": "미스트",
+  "orig": "The Mist",
+  "year": 2007,
+  "runtime": 125,
+  "genres": [
+   "hrr",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "hrr",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "마켓에서 물건을 고르는 도중 동네 노인이 피를 흘리면서 “안개 속에 무언가가 있다!!” 뛰쳐 들어왔다. 마트 밖은 이미 아무것도 보이지 않는 정체 불명의 안개로 뒤덮혔고, 정체불명 거대한 괴생물체의 공격을 받는다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Thomas Jane",
+    "role": "David Drayton",
+    "note": ""
+   },
+   {
+    "name": "Laurie Holden",
+    "role": "Amanda Dunfrey",
+    "note": ""
+   },
+   {
+    "name": "Toby Jones",
+    "role": "Ollie Weeks",
+    "note": ""
+   },
+   {
+    "name": "Marcia Gay Harden",
+    "role": "Mrs. Carmody",
+    "note": ""
+   }
+  ],
+  "director": "Frank Darabont",
+  "poster": "posters/mist.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "마트 안에는 주민들과 데이빗, 그의 아들 빌리가 고립되었고, 지금 밖으로 나간다면 모두 죽는다는 미친 예언자가 그곳을 더욱 절망스럽게 만든다. 몇 시간 뒤 그들은 믿을 수 없는 괴물들의 등장으로 목숨의 위협을 받고, 살기 위해 살아 남기 위해 싸우기로 결심한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "goodwillhunting",
+  "rank": 210,
+  "title": "굿 윌 헌팅",
+  "orig": "Good Will Hunting",
+  "year": 1997,
+  "runtime": 126,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "보스턴의 대학 청소부 윌은 누구도 쉽게 풀지 못하는 수학 문제를 혼자 해결하는 천재다. 그의 재능을 발견한 램보 교수는 폭행 사건으로 감옥에 갈 처지가 된 윌에게 수학 연구와 심리 상담을 받는 조건으로 기회를 마련한다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Matt Damon",
+    "role": "Will Hunting",
+    "note": ""
+   },
+   {
+    "name": "Robin Williams",
+    "role": "Sean Maguire",
+    "note": ""
+   },
+   {
+    "name": "Ben Affleck",
+    "role": "Chuckie Sullivan",
+    "note": ""
+   },
+   {
+    "name": "Stellan Skarsgård",
+    "role": "Gerald Lambeau",
+    "note": ""
+   }
+  ],
+  "director": "Gus Van Sant",
+  "poster": "posters/goodwillhunting.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 어린 시절의 상처 때문에 타인을 믿지 못하는 윌은 날카로운 말과 지식으로 상담자들을 밀어내며, 자신의 미래에도 무심한 척한다. 램보는 오랜 친구인 심리학 교수 숀에게 도움을 청하고, 숀은 윌의 도발에 맞서면서도 그의 말을 끝까지 들으려 한다. 사랑하는 사람을 잃은 숀과 버림받는 일이 두려운 윌은 서로의 경험을 이야기하며, 쉽게 드러내지 못했던 감정에 다가간다. 남들이 원하는 성공과 자신이 바라는 삶 사이에서, 윌은 처음으로 스스로에게 답해야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "thefall",
+  "rank": 211,
+  "title": "더 폴: 오디어스와 환상의 문",
+  "orig": "The Fall",
+  "year": 2006,
+  "runtime": 117,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "fnt"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "무성영화 시대의 할리우드를 배경으로, 스턴트맨 로이는 같은 병원에 입원한 호기심 많은 어린 소녀 알렉산드리아와 친구가 되고, 매일 다섯 무법자의 환상적인 모험 이야기를 해준다. 이야기는 현실과 상상이 뒤섞이면서 알렉산드리아를 신비의 세계로 데려간다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Lee Pace",
+    "role": "Roy Walker / Black Bandit",
+    "note": ""
+   },
+   {
+    "name": "Catinca Untaru",
+    "role": "Alexandria / Bandit's daughter",
+    "note": ""
+   },
+   {
+    "name": "Justine Waddell",
+    "role": "Nurse Evelyn / Sister Evelyn",
+    "note": ""
+   },
+   {
+    "name": "Daniel Caltagirone",
+    "role": "Sinclair / Governor Odious",
+    "note": ""
+   }
+  ],
+  "director": "Tarsem Singh",
+  "poster": "posters/thefall.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "yt": false,
+  "aliases": [
+   "더 폴"
+  ],
+  "pick": true
+ },
+ {
+  "id": "unjust",
+  "rank": 212,
+  "title": "부당거래",
+  "orig": "부당거래",
+  "year": 2010,
+  "runtime": 119,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 티빙",
+  "synopsis": "어린이를 노린 연쇄 살인 사건으로 온 나라가 들끓지만, 경찰은 범인을 잡지 못한 채 거센 압박을 받는다. 유력한 용의자마저 수사 도중 사망하자 상부는 광역수사대 형사 최철기에게 사건을 종결할 범인을 만들어 내라는 은밀한 제안을 건넨다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Hwang Jung-min",
+    "role": "Choi Cheol-gi",
+    "note": ""
+   },
+   {
+    "name": "Ryoo Seung-bum",
+    "role": "Joo Yang",
+    "note": ""
+   },
+   {
+    "name": "Yoo Hai-jin",
+    "role": "Jang Seok-goo",
+    "note": ""
+   },
+   {
+    "name": "Cheon Ho-jin",
+    "role": "Chief Kang",
+    "note": ""
+   }
+  ],
+  "director": "Ryoo Seung-wan",
+  "poster": "posters/unjust.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "승진의 벽 앞에서 좌절해 온 철기는 자신의 후원자인 건설업자 장석구를 끌어들여 위험한 거래를 추진한다. 한편 자신과 연결된 기업인이 철기의 수사로 곤경에 처하자 검사 주양은 그를 압박할 약점을 찾기 시작한다. 경찰과 검찰, 사업가가 각자의 이익을 위해 서로의 비밀을 움켜쥐면서 작은 타협은 더 큰 협박과 요구로 번져 간다. 사건을 끝내려던 사람들은 진범보다 서로를 경계하며, 누구도 먼저 손을 놓을 수 없는 거래에 묶인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "isawthedevil",
+  "rank": 213,
+  "title": "악마를 보았다",
+  "orig": "악마를 보았다",
+  "year": 2010,
+  "runtime": 144,
+  "genres": [
+   "액션",
+   "hrr"
+  ],
+  "genresRaw": [
+   "액션",
+   "hrr",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 디즈니+ · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "국정원 경호요원 수현은 약혼녀 주연이 잔인하게 살해당하자 자신에게 가장 소중한 사람을 지켜내지 못했다는 자괴감과 분노로 가장 고통스러운 복수를 다짐한다. 수현은 연쇄살인마 장경철이 범인임을 알아내고 죽을 만큼의 고통만 가하고 놓아주기를 반복하며 처절한 응징을 시작한다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Lee Byung-hun",
+    "role": "Kim Soo-hyeon",
+    "note": ""
+   },
+   {
+    "name": "Choi Min-sik",
+    "role": "Kyung-chul",
+    "note": ""
+   },
+   {
+    "name": "Jeon Kuk-hwan",
+    "role": "Squad Chief Jang",
+    "note": ""
+   },
+   {
+    "name": "Cheon Ho-jin",
+    "role": "Section Chief Oh",
+    "note": ""
+   }
+  ],
+  "director": "Kim Jee-woon",
+  "poster": "posters/isawthedevil.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나, 악마보다 더 악랄한 살인마 장경철은 난생 처음 만난 대등한 적수의 출현을 즐기며 반격에 나서기 시작하는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "witch",
+  "rank": 214,
+  "title": "마녀",
+  "orig": "마녀",
+  "year": 2018,
+  "runtime": 126,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "SF",
+   "eur"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "10년 전 의문의 사고가 일어난 시설에서 홀로 탈출한 후 모든 기억을 잃은 자윤. 나이도, 이름도 모르는 자신을 거두고 키워준 노부부의 보살핌으로  씩씩하고 밝은 여고생으로 자라났다.",
+  "why": "댓글에서 “오오오 타란티노 데이빗핀처 드니 빌뇌브.. 인기 많고 저도 이분들로 영화 시작했어요 대학교 2학년때 ㅎㅎ 막 하루 영화 6편씩…”(추천 41)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Kim Da-mi",
+    "role": "Koo Ja-yoon",
+    "note": ""
+   },
+   {
+    "name": "Cho Min-soo",
+    "role": "Dr. Baek",
+    "note": ""
+   },
+   {
+    "name": "Park Hee-soon",
+    "role": "Choi",
+    "note": ""
+   },
+   {
+    "name": "Choi Woo-shik",
+    "role": "Gui Gong-ja / Nobleman",
+    "note": ""
+   }
+  ],
+  "director": "Park Hoon-jung",
+  "poster": "posters/witch.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어려운 집안사정을 돕기 위해 상금이 걸린 오디션 프로그램에 출연한 자윤, 방송이 나간 직후부터 의문의 인물들이 그녀 앞에 나타난다. 자윤의 주변을 맴돌며 날카롭게 지켜보는 남자 귀공자, 그리고 과거 사고가 일어난 시점부터 사라진 아이를 찾던 닥터 백과 미스터 최까지 자신은 전혀 기억하지 못하는 그들의 등장으로, 자윤은 혼란에 휩싸이게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "welcometony",
+  "rank": 215,
+  "title": "웰컴 투 뉴욕",
+  "orig": "Welcome to New York",
+  "year": 2014,
+  "runtime": 125,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "실제 IMF 총재 스캔들(DSK 사건)을 모티프로, 성범죄 혐의로 추락하는 프랑스 유력 정치인의 하룻밤을 그린 드라마.",
+  "why": "댓글에서 “웰컴투뉴욕: 지금 채널 시네마천국에서 시청 중. 제라드드 파르디유가 도미니크 슈트라우스-칸(전 IMF 총재)을 연기하네요. 프…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "제라르 드파르디유",
+    "role": "",
+    "note": ""
+   },
+   {
+    "name": "재클린 비셋",
+    "role": "",
+    "note": ""
+   }
+  ],
+  "director": "아벨 페라라",
+  "poster": "",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "프랑스 유력 대선 후보로 거론되던 국제기구 수장이 뉴욕의 호텔에서 성폭행 혐의로 체포되며 벌어지는 이야기. 아벨 페라라 감독이 2014년 칸 영화제에서 공개했다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "minority",
+  "rank": 216,
+  "title": "마이너리티 리포트",
+  "orig": "Minority Report",
+  "year": 2002,
+  "runtime": 145,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "Apple TV · 왓챠",
+  "synopsis": "2054년 워싱턴에서는 예지자들이 보여 주는 미래를 분석해 살인이 벌어지기 전에 범인을 체포하는 프리크라임이 운영된다. 아들을 잃은 상처를 안고 살아가는 팀장 존 앤더튼은 이 제도를 굳게 믿으며 수많은 범죄를 막아 왔다.",
+  "why": "댓글에서 “톰크루즈 좋아하면 마이너리티리포트를 봐야죠”(추천 14)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Chief John Anderton",
+    "note": ""
+   },
+   {
+    "name": "Colin Farrell",
+    "role": "Danny Witwer",
+    "note": ""
+   },
+   {
+    "name": "Samantha Morton",
+    "role": "Agatha",
+    "note": ""
+   },
+   {
+    "name": "Max von Sydow",
+    "role": "Director Lamar Burgess",
+    "note": ""
+   }
+  ],
+  "director": "Steven Spielberg",
+  "poster": "posters/minority.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 어느 날 자신이 한 번도 만난 적 없는 남자를 살해한다는 예측이 나오면서 그는 하루아침에 동료들의 추적 대상이 된다. 아직 저지르지 않은 범죄로 붙잡힐 수 없는 앤더튼은 감시망을 피해 달아나며 예언에 나타난 남자의 정체를 찾는다. 완벽하다고 여겼던 기록들을 의심하기 시작할수록 자신의 과거와 시스템의 빈틈이 뜻밖의 모습으로 이어진다. 정해진 범행 시각이 다가오는 가운데 그는 미래를 바꿀 선택이 남아 있는지 확인해야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "knightandday",
+  "rank": 217,
+  "title": "나잇 & 데이",
+  "orig": "Knight and Day",
+  "year": 2010,
+  "runtime": 109,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "자동차 부품을 구한 뒤 동생의 결혼식에 맞춰 집으로 돌아가려던 준은 공항에서 매력적이지만 어딘가 수상한 로이 밀러와 마주친다. 우연히 같은 비행기에 탄 두 사람 사이에 호감이 싹트지만, 준이 잠시 자리를 비운 사이 기내는 믿기 어려운 혼란에 빠진다.",
+  "why": "댓글에서 “나잇앤데이 재밌음”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Roy Miller",
+    "note": ""
+   },
+   {
+    "name": "Cameron Diaz",
+    "role": "June Havens",
+    "note": ""
+   },
+   {
+    "name": "Peter Sarsgaard",
+    "role": "Fitzgerald",
+    "note": ""
+   },
+   {
+    "name": "Viola Davis",
+    "role": "CIA Director Isabel George",
+    "note": ""
+   }
+  ],
+  "director": "James Mangold",
+  "poster": "posters/knightandday.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "자신이 비밀요원이라는 로이는 준에게 앞으로 나타날 사람들을 믿지 말라고 경고하고 그녀를 위험에서 구해낸다. 그러나 정보기관은 오히려 로이가 배신자라고 말하고, 준은 누구의 설명이 진짜인지 판단할 수 없어진다. 평범한 귀갓길은 첨단 기술을 둘러싼 추격전으로 바뀌어 낯선 나라와 은신처를 오가는 여행이 된다. 언제나 여유로운 로이를 따라가야 살아남을 것 같지만, 준은 자신의 목숨을 맡긴 남자가 무엇을 숨기는지 알아야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "magnolia",
+  "rank": 218,
+  "title": "매그놀리아",
+  "orig": "Magnolia",
+  "year": 1999,
+  "runtime": 189,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "로스앤젤레스의 어느 날, 죽음을 앞둔 제작자 얼은 간호사 필에게 오래전 등을 돌린 아들을 찾아달라고 부탁한다. 아들 프랭크는 여자를 유혹하는 방법을 강연하며 성공했지만, 인터뷰에서 가족 이야기가 나오자 감추고 싶던 과거와 마주한다. 얼의 젊은 아내 린다",
+  "why": "댓글에서 “톰크루즈 좋아하면 매그놀리아를 봐야죠 왜 아무도 말 안해줘잉”(추천 8)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Frank T.J. Mackey",
+    "note": ""
+   },
+   {
+    "name": "Philip Baker Hall",
+    "role": "Jimmy Gator",
+    "note": ""
+   },
+   {
+    "name": "Philip Seymour Hoffman",
+    "role": "Phil Parma",
+    "note": ""
+   },
+   {
+    "name": "Julianne Moore",
+    "role": "Linda Partridge",
+    "note": ""
+   }
+  ],
+  "director": "Paul Thomas Anderson",
+  "poster": "posters/magnolia.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 돈 때문에 시작한 결혼에서 뒤늦게 사랑을 깨닫고 자신의 과거에 죄책감을 느낀다. 병을 숨긴 채 퀴즈쇼를 진행하는 지미 주변에는 상금을 기대하는 아버지에게 시달리는 소년과 한때 신동이었던 남자가 있다. 지미와 멀어진 딸 클라우디아의 집에는 소란 신고를 받은 경찰 짐이 찾아와 불안해 보이는 그녀에게 조심스럽게 다가간다. 누구에게도 말하지 못한 후회와 외로움이 쌓여가는 동안, 서로 닿을 것 같지 않던 사람들의 하루가 엇갈린다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "americanmade",
+  "rank": 219,
+  "title": "아메리칸 메이드",
+  "orig": "American Made",
+  "year": 2017,
+  "runtime": 115,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "반복되는 비행에 싫증 난 민항기 조종사 배리 씰에게 CIA 요원 몬티 쉐퍼가 은밀한 정찰 비행을 제안한다. 남다른 조종 실력으로 중앙아메리카를 누비게 된 배리는 위험한 임무에서 새로운 짜릿함과 기회를 발견한다.",
+  "why": "댓글에서 “아메리칸메이드 굿”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Barry Seal",
+    "note": ""
+   },
+   {
+    "name": "Domhnall Gleeson",
+    "role": "Monty 'Schafer'",
+    "note": ""
+   },
+   {
+    "name": "Sarah Wright",
+    "role": "Lucy Seal",
+    "note": ""
+   },
+   {
+    "name": "Jesse Plemons",
+    "role": "Sheriff Downing",
+    "note": ""
+   }
+  ],
+  "director": "Doug Liman",
+  "poster": "posters/americanmade.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러던 중 마약 조직이 귀국편에 코카인을 실어 달라며 거액을 내밀자, 그는 정부를 위한 비행에 자신만의 장사를 덧붙인다. 밀수로 돈이 쏟아지고 가족의 생활은 달라지지만, 무기 운송까지 맡게 된 배리는 서로 다른 세력의 요구를 동시에 맞춰야 한다. CIA의 묵인과 범죄 조직의 신뢰를 믿고 사업을 키울수록 수사기관의 시선도 그의 비행장으로 향한다. 양쪽 모두에게 필요한 사람이라 여겼던 조종사에게, 넘쳐나는 돈보다 위험한 것은 누구도 영원한 편이 아니라는 사실이다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "abouttime",
+  "rank": 220,
+  "title": "어바웃 타임",
+  "orig": "About Time",
+  "year": 2013,
+  "runtime": 123,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "fnt",
+   "rma",
+   "SF",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "연애에 서툰 청년 팀은 아버지에게서 집안의 남자들이 자신이 살아온 과거로 돌아갈 수 있다는 비밀을 듣는다. 어색했던 순간을 고칠 수 있다는 사실에 들뜬 그는 이 능력을 사랑을 찾는 데 쓰기로 하고, 변호사가 되기 위해 런던으로 향한다.",
+  "why": "댓글에서 “제 인생관을 바꾼 영화 About time”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Domhnall Gleeson",
+    "role": "Tim Lake",
+    "note": ""
+   },
+   {
+    "name": "Rachel McAdams",
+    "role": "Mary",
+    "note": ""
+   },
+   {
+    "name": "Bill Nighy",
+    "role": "Dad",
+    "note": ""
+   },
+   {
+    "name": "Tom Hollander",
+    "role": "Harry",
+    "note": ""
+   }
+  ],
+  "director": "Richard Curtis",
+  "poster": "posters/abouttime.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어둠 속에서 식사하는 식당에서 메리를 만난 팀은 그녀에게 반하지만, 다른 사람을 도우려 시간을 바꾼 탓에 첫 만남까지 사라진다. 다시 메리를 찾아 나선 그는 실수를 되돌리고 기회를 붙잡으며 조금씩 그녀와 가까워진다. 그러나 원하는 장면만 고쳐 쓸 수 있을 것 같던 능력은 주변 사람들의 삶에도 예상하지 못한 변화를 남긴다. 사랑하는 사람들과 완벽한 시간을 보내고 싶은 팀은 되돌릴 수 있는 순간과 마음대로 할 수 없는 삶의 차이를 배워 간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "banshees",
+  "rank": 221,
+  "title": "이니셰린의 밴시",
+  "orig": "The Banshees of Inisherin",
+  "year": 2022,
+  "runtime": 114,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "아일랜드의 외딴 섬마을 이니셰린. 주민 모두가 인정하는 절친 파우릭과 콜름은 하루도 빠짐없이 함께 술을 마시며 수다를 떨 정도로 다정하고 돈독한 사이다. 어느 날, 돌연 파우릭에게 절교를 선언하는 콜름.",
+  "why": "댓글에서 “이니셰린의 밴시”(추천 3)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Colin Farrell",
+    "role": "Pádraic Súilleabháin",
+    "note": ""
+   },
+   {
+    "name": "Brendan Gleeson",
+    "role": "Colm Doherty",
+    "note": ""
+   },
+   {
+    "name": "Kerry Condon",
+    "role": "Siobhán Súilleabháin",
+    "note": ""
+   },
+   {
+    "name": "Barry Keoghan",
+    "role": "Dominic Kearney",
+    "note": ""
+   }
+  ],
+  "director": "Martin McDonagh",
+  "poster": "posters/banshees.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "절교를 받아들일 수 없는 파우릭은 그를 찾아가 이유를 묻지만 돌아오는 건 변심한 친구의 차가운 한마디. 관계를 회복해 보려 할수록 상황은 더욱 악화되어 가기만 하고 평온했던 그들의 일상과 마을은 점점 파국으로 치닫는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "bttf2",
+  "rank": 222,
+  "title": "빽 투 더 퓨쳐 2",
+  "orig": "Back to the Future Part II",
+  "year": 1989,
+  "runtime": 108,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy",
+   "SF"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "우여곡절 끝에 과거에서 현재로 무사히 돌아온 마티 맥플라이는 숨 고를 겨를도 없이 에메트 브라운 박사 손에 이끌려 미래로 향하는 드로리안에 또다시 몸을 싣는다. 이유인 즉슨, 미래의 마티 주니어가 대형 사고를 쳐 감옥에 간다는 것.",
+  "why": "댓글에서 “백투더퓨처는2편이 진리 레디플레이어원 추천”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Michael J. Fox",
+    "role": "Marty McFly / Marty McFly Junior / Marlene McFly",
+    "note": ""
+   },
+   {
+    "name": "Christopher Lloyd",
+    "role": "Doctor Emmett Brown",
+    "note": ""
+   },
+   {
+    "name": "Lea Thompson",
+    "role": "Lorraine",
+    "note": ""
+   },
+   {
+    "name": "Thomas F. Wilson",
+    "role": "Biff Tannen / Griff",
+    "note": ""
+   }
+  ],
+  "director": "Robert Zemeckis",
+  "poster": "posters/bttf2.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "30년 뒤 미래인 2015년에 당도한 마티와 브라운 박사가 사건을 수습하는 동안, 마티와 원수지간인 비프 태넌이 인생을 바꿀 중요한 물건인 스포츠 연감과 함께 드로리안을 타고 과거로 사라진다. 다시 현대로 돌아온 마티와 브라운 박사는 뒤죽박죽이 되어 버린 세상에 소스라치게 놀라는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "rpo",
+  "rank": 223,
+  "title": "레디 플레이어 원",
+  "orig": "Ready Player One",
+  "year": 2018,
+  "runtime": 140,
+  "genres": [
+   "액션",
+   "SF"
+  ],
+  "genresRaw": [
+   "액션",
+   "SF"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · Apple TV · 웨이브",
+  "synopsis": "2045년, 암울한 현실과 달리 가상현실 오아시스에서는 누구든 원하는 캐릭터로 상상하는 모든 걸 할 수 있다. 웨이드 와츠의 유일한 낙은 오아시스에 접속하는 것.",
+  "why": "댓글에서 “백투더퓨처는2편이 진리 레디플레이어원 추천”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tye Sheridan",
+    "role": "Parzival / Wade",
+    "note": ""
+   },
+   {
+    "name": "Olivia Cooke",
+    "role": "Art3mis / Samantha",
+    "note": ""
+   },
+   {
+    "name": "Ben Mendelsohn",
+    "role": "Sorrento",
+    "note": ""
+   },
+   {
+    "name": "Lena Waithe",
+    "role": "Aech / Helen",
+    "note": ""
+   }
+  ],
+  "director": "Steven Spielberg",
+  "poster": "posters/rpo.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 오아시스의 창시자인 괴짜 천재 제임스 할리데이는 자신이 가상현실 속에 숨겨둔 3개의 미션에서 우승하는 사람에게 오아시스의 소유권과 막대한 유산을 상속한다는 유언을 남기고, 그가 사랑했던 80년대 대중문화 속에 힌트가 있음을 알린다. 와츠가 첫 번째 수수께끼를 푸는 데 성공하자 이를 저지하기 위해 현실에서 살인도 마다하지 않는 IOI라는 거대 기업이 뛰어드는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "shapeofwater",
+  "rank": 224,
+  "title": "셰이프 오브 워터: 사랑의 모양",
+  "orig": "The Shape of Water",
+  "year": 2017,
+  "runtime": 119,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt",
+   "rma",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "냉전이 한창인 1962년, 말을 하지 못하는 엘라이자는 미국 비밀 연구시설에서 청소부로 일하며 규칙적인 하루를 보낸다. 그녀에게 마음을 나눌 상대는 동료 젤다와 이웃 화가 자일스뿐이지만, 어느 날 남미에서 붙잡혀 온 낯선 수중 생명체가 실험실에 들어온다.",
+  "why": "댓글에서 “셰이프오브워터”(추천 4)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sally Hawkins",
+    "role": "Elisa Esposito",
+    "note": ""
+   },
+   {
+    "name": "Michael Shannon",
+    "role": "Richard Strickland",
+    "note": ""
+   },
+   {
+    "name": "Richard Jenkins",
+    "role": "Giles",
+    "note": ""
+   },
+   {
+    "name": "Octavia Spencer",
+    "role": "Zelda Fuller",
+    "note": ""
+   }
+  ],
+  "director": "Guillermo del Toro",
+  "poster": "posters/shapeofwater.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "거칠게 통제되는 그 존재에게 엘라이자는 몰래 음식과 음악을 건네고, 수어와 눈빛으로 서로의 반응을 알아가기 시작한다. 연구진이 군사적 가치를 따지는 동안 그녀는 목소리가 없다는 이유로 다르게 대하지 않는 상대에게 이끌린다. 그러나 실험을 지휘하는 스트릭랜드가 생명체를 해부하려 하면서 둘이 나누던 만남도 위협받는다. 엘라이자는 수조 안의 그를 지키기 위해 누구도 주목하지 않던 자신의 일상 밖으로 나설 결심을 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "hatefuleight",
+  "rank": 225,
+  "title": "헤이트풀 8",
+  "orig": "The Hateful Eight",
+  "year": 2015,
+  "runtime": 168,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러",
+   "wsn"
+  ],
+  "nf": false,
+  "watch": "티빙",
+  "synopsis": "레드 락 타운으로 죄수를 이송해가던 교수형 집행인은 설원 속에서 우연히 현상금 사냥꾼, 보안관과 합류하게 된다. 거센 눈보라를 피해 산장으로 들어선 4명은 그곳에 먼저 와있던 또 다른 4명, 연합군 장교, 이방인, 리틀맨, 카우보이를 만나게 된다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Samuel L. Jackson",
+    "role": "Major Marquis Warren",
+    "note": ""
+   },
+   {
+    "name": "Kurt Russell",
+    "role": "John 'The Hangman' Ruth",
+    "note": ""
+   },
+   {
+    "name": "Jennifer Jason Leigh",
+    "role": "Daisy Domergue",
+    "note": ""
+   },
+   {
+    "name": "Walton Goggins",
+    "role": "Sheriff Chris Mannix",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/hatefuleight.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "큰 현상금이 걸린 죄수를 호시탐탐 노리는 이들에게 교수형 집행인은 경고를 하지만, 이를 비웃기라도 하듯 참혹한 독살 사건이 일어난다. 각자 숨겨둔 비밀이 하나씩 밝혀지면서 서로를 향한 불신은 커져만 가고, 팽팽한 긴장감 속에 증오의 밤은 점점 깊어지는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "reservoirdogs",
+  "rank": 226,
+  "title": "저수지의 개들",
+  "orig": "Reservoir Dogs",
+  "year": 1992,
+  "runtime": 99,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "동부 LA 폐허의 텅빈 창고 안. 대규모 보석 강도를 위해 서로를 전혀 모르는 6명의 프로갱들이 한곳에 모인다. 이들을 한 곳에 불러 모은 장본인은 프로 도둑인 죠 캐봇과 그의 아들 나이스 가이 에디. 다",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Harvey Keitel",
+    "role": "Mr. White / Larry Dimmick",
+    "note": ""
+   },
+   {
+    "name": "Tim Roth",
+    "role": "Mr. Orange / Freddy Newandyke",
+    "note": ""
+   },
+   {
+    "name": "Michael Madsen",
+    "role": "Mr. Blonde / Vic Vega",
+    "note": ""
+   },
+   {
+    "name": "Chris Penn",
+    "role": "\"Nice Guy\" Eddie Cabot",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/reservoirdogs.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이아몬드 도매상을 강탈하는 보석강도의 전 과정을 지휘하는 이 두 사람은 6명의 갱들에게 각각의 가명을 지정하고, 서로의 신분을 노출시킬 어떠한 정보 교환도 하지 말 것을 지시한다. 거사에 성공한 갱들은 그들 앞으로 돌아올 거액을 꿈구며 환호성을 지른다. 그러나 환호성도 잠시, 그들의 강도짓이 끝나기를 기다리며 문밖에 대기하고 있던 경찰을 발견한 그들은 경악하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ouatih",
+  "rank": 227,
+  "title": "원스 어폰 어 타임 인 할리우드",
+  "orig": "Once Upon a Time in... Hollywood",
+  "year": 2019,
+  "runtime": 162,
+  "genres": [
+   "cmy",
+   "다큐멘터리"
+  ],
+  "genresRaw": [
+   "cmy",
+   "다큐멘터리",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "자유의 바람이 불던 1969년 할리우드, 잊혀져 가는 액션스타 릭 달튼과 그의 스턴트 배우 겸 매니저인 클리프 부스는 과거의 영광을 되찾기 위해 고군분투하지만 새로운 스타들에 밀려 큰 성과를 거두진 못한다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Rick Dalton",
+    "note": ""
+   },
+   {
+    "name": "Brad Pitt",
+    "role": "Cliff Booth",
+    "note": ""
+   },
+   {
+    "name": "Margot Robbie",
+    "role": "Sharon Tate",
+    "note": ""
+   },
+   {
+    "name": "Emile Hirsch",
+    "role": "Jay Sebring",
+    "note": ""
+   }
+  ],
+  "director": "Quentin Tarantino",
+  "poster": "posters/ouatih.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 릭의 옆집에 할리우드에서 가장 핫한 로만 폴란스키 감독과 배우 샤론 테이트 부부가 이사 오자 릭은 새로운 기회가 생길 수도 있다고 기뻐하지만 인사조차 나누지 못한다. 형편상 더 이상 함께 일할 수 없게 된 릭과 클리프는 각자의 길을 가기로 하고 릭의 집에서 술을 거나하게 마시던 중 뜻하지 않은 낯선 방문객을 맞이하게 되는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dunkirk",
+  "rank": 228,
+  "title": "덩케르크",
+  "orig": "Dunkirk",
+  "year": 2017,
+  "runtime": 107,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "hst",
+   "스릴러",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "제2차 세계대전 당시인 1940년, 프랑스 덩케르크 지역에서 진행된 연합군 구출 작전. 영화는 세개의 시공간을 동시에 진행시킨다. 도버 해협을 건너려는 영국군을 중심으로 한 잔교에서의 일주일, 민간 선박들의 자발적 참전과 차출이 이어지는 바다",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Fionn Whitehead",
+    "role": "Tommy",
+    "note": ""
+   },
+   {
+    "name": "Tom Hardy",
+    "role": "Farrier",
+    "note": ""
+   },
+   {
+    "name": "Mark Rylance",
+    "role": "Mr. Dawson",
+    "note": ""
+   },
+   {
+    "name": "Kenneth Branagh",
+    "role": "Commander Bolton",
+    "note": ""
+   }
+  ],
+  "director": "Christopher Nolan",
+  "poster": "posters/dunkirk.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "에서의 하루, 적기를 겨냥한 스피트파이어기 전투사가 있는 하늘에서의 한 시간. 전쟁의 전방위성, 공포의 상시성과 그 압도, 개별 공간을 떠난 공포의 유사성, 그 속의 다급함이 혼재되어 있는 가운데 전쟁과 죽음에의 공포와 생존을 향한 인간적 열망을 그린다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "gangsofny",
+  "rank": 229,
+  "title": "갱스 오브 뉴욕",
+  "orig": "Gangs of New York",
+  "year": 2002,
+  "runtime": 167,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "아일랜드 이민자와 토박이 세력이 맞서는 뉴욕 파이브 포인츠에서, 어린 암스테르담은 아버지가 빌 더 부처에게 죽는 모습을 목격한다. 복수심을 품고 성장한 그는 16년 뒤 고향으로 돌아와 신분을 숨긴 채, 거리의 권력자가 된 빌의 곁으로 파고든다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Amsterdam Vallon",
+    "note": ""
+   },
+   {
+    "name": "Daniel Day-Lewis",
+    "role": "Bill 'The Butcher' Cutting",
+    "note": ""
+   },
+   {
+    "name": "Cameron Diaz",
+    "role": "Jenny Everdeane",
+    "note": ""
+   },
+   {
+    "name": "Jim Broadbent",
+    "role": "Boss Tweed",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/gangsofny.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "암스테르담의 배짱을 눈여겨본 빌이 그를 가까이 두면서, 원수를 죽이기 위한 접근은 뜻밖의 신뢰와 유대를 만들어낸다. 소매치기 제니를 향한 마음까지 더해져, 아버지에게 바친 맹세만으로는 자신의 감정을 설명하기 어려워진다. 가난한 이민자들의 분노와 전쟁을 둘러싼 갈등은 도시 곳곳에서 터져 나올 기회를 기다리고 있다. 피로 얻은 권력 앞에서 정체를 감춘 청년은 복수와 사랑, 자신을 받아준 원수 사이의 위험한 균형을 지켜야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "aviator",
+  "rank": 230,
+  "title": "에비에이터",
+  "orig": "The Aviator",
+  "year": 2004,
+  "runtime": 170,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "1920년대 후반, 막대한 유산을 물려받은 청년 하워드 휴즈는 할리우드로 건너가 전쟁 항공 영화 '지옥의 천사들'에 엄청난 돈과 시간을 쏟아붓는다. 모두가 무모하다",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Howard Hughes",
+    "note": ""
+   },
+   {
+    "name": "Cate Blanchett",
+    "role": "Katharine Hepburn",
+    "note": ""
+   },
+   {
+    "name": "Kate Beckinsale",
+    "role": "Ava Gardner",
+    "note": ""
+   },
+   {
+    "name": "John C. Reilly",
+    "role": "Noah Dietrich",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/aviator.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "고 비웃지만 그는 영화계의 거물로 떠오르고, 캐서린 헵번, 에바 가드너 같은 당대 최고의 스타들과 염문을 뿌린다. 그러나 그의 진짜 열정은 하늘에 있었다. 직접 설계한 비행기로 세계 속도 기록을 갈아치우고, 항공사 TWA를 인수해 거대 항공 재벌로 성장한 휴즈는 역사상 가장 거대한 비행정 허큘리스 제작에 도전한다. 하지만 경쟁 항공사와 정치권의 견제가 그를 옥죄어 오고, 어린 시절부터 그를 따라다닌 강박증은 성공의 정점에서 점점 그의 정신을 잠식해 간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "irishman",
+  "rank": 231,
+  "title": "아이리시맨",
+  "orig": "The Irishman",
+  "year": 2019,
+  "runtime": 209,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "hst",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "2000년, 양로원에서 쓸쓸하게 늙어가는 프랭크 시런은 1975년 빌 버팔리노의 딸 결혼식 참석을 위해 길을 떠났던 날을 회상한다. 영화는 제2차 세계대전에 참전했던 노동자 출신의 프랭크가 어떻게 청부살인업자로 활약하게 됐는지 따라가며 주변 인물과 관계를 조명한다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert De Niro",
+    "role": "Frank Sheeran",
+    "note": ""
+   },
+   {
+    "name": "Al Pacino",
+    "role": "Jimmy Hoffa",
+    "note": ""
+   },
+   {
+    "name": "Joe Pesci",
+    "role": "Russell Bufalino",
+    "note": ""
+   },
+   {
+    "name": "Harvey Keitel",
+    "role": "Angelo Bruno",
+    "note": ""
+   }
+  ],
+  "director": "Martin Scorsese",
+  "poster": "posters/irishman.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "지미 호파는 전미운수노조의 수장으로서 막강한 권력을 누리고, 프랭크 시런을 범죄로 끌어들인 러셀 버팔리노는 살해 건수를 배당하는 설계자다. 법무장관으로 지명된 로버트 케네디의 견제, 그로 인한 지미의 감옥행은 나비효과처럼 예기치 못한 결과로 이어지는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "snowpiercer",
+  "rank": 232,
+  "title": "설국열차",
+  "orig": "설국열차",
+  "year": 2013,
+  "runtime": 127,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "스릴러",
+   "SF",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠 · 티빙",
+  "synopsis": "기상 이변으로 모든 것이 꽁꽁 얼어붙은 지구, 살아남은 사람들을 태운 기차 한 대가 끝없이 궤도를 달리고 있다. 춥고 배고픈 사람들이 바글대는 빈민굴 같은 꼬리칸, 그리고 선택된 사람들이 술과 마약까지 즐기며 호화로운 객실을 뒹굴고 있는 앞쪽칸.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Chris Evans",
+    "role": "Curtis",
+    "note": ""
+   },
+   {
+    "name": "Song Kang-ho",
+    "role": "Namgoong Minsu",
+    "note": ""
+   },
+   {
+    "name": "Ed Harris",
+    "role": "Wilford",
+    "note": ""
+   },
+   {
+    "name": "John Hurt",
+    "role": "Gilliam",
+    "note": ""
+   }
+  ],
+  "director": "Bong Joon Ho",
+  "poster": "posters/snowpiercer.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "열차 안의 세상은 결코 평등하지 않다. 기차가 달리기 시작한 17년째, 꼬리칸의 젊은 지도자 커티스는 긴 세월 준비해 온 폭동을 일으킨다. 기차의 심장인 엔진을 장악하고 기차 전체를 해방시키기 위해 절대권력자 윌포드가 도사리고 있는 엔진 칸을 향해 질주하는 커티스와 꼬리칸 사람들. 그들 앞에 예기치 못한 상황들이 기다리고 있는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "okja",
+  "rank": 233,
+  "title": "옥자",
+  "orig": "Okja",
+  "year": 2017,
+  "runtime": 120,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "SF"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "강원도 산골에서 할아버지와 사는 미자에게 거대한 동물 옥자는 어린 시절부터 함께 뛰놀며 자란 가장 가까운 친구다. 둘만의 평온한 생활은 옥자를 길러 온 사업의 주인인 글로벌 기업 미란도가 찾아오면서 갑자기 끝난다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "An Seo-hyun",
+    "role": "Mija",
+    "note": ""
+   },
+   {
+    "name": "Tilda Swinton",
+    "role": "Lucy Mirando / Nancy Mirando",
+    "note": ""
+   },
+   {
+    "name": "Paul Dano",
+    "role": "Jay",
+    "note": ""
+   },
+   {
+    "name": "Steven Yeun",
+    "role": "K",
+    "note": ""
+   }
+  ],
+  "director": "Bong Joon Ho",
+  "poster": "posters/okja.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "기업이 옥자를 데려가자 미자는 할아버지의 만류를 뿌리치고 친구를 되찾기 위해 처음 보는 도시로 향한다. 그러나 미란도의 경영진과 유명 동물학자는 옥자를 홍보와 성공의 기회로 바라보고, 동물 보호 단체마저 자신들의 계획을 위해 접근한다. 누구의 도움을 믿어야 하는지 모르는 채 거대한 이해관계 사이를 헤매면서도 미자가 바라는 것은 단 하나다. 더 크고 화려한 세상으로 끌려가는 옥자를 따라, 소녀는 함께 살던 산속의 집으로 돌아갈 길을 찾는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "sympathy",
+  "rank": 234,
+  "title": "복수는 나의 것",
+  "orig": "복수는 나의 것",
+  "year": 2002,
+  "runtime": 129,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 티빙",
+  "synopsis": "선천성 청각 장애인 류에게 누나는 유일한 가족이다. 신부전증을 앓고 있는 누나는 병이 악화되어 신장을 이식하지 않으면 얼마 살 수 없다는 진단을 받는다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Song Kang-ho",
+    "role": "Dong-jin",
+    "note": ""
+   },
+   {
+    "name": "Shin Ha-kyun",
+    "role": "Ryu",
+    "note": ""
+   },
+   {
+    "name": "Bae Doona",
+    "role": "Yeong-mi",
+    "note": ""
+   },
+   {
+    "name": "Im Ji-eun",
+    "role": "Sister",
+    "note": ""
+   }
+  ],
+  "director": "Park Chan-wook",
+  "poster": "posters/sympathy.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "누나와 혈액형이 달라 이식 수술이 좌절된 류는 장기밀매단과 접촉해 자신의 신장과 전재산 천 만원을 넘겨주고 누나를 위한 신장을 받기로 하지만 모든 것이 사기로 드러난다. 누나에게 맞는 신장을 찾기 위해 돈이 필요한 류는 애인이자 운동권 학생인 영미의 말에 아이를 유괴한다. 착한 유괴라고 류를 설득해 동진의 딸을 유괴하지만 이 사실을 알게 된 류의 누이는 스스로 목숨을 끊고 우연한 사건으로 아이마저 죽게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ladyvengeance",
+  "rank": 235,
+  "title": "친절한 금자씨",
+  "orig": "친절한 금자씨",
+  "year": 2005,
+  "runtime": 115,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 티빙",
+  "synopsis": "사람들의 시선을 단번에 사로잡을 만큼 뛰어난 미모의 소유자인 금자는 20살에 죄를 짓고 감옥에 가게 된다. 어린 나이, 너무나 아름다운 외모로 인해 검거되는 순간에도 언론에 유명세를 치른다. 누구보다 성실하고 모범적인 수감생활을 보내는 금자.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Lee Young-ae",
+    "role": "Lee Geum-ja",
+    "note": ""
+   },
+   {
+    "name": "Choi Min-sik",
+    "role": "Mr. Baek",
+    "note": ""
+   },
+   {
+    "name": "Kwon Yea-young",
+    "role": "Jenny",
+    "note": ""
+   },
+   {
+    "name": "Kim Si-hoo",
+    "role": "Geun-shik",
+    "note": ""
+   }
+  ],
+  "director": "Park Chan-wook",
+  "poster": "posters/ladyvengeance.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "친절한 금자씨라는 말도 교도소에서마저 유명세를 떨치던 그녀에게 사람들이 붙여준 별명이다. 13년간의 복역을 무사히 마치고 출소하는 순간, 금자는 그 동안 치밀하게 준비해온 복수를 시작한다. 그녀가 복수하려는 인물은 자신을 죄인으로 만든 백선생. 그녀가 친절을 베풀며 도왔던 동료들은 이제 다양한 방법으로 금자의 복수를 돕는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "thirst",
+  "rank": 236,
+  "title": "박쥐",
+  "orig": "박쥐",
+  "year": 2009,
+  "runtime": 134,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt",
+   "hrr",
+   "스릴러",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠 · 티빙",
+  "synopsis": "환자들을 돌보던 신부 상현은 질병을 막을 백신 실험에 자원하지만 감염되고, 정체를 알 수 없는 피를 수혈받은 뒤 살아난다. 기적처럼 회복한 그를 찾아 사람들이 몰려드는 동안 상현은 햇빛을 견디지 못하고 피를 갈망하는 변화를 숨긴다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Song Kang-ho",
+    "role": "Priest Sang-hyeon",
+    "note": ""
+   },
+   {
+    "name": "Kim Ok-vin",
+    "role": "Tae-ju",
+    "note": ""
+   },
+   {
+    "name": "Kim Hae-sook",
+    "role": "Lady Ra",
+    "note": ""
+   },
+   {
+    "name": "Shin Ha-kyun",
+    "role": "Kang-woo",
+    "note": ""
+   }
+  ],
+  "director": "Park Chan-wook",
+  "poster": "posters/thirst.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "살인을 피하며 신앙을 지키려 애쓰는 그는 어린 시절 친구 강우와 재회하고, 친구의 집을 드나들다 아내 태주에게 이끌린다. 남편과 시어머니에게 억눌려 살던 태주 역시 상현과의 만남에서 익숙한 생활을 벗어나고 싶은 욕망을 느낀다. 서로를 향한 감정이 커질수록 상현은 사제로서 넘지 말아야 할 선과 살아남기 위해 필요한 피 사이에서 갈등한다. 타인을 구하려 내놓았던 몸이 이제 타인을 원하게 된 순간, 그의 기도와 행동은 점점 다른 곳을 향한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "decisiontoleave",
+  "rank": 237,
+  "title": "헤어질 결심",
+  "orig": "He-eo-jil gyeol-sim",
+  "year": 2022,
+  "runtime": 139,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠 · 티빙",
+  "synopsis": "산 정상에서 추락한 한 남자의 변사 사건. 담당 형사 해준은 사망자의 아내 서래와 마주하게 된다. 남편의 죽음 앞에서 특별한 동요를 보이지 않는 서래. 경찰은 보통의 유가족과는 다른 서래를 용의선상에 올린다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tang Wei",
+    "role": "Song Seo-rae",
+    "note": ""
+   },
+   {
+    "name": "Park Hae-il",
+    "role": "Jang Hae-joon",
+    "note": ""
+   },
+   {
+    "name": "Lee Jung-hyun",
+    "role": "Jeong-ahn",
+    "note": ""
+   },
+   {
+    "name": "Go Kyung-pyo",
+    "role": "Soo-wan",
+    "note": ""
+   }
+  ],
+  "director": "Park Chan-wook",
+  "poster": "posters/decisiontoleave.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "해준은 사건 당일의 알리바이 탐문과 신문, 잠복수사를 통해 서래를 알아가면서 그녀에 대한 관심이 점점 커져가는 것을 느낀다. 한편 좀처럼 속을 짐작하기 어려운 서래는 상대가 자신을 의심한다는 것을 알면서도 조금의 망설임도 없이 해준을 대하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "peppermintcandy",
+  "rank": 238,
+  "title": "박하사탕",
+  "orig": "박하사탕",
+  "year": 1999,
+  "runtime": 131,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 티빙",
+  "synopsis": "오랜만에 옛 친구들이 모인 강가의 야유회에 영호가 불쑥 나타나고, 반가운 만남을 기대했던 자리는 그의 거친 행동으로 술렁인다. 삶의 모든 것을 잃은 듯한 그는 철교 위로 올라가 돌아가고 싶다고 외치며 자신을 바라보는 사람들과 멀어진다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sul Kyung-gu",
+    "role": "Kim Yeong-ho",
+    "note": ""
+   },
+   {
+    "name": "Moon So-ri",
+    "role": "Yun Sun-im",
+    "note": ""
+   },
+   {
+    "name": "Kim Yeo-jin",
+    "role": "Hong-ja",
+    "note": ""
+   },
+   {
+    "name": "Suh Jung",
+    "role": "Miss Lee",
+    "note": ""
+   }
+  ],
+  "director": "Lee Chang-dong",
+  "poster": "posters/peppermintcandy.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "기차의 움직임을 거슬러 시간이 되감기자, 무너진 현재 뒤에 가려져 있던 영호의 지난날이 하나씩 모습을 드러낸다. 사업을 하던 때와 경찰로 지내던 시절, 군복을 입었던 젊은 날을 지나며 사랑과 일상의 관계가 어떻게 달라졌는지 보인다. 과거로 갈수록 지금의 얼굴과는 다른 청년이 나타나고, 첫사랑 순임이 건넸던 박하사탕의 기억도 되살아난다. 한 사람을 이토록 멀리 데려온 세월 속에서, 영호가 다시 붙잡고 싶은 순간은 어디에 남아 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "oasis",
+  "rank": 239,
+  "title": "오아시스",
+  "orig": "오아시스",
+  "year": 2002,
+  "runtime": 132,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 티빙",
+  "synopsis": "뺑소니 운전으로 교도소에 들어갔던 종두가 사회로 돌아온다. 그가 없는 사이 이사를 가버리고 연락을 끊었던 가족들은 종두가 찾아오자 노골적으로 적대감을 드러내며 불편해한다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sul Kyung-gu",
+    "role": "Hong Jong-du",
+    "note": ""
+   },
+   {
+    "name": "Moon So-ri",
+    "role": "Han Gong-ju",
+    "note": ""
+   },
+   {
+    "name": "Ahn Nae-sang",
+    "role": "Hong Jong-il",
+    "note": ""
+   },
+   {
+    "name": "Ryoo Seung-wan",
+    "role": "Hong Jong-sae",
+    "note": ""
+   }
+  ],
+  "director": "Lee Chang-dong",
+  "poster": "posters/oasis.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 결코 가족들을 미워하지 않는 착한 남자 종두는 자신이 저지른 교통사고의 피해자 집을 찾아가고, 그 곳에서 그의 딸인 뇌성마비 장애인 공주를 만난다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "secretsunshine",
+  "rank": 240,
+  "title": "밀양",
+  "orig": "밀양",
+  "year": 2007,
+  "runtime": 143,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠 · 티빙",
+  "synopsis": "교통사고로 남편을 잃은 신애는 어린 아들 준과 함께 남편의 고향 밀양으로 내려와 새로운 생활을 꾸리려 한다. 이사 오는 길에 차가 고장 나면서 만난 카센터 사장 종찬은 집을 구하고 피아노 학원을 마련하는 일까지 거들며 모자 곁을 맴돈다.",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jeon Do-yeon",
+    "role": "Lee Shin-ae",
+    "note": ""
+   },
+   {
+    "name": "Song Kang-ho",
+    "role": "Kim Jong-chan",
+    "note": ""
+   },
+   {
+    "name": "Jo Young-jin",
+    "role": "Park Do-seop",
+    "note": ""
+   },
+   {
+    "name": "Seon Jeong-yeop",
+    "role": "Jun",
+    "note": ""
+   }
+  ],
+  "director": "Lee Chang-dong",
+  "poster": "posters/secretsunshine.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "신애는 자신을 측은하게 바라보는 사람들 앞에서 씩씩한 모습을 보이려 애쓰지만, 낯선 마을에 뿌리내리는 일은 생각만큼 쉽지 않다. 종찬의 호의도 선뜻 받아들이지 못한 채 아들과의 일상에 기대던 그녀에게 또 다른 감당하기 어려운 사건이 닥친다. 마음을 붙일 곳을 잃어버린 신애는 고통을 견딜 답을 찾으며 사람들의 위로와 믿음에 다가간다. 누군가는 쉽게 건네는 말 앞에서, 그녀가 겪는 슬픔과 살아가야 한다는 현실은 자꾸 어긋난다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "poetry",
+  "rank": 241,
+  "title": "시",
+  "orig": "시",
+  "year": 2010,
+  "runtime": 139,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "한강을 끼고 있는 경기도의 어느 작은 도시, 낡은 서민 아파트에서 중학교에 다니는 손자와 함께 살아가는 미자. 그녀는 꽃 장식 모자부터 화사한 의상까지 치장하는 것을 좋아하고 호기심도 많은 엉뚱한 캐릭터다",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Yoon Jeong-hee",
+    "role": "Yang Mi-ja",
+    "note": ""
+   },
+   {
+    "name": "David Lee",
+    "role": "Jong-wook",
+    "note": ""
+   },
+   {
+    "name": "Kim Hee-ra",
+    "role": "Elder Kang",
+    "note": ""
+   },
+   {
+    "name": "Ahn Nae-sang",
+    "role": "Ki-beom's Father",
+    "note": ""
+   }
+  ],
+  "director": "Lee Chang-dong",
+  "poster": "posters/poetry.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "미자는 어느 날 동네 문화원에서 우연히 시 강좌를 수강하게 되며 난생 처음으로 시를 쓰게 된다. 시상을 찾기 위해 그 동안 무심히 지나쳤던 일상을 주시하며 아름다움을 찾으려 하는 미자. 지금까지 봐왔던 모든 것들이 마치 처음 보는 것 같아 소녀처럼 설렌다. 그러나, 그녀에게 예기치 못한 사건이 찾아오면서 세상이 자신의 생각처럼 아름답지만은 않다는 것을 알게 되는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "burning",
+  "rank": 242,
+  "title": "버닝",
+  "orig": "버닝",
+  "year": 2018,
+  "runtime": 148,
+  "genres": [
+   "cmy",
+   "범죄"
+  ],
+  "genresRaw": [
+   "cmy",
+   "범죄",
+   "드라마",
+   "hrr",
+   "스릴러",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 티빙",
+  "synopsis": "유통회사 알바생 종수는 배달을 갔다가 어릴 적 같은 동네에서 살았던 친구 해미를 만난다. 종수는 해미에게서 아프리카 여행을 간 동안 자기가 키우는 고양이를 돌봐 달라는 부탁을 받는다. 여행에서 돌아온 해미는 아프리카에서 만난 벤이라는 정체불명의 남자를 종수에게 소개한다",
+  "why": "댓글에서 “저도 한감독 작품들을 쭉 보는거 좋아하는데, 쿠엔틴타란티노 빠라서 전 작품(킬빌, 바스터즈:거친녀석들, 헤이트풀8, 장고, 저…”(추천 6)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Yoo Ah-in",
+    "role": "Lee Jong-su",
+    "note": ""
+   },
+   {
+    "name": "Steven Yeun",
+    "role": "Ben",
+    "note": ""
+   },
+   {
+    "name": "Jeon Jong-seo",
+    "role": "Shin Hae-mi",
+    "note": ""
+   },
+   {
+    "name": "Kim Soo-kyung",
+    "role": "Yeon-ju",
+    "note": ""
+   }
+  ],
+  "director": "Lee Chang-dong",
+  "poster": "posters/burning.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": ". 어느 날 벤은 해미와 함께 종수의 집으로 찾아와 자신의 비밀스러운 취미에 대해 고백한다. 그때부터 종수는 무서운 예감에 사로잡히게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "milliondollarbaby",
+  "rank": 243,
+  "title": "밀리언 달러 베이비",
+  "orig": "Million Dollar Baby",
+  "year": 2004,
+  "runtime": 132,
+  "genres": [
+   "드라마",
+   "spt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "spt"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "낡은 체육관을 운영하는 권투 트레이너 프랭키는 딸과 멀어진 채 사람들에게 쉽게 마음을 주지 않는다. 어느 날 서른을 넘긴 매기가 찾아와 선수가 되고 싶다고 말하지만, 그는 나이와 경험을 이유로 훈련을 맡지 않겠다고 선을 긋는다.",
+  "why": "댓글에서 “감독작품 위주라면 이게 절대 빠져서는 안됩니다 놀란 타란티노 드뇌빌뇌브 등등 이미 나온것도 좋지만, 클린트 이스트우드 : 밀리…”(추천 9)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Clint Eastwood",
+    "role": "Frankie Dunn",
+    "note": ""
+   },
+   {
+    "name": "Hilary Swank",
+    "role": "Maggie Fitzgerald",
+    "note": ""
+   },
+   {
+    "name": "Morgan Freeman",
+    "role": "Eddie Scrap-Iron Dupris",
+    "note": ""
+   },
+   {
+    "name": "Jay Baruchel",
+    "role": "Danger Barch",
+    "note": ""
+   }
+  ],
+  "director": "Clint Eastwood",
+  "poster": "posters/milliondollarbaby.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "식당에서 일하며 근근이 살아가는 매기에게 권투는 처음으로 자신이 원하는 삶을 선택할 수 있는 기회다. 거절을 듣고도 매일 체육관에 나오는 그녀를 지켜보던 전직 선수 스크랩은 조금씩 기초를 알려주며 그 끈기를 응원한다. 결국 매기의 열의를 외면하지 못한 프랭키가 훈련을 시작하자, 혼자 버티는 데 익숙했던 두 사람은 서로를 믿는 법부터 배워간다. 자신을 먼저 보호하라는 가르침과 한 번만 기회를 달라는 바람이, 링 위에서 같은 목표를 향해 움직인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "changeling",
+  "rank": 244,
+  "title": "체인질링",
+  "orig": "Changeling",
+  "year": 2008,
+  "runtime": 140,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "hst",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "1928년 로스앤젤레스에서 홀로 아들을 키우는 크리스틴 콜린스는 일을 마치고 돌아와 아홉 살 월터가 사라진 것을 알게 된다. 경찰에 신고하고 애타게 소식을 기다리던 그녀에게 다섯 달 뒤 마침내 아이를 찾았다는 연락이 온다.",
+  "why": "댓글에서 “감독작품 위주라면 이게 절대 빠져서는 안됩니다 놀란 타란티노 드뇌빌뇌브 등등 이미 나온것도 좋지만, 클린트 이스트우드 : 밀리…”(추천 9)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Angelina Jolie",
+    "role": "Christine Collins",
+    "note": ""
+   },
+   {
+    "name": "John Malkovich",
+    "role": "Rev. Gustav Briegleb",
+    "note": ""
+   },
+   {
+    "name": "Jeffrey Donovan",
+    "role": "Captain J.J. Jones",
+    "note": ""
+   },
+   {
+    "name": "Michael Kelly",
+    "role": "Detective Lester Ybarra",
+    "note": ""
+   }
+  ],
+  "director": "Clint Eastwood",
+  "poster": "posters/changeling.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 사람들과 취재진 앞에서 마주한 소년은 월터가 아니고, 기쁨의 재회가 되어야 할 순간은 더 깊은 혼란으로 바뀐다. 크리스틴이 착오를 바로잡아 달라고 요구해도 경찰은 자신들이 해결한 사건을 뒤집으려 하지 않는다. 아들을 가장 잘 아는 엄마의 말이 묵살될수록 그녀는 수사 기관의 권위와 맞서는 일을 피할 수 없게 된다. 모두가 돌아온 아이라고 부르는 소년 앞에서 크리스틴은 잃어버린 진짜 아들의 이름을 끝까지 지키려 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "grantorino",
+  "rank": 245,
+  "title": "그랜 토리노",
+  "orig": "Gran Torino",
+  "year": 2008,
+  "runtime": 116,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "자동차 공장에서 은퇴하고 아내마저 잃은 월트 코왈스키는 동네와 가족에 불만을 품은 채 집과 애견, 오래된 자동차를 지키며 산다. 몽족 이웃에게 냉담하던 그는 어느 밤 자신의 1972년형 그랜 토리노를 훔치려던 소년 타오를 발견한다.",
+  "why": "댓글에서 “감독작품 위주라면 이게 절대 빠져서는 안됩니다 놀란 타란티노 드뇌빌뇌브 등등 이미 나온것도 좋지만, 클린트 이스트우드 : 밀리…”(추천 9)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Clint Eastwood",
+    "role": "Walt Kowalski",
+    "note": ""
+   },
+   {
+    "name": "Christopher Carley",
+    "role": "Father Janovich",
+    "note": ""
+   },
+   {
+    "name": "Bee Vang",
+    "role": "Thao",
+    "note": ""
+   },
+   {
+    "name": "Ahney Her",
+    "role": "Sue",
+    "note": ""
+   }
+  ],
+  "director": "Clint Eastwood",
+  "poster": "posters/grantorino.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "갱단의 강요를 받아 일을 벌인 타오가 다시 끌려갈 위기에 놓이자, 월트는 총을 들고 일당을 쫓아내 뜻밖에 이웃의 감사를 받는다. 사과의 뜻으로 일을 돕는 타오와 시간을 보내고 그의 누나 수와 대화하면서, 월트는 낯설던 가족의 생활에 다가간다. 전쟁의 기억 때문에 누구에게도 속내를 보이지 않던 그에게 소년의 앞날은 점차 외면할 수 없는 일이 된다. 타오를 놓아주지 않는 갱단의 위협 앞에서, 월트는 소년이 다른 삶을 살도록 지켜 줄 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "sully",
+  "rank": 246,
+  "title": "설리: 허드슨강의 기적",
+  "orig": "Sully",
+  "year": 2016,
+  "runtime": 96,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "탑승객 155명을 태운 1549편 여객기를 조종하여 이륙하던 설리 기장은 충분한 고도를 확보하지 못한 상황에서 새들과 충돌하여 양쪽 엔진을 모두 잃고 만다.",
+  "why": "댓글에서 “감독작품 위주라면 이게 절대 빠져서는 안됩니다 놀란 타란티노 드뇌빌뇌브 등등 이미 나온것도 좋지만, 클린트 이스트우드 : 밀리…”(추천 9)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Hanks",
+    "role": "Chesley 'Sully' Sullenberger",
+    "note": ""
+   },
+   {
+    "name": "Aaron Eckhart",
+    "role": "Jeff Skiles",
+    "note": ""
+   },
+   {
+    "name": "Anna Gunn",
+    "role": "Elizabeth Davis",
+    "note": ""
+   },
+   {
+    "name": "Holt McCallany",
+    "role": "Mike Cleary",
+    "note": ""
+   }
+  ],
+  "director": "Clint Eastwood",
+  "poster": "posters/sully.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "절체절명의 순간 설리 기장은 주어진 208초의 시간 동안 위험을 무릅쓰고 850미터 상공에서 허드슨강으로의 수상 착륙을 시도한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "nightcrawler",
+  "rank": 247,
+  "title": "나이트 크롤러",
+  "orig": "Nightcrawler",
+  "year": 2014,
+  "runtime": 117,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "로스앤젤레스에서 좀도둑질로 살아가던 루이스는 교통사고 현장에서 낯선 생계 수단을 발견한다. 경찰 무전을 듣고 도착한 촬영자들이 참혹한 장면을 방송국에 팔아 돈을 버는 모습을 본 그는 곧 카메라를 마련한다. 경험도 인맥도 없지만 집요하게 현장을 찾아다",
+  "why": "댓글에서 “감독작품 위주라면 이게 절대 빠져서는 안됩니다 놀란 타란티노 드뇌빌뇌브 등등 이미 나온것도 좋지만, 클린트 이스트우드 : 밀리…”(추천 9)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Jake Gyllenhaal",
+    "role": "Louis Bloom",
+    "note": ""
+   },
+   {
+    "name": "Rene Russo",
+    "role": "Nina Romina",
+    "note": ""
+   },
+   {
+    "name": "Riz Ahmed",
+    "role": "Rick",
+    "note": ""
+   },
+   {
+    "name": "Bill Paxton",
+    "role": "Joe Loder",
+    "note": ""
+   }
+  ],
+  "director": "Dan Gilroy",
+  "poster": "posters/nightcrawler.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "니던 루이스는 지역 방송국의 뉴스 책임자 니나에게 첫 영상을 팔며 기회를 잡는다. 시청률이 절실한 니나는 더 충격적인 장면을 원하고, 루이스는 조수 릭을 고용해 밤거리의 사고와 범죄를 뒤쫓는다. 자극적인 화면이 높은 값을 받는다는 사실을 배운 그는 사람을 돕는 일보다 카메라에 담길 구도를 먼저 생각하게 된다. 경쟁자보다 한발 앞서야 한다는 욕망이 커질수록, 사건을 기록하는 사람과 사건에 개입하는 사람 사이의 선은 희미해진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dogtooth",
+  "rank": 248,
+  "title": "송곳니",
+  "orig": "Κυνόδοντας",
+  "year": 2009,
+  "runtime": 98,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "티빙",
+  "synopsis": "높은 담장으로 둘러 쌓인 넒은 정원과 수영장이 딸린 도시 근교 한 저택에 아이들 세 명을 세상과 완전히 단절시킨 채 양육하는 부모가 있다. 그들은 바깥 세상과는 철저히 단절되어 있으며 유일하게 아버지만이 외부로 나갈 수 있다.",
+  "why": "댓글에서 “송곳니!”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Christos Stergioglou",
+    "role": "Father",
+    "note": ""
+   },
+   {
+    "name": "Michele Valley",
+    "role": "Mother",
+    "note": ""
+   },
+   {
+    "name": "Hristos Passalis",
+    "role": "Son",
+    "note": ""
+   },
+   {
+    "name": "Angeliki Papoulia",
+    "role": "Older Daughter",
+    "note": ""
+   }
+  ],
+  "director": "Yorgos Lanthimos",
+  "poster": "posters/dogtooth.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "아버지는 아들의 성적인 욕구를 채워주기 위해 가끔 회사 경비인 크리스티나를 들이고, 마당에 나타난 고양이는 무서운 침입자로 교육시킨다. 이들의 등장과 자그마한 틈새 사이로 순종적이기만 했던 큰 딸은 바깥 세상에 대한 호기심을 가지기 시작한다. 송곳니가 빠져야만 어른이 되어 세상으로 나갈 수 있다는 아버지. 바깥 세상에 대한 궁금증이 커져만 가던 큰 딸은 충격적인 계획을 실행에 옮기게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "mulholland",
+  "rank": 249,
+  "title": "멀홀랜드 드라이브",
+  "orig": "Mulholland Drive",
+  "year": 2001,
+  "runtime": 147,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "티빙",
+  "synopsis": "배우가 되겠다는 꿈을 안고 로스앤젤레스에 도착한 베티는 이모가 비운 아파트에서 낯선 여자를 발견한다. 멀홀랜드 드라이브에서 교통사고를 겪은 여자는 자신의 이름조차 기억하지 못하고, 영화 포스터에서 따온 리타라는 이름으로 자신을 소개한다.",
+  "why": "댓글에서 “위에 웬만한영화는 다 나온것같고 저는 멀홀랜드드라이브가 제일 충격적이었어요”(추천 4)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Naomi Watts",
+    "role": "Betty Elms / Diane Selwyn",
+    "note": ""
+   },
+   {
+    "name": "Laura Harring",
+    "role": "Rita / Camilla Rhodes",
+    "note": ""
+   },
+   {
+    "name": "Justin Theroux",
+    "role": "Adam",
+    "note": ""
+   },
+   {
+    "name": "Ann Miller",
+    "role": "Coco",
+    "note": ""
+   }
+  ],
+  "director": "David Lynch",
+  "poster": "posters/mulholland.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "베티는 도움을 청할 곳도 없는 그녀를 숨겨주고 잃어버린 기억을 되찾기 위해 함께 단서를 모으기 시작한다. 가방 속의 현금과 낯선 열쇠는 사고 뒤에 다른 사연이 있음을 암시하지만, 리타에게는 이를 설명할 기억이 없다. 그러던 중 카페에서 본 다이안이라는 이름이 리타의 머릿속에 무언가를 떠올리게 하고, 두 사람은 그 이름의 주인을 찾아 나선다. 새로운 삶을 기대하던 베티의 하루가 정체 모를 여자의 과거와 겹치며 서서히 낯선 방향으로 흐른다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "terminal",
+  "rank": 250,
+  "title": "터미널",
+  "orig": "The Terminal",
+  "year": 2004,
+  "runtime": 128,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "뉴욕을 방문하려던 빅터 나보스키는 비행 중 고국에서 쿠데타가 일어나는 바람에, 도착한 뒤 여권이 무효가 되었다는 통보를 받는다. 미국에 입국할 수도 고향으로 돌아갈 수도 없는 그는 말도 잘 통하지 않는 공항 환승 구역에 머물게 된다.",
+  "why": "댓글에서 “굿윌헌팅 터미널(톰행크스나오는거 캐서린제타존스가 너무이쁨) 포레스트검프 아! 포드v페라리 최근에갱신된 인생영화”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Hanks",
+    "role": "Viktor Navorski",
+    "note": ""
+   },
+   {
+    "name": "Catherine Zeta-Jones",
+    "role": "Amelia Warren",
+    "note": ""
+   },
+   {
+    "name": "Stanley Tucci",
+    "role": "Frank Dixon",
+    "note": ""
+   },
+   {
+    "name": "Chi McBride",
+    "role": "Mulroy",
+    "note": ""
+   }
+  ],
+  "director": "Steven Spielberg",
+  "poster": "posters/terminal.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "공항 책임자 딕슨은 빅터를 성가신 문제로 여기며 내보낼 방법을 찾지만, 빅터는 주어진 공간에서 먹고 잘 방법부터 궁리한다. 수하물 담당자와 청소부, 급식 직원들을 알아가며 낯선 터미널에 적응한 그는 다른 사람들의 곤란한 사정에도 기꺼이 손을 내민다. 오가는 승무원 아멜리아와의 만남은 끝을 알 수 없는 기다림 속에서 설렘을 안겨준다. 모두가 잠시 머물다 떠나는 곳에서, 빅터는 자신이 뉴욕에 온 이유를 간직한 채 하루하루의 생활을 만들어간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "tokyotower",
+  "rank": 251,
+  "title": "도쿄 타워",
+  "orig": "東京タワー オカンとボクと、時々、オトン",
+  "year": 2007,
+  "runtime": 142,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "아버지를 떠나 아들을 홀로 키운 어머니는 마사야가 미술을 공부하겠다고 집을 나설 때도 묵묵히 응원을 보낸다. 그러나 자유를 찾아 도쿄로 간 아들은 꿈을 향해 나아가기보다 하루하루를 흘려보내며 돈과 시간만 낭비한다.",
+  "why": "댓글에서 “내로라하는 감독의 세계적인 명화는 아닐지도 모르지만. 저는 오다기리죠의 도쿄타워. 피아니스트의 전설. 이 두 영화입니다”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Joe Odagiri",
+    "role": "Masaya Nakagawa",
+    "note": ""
+   },
+   {
+    "name": "Kirin Kiki",
+    "role": "Eiko Nakagawa",
+    "note": ""
+   },
+   {
+    "name": "Yayako Uchida",
+    "role": "Eiko (young)",
+    "note": ""
+   },
+   {
+    "name": "Takako Matsu",
+    "role": "Mizue",
+    "note": ""
+   }
+  ],
+  "director": "Jōji Matsuoka",
+  "poster": "posters/tokyotower.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어머니에게 기대어 살면서도 그 고마움을 충분히 돌아보지 않던 그는 어느새 자신이 싫어하던 아버지의 무책임한 모습을 닮아간다. 그런 마사야에게 어머니가 암에 걸렸다는 소식이 전해지고, 당연하게 여기던 일상이 언제까지나 계속되지는 않음을 실감한다. 조금씩 일에 자리를 잡은 그는 어머니를 도쿄로 모셔와 함께 살기로 하고, 친구들이 드나드는 집에는 오랜만에 온기가 감돈다. 밥 한 끼와 대화가 소중해질수록 마사야는 남은 시간에 어머니께 무엇을 돌려드릴지 생각한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "legend1900",
+  "rank": 252,
+  "title": "피아니스트의 전설",
+  "orig": "La leggenda del pianista sull'oceano",
+  "year": 1998,
+  "runtime": 170,
+  "genres": [
+   "드라마",
+   "뮤지컬"
+  ],
+  "genresRaw": [
+   "드라마",
+   "뮤지컬",
+   "rma",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "1900년, 유럽과 미국을 오가는 버지니아 호에서 태어나 평생을 바다 위에서 살아온 천재 피아니스트 ‘나인틴 헌드레드’. 유일한 친구인 트럼펫 연주자 ‘맥스’와 첫사랑이자 마지막 사랑 ‘퍼든’, 그의 소문을 듣고 찾아온 재즈 피아니스트를 만나며 조금씩 바다",
+  "why": "댓글에서 “내로라하는 감독의 세계적인 명화는 아닐지도 모르지만. 저는 오다기리죠의 도쿄타워. 피아니스트의 전설. 이 두 영화입니다”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tim Roth",
+    "role": "Danny Boodmann T.D. Lemon Nineteen Hundred '1900'",
+    "note": ""
+   },
+   {
+    "name": "Pruitt Taylor Vince",
+    "role": "Max Tooney",
+    "note": ""
+   },
+   {
+    "name": "Mélanie Thierry",
+    "role": "The Girl",
+    "note": ""
+   },
+   {
+    "name": "Bill Nunn",
+    "role": "Danny Boodmann",
+    "note": ""
+   }
+  ],
+  "director": "Giuseppe Tornatore",
+  "poster": "posters/legend1900.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "밖 세상을 배워가던 그의 인생에 새로운 변화가 찾아오는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "yureru",
+  "rank": 253,
+  "title": "유레루",
+  "orig": "Yureru",
+  "year": 2006,
+  "runtime": 120,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "자유분방한 삶을 즐기며 도쿄에서 유명한 사진작가로 성공한 타케루는 어머니 기일을 맞아 1년 만에 고향을 찾게 된다. 그곳엔 고향에 남아 가업을 이으며 현실에 순응하며 사는 착한 형 미노루와 어린 시절부터 알고 지낸 치에코가 형과 함께 일을 하며 지내고 있다.",
+  "why": "댓글에서 “아. 위에 댓글에 이키루 보니까 생각났는데 \"유레루\" 이 영화 괜찮아요. 일본영화 괜찮은건 다 보고나서도 생각이 많아지는것같아…”(추천 3)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Joe Odagiri",
+    "role": "Takeru Hayakawa",
+    "note": ""
+   },
+   {
+    "name": "Teruyuki Kagawa",
+    "role": "Minoru Hayakawa",
+    "note": ""
+   },
+   {
+    "name": "Yoko Maki",
+    "role": "Chieko Kawabata",
+    "note": ""
+   },
+   {
+    "name": "Hirofumi Arai",
+    "role": "Yohei Okajima",
+    "note": ""
+   }
+  ],
+  "director": "Miwa Nishikawa",
+  "poster": "posters/yureru.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "타케루가 나타나면서부터 이들 셋은 서로의 미묘한 감정이 엇갈리는 가운데, 어릴 적 추억이 담긴 계곡으로 향한다. 계곡 아래에서 사진을 찍다 무심코 다리를 올려다 본 타케루는 충격적인 장면을 목격하고 만다. 다리 아래 급물살 속으로 자취를 감춘 치에코. 흔들리는 다리 위엔 망연자실한 미노루의 모습 뿐...  사건의 진실을 가리기 위한 미노루의 재판이 시작되고 유순하고 착하기만 했던 형 미노루의 의 의외의 모습을 본 타케루는 점점 흔들리게 되는데... 흔들리는 서로의 기억 속에서 과연 그날 계곡의 다리 위에선 무슨 일이 있었던 것일까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "harakiri",
+  "rank": 254,
+  "title": "하라키리",
+  "orig": "切腹",
+  "year": 1962,
+  "runtime": 135,
+  "genres": [
+   "드라마",
+   "eur"
+  ],
+  "genresRaw": [
+   "드라마",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "도쿠가와 막부의 치세가 자리 잡은 1630년의 에도. 떠돌이 낭인 쓰구모 한시로가 명문 이이 가문의 저택을 찾아와 이곳 마당에서 할복하게 해 달라고 청한다. 당시에는 할복을 핑계로 다이묘의 저택을 찾아가 동정금을 얻어 내려는 낭인들이 들끓던 터.",
+  "why": "댓글에서 “아. 위에 댓글에 이키루 보니까 생각났는데 \"유레루\" 이 영화 괜찮아요. 일본영화 괜찮은건 다 보고나서도 생각이 많아지는것같아…”(추천 3)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tatsuya Nakadai",
+    "role": "Hanshiro Tsugumo",
+    "note": ""
+   },
+   {
+    "name": "Akira Ishihama",
+    "role": "Motome Chijiiwa",
+    "note": ""
+   },
+   {
+    "name": "Shima Iwashita",
+    "role": "Miho Tsugumo",
+    "note": ""
+   },
+   {
+    "name": "Tetsuro Tamba",
+    "role": "Hikokuro Omodaka",
+    "note": ""
+   }
+  ],
+  "director": "Masaki Kobayashi",
+  "poster": "",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가로 사이토 간게유는 그를 단념시키려고 몇 달 전 같은 청을 했다가 대나무 칼로 할복을 강요당한 젊은 낭인 치지이와 모토메의 일을 들려준다. 그러나 한시로는 흔들림 없이 의식을 준비하고, 자신의 목을 쳐 줄 가이샤쿠닌으로 가문의 무사 세 명을 차례로 지목한다. 그들이 하나같이 병을 핑계로 나타나지 않는 사이, 한시로는 모두가 지켜보는 앞에서 자신이 이곳까지 오게 된 사연을 담담히 풀어놓기 시작한다.",
+  "yt": false,
+  "aliases": [
+   "할복"
+  ],
+  "pick": true
+ },
+ {
+  "id": "farewellconcubine",
+  "rank": 255,
+  "title": "패왕별희",
+  "orig": "Ba wang bie ji",
+  "year": 1993,
+  "runtime": 171,
+  "genres": [
+   "드라마",
+   "뮤지컬"
+  ],
+  "genresRaw": [
+   "드라마",
+   "뮤지컬",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠 · 티빙",
+  "synopsis": "어머니에게 이끌려 북경의 경극단에 맡겨진 어린 소년은 혹독한 훈련 속에서 자신을 감싸 주는 형 같은 동료에게 의지한다. 세월이 흘러 정접의와 단소루라는 이름을 얻은 두 사람은 패왕과 우희로 무대에 올라 사람들의 찬사를 받는 배우가 된다.",
+  "why": "댓글에서 “패왕별희가 올타임 넘버원입니다. 죽은 시인의 사회 여인의 향기”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Leslie Cheung Kwok-wing",
+    "role": "Cheng Dieyi / Xiao Douzi",
+    "note": ""
+   },
+   {
+    "name": "Zhang Fengyi",
+    "role": "Duan Xiaolou / Xiao Shitou",
+    "note": ""
+   },
+   {
+    "name": "Gong Li",
+    "role": "Juxian",
+    "note": ""
+   },
+   {
+    "name": "Lü Qi",
+    "role": "Master Guan",
+    "note": ""
+   }
+  ],
+  "director": "Chen Kaige",
+  "poster": "posters/farewellconcubine.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "여인 역에 삶을 바친 정접의에게 단소루와 함께하는 공연은 예술을 넘어 평생 지키고 싶은 사랑이기도 하다. 그러나 단소루가 기루를 떠나 새 삶을 꿈꾸는 국선과 혼인하면서, 무대에서 완벽했던 두 사람의 관계에 균열이 생긴다. 정접의의 질투와 국선의 불안이 깊어지는 사이 전쟁과 정치적 격변은 경극단의 삶까지 뒤흔든다. 경극을 중심으로 얽힌 세 사람은 사랑과 생존을 위해 서로에게 무엇을 요구하고, 무엇을 내어줄 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "deadpoets",
+  "rank": 256,
+  "title": "죽은 시인의 사회",
+  "orig": "Dead Poets Society",
+  "year": 1989,
+  "runtime": 129,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "1959년, 엄격한 규율과 진학 성적을 중시하는 웰튼 학교에 새로 온 토드는 자신감 넘치는 룸메이트 닐과 함께 새 학기를 맞는다. 모교로 돌아온 영어교사 키팅은 시를 정답으로 해석하기보다 자신의 눈으로 세상을 보라며 낯선 방식의 수업을 시작한다.",
+  "why": "댓글에서 “패왕별희가 올타임 넘버원입니다. 죽은 시인의 사회 여인의 향기”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robin Williams",
+    "role": "John Keating",
+    "note": ""
+   },
+   {
+    "name": "Robert Sean Leonard",
+    "role": "Neil Perry",
+    "note": ""
+   },
+   {
+    "name": "Ethan Hawke",
+    "role": "Todd Anderson",
+    "note": ""
+   },
+   {
+    "name": "Josh Charles",
+    "role": "Knox Overstreet",
+    "note": ""
+   }
+  ],
+  "director": "Peter Weir",
+  "poster": "posters/deadpoets.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "책상 위에 올라 교실을 바라보고 마음속 문장을 말하는 경험은 학생들이 당연하게 받아들였던 삶의 기준을 흔든다. 닐과 친구들은 키팅의 학창 시절 모임을 알게 된 뒤 밤마다 몰래 모여 시를 읽는 죽은 시인의 사회를 되살린다. 연극을 하고 싶은 닐과 자기 목소리를 찾고 싶은 토드에게 이 시간은 특별하지만, 학교와 부모가 기대하는 미래는 확고하다. 처음으로 자신의 바람을 말하기 시작한 소년들은 그 목소리를 일상에서도 지킬 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "scentwoman",
+  "rank": 257,
+  "title": "여인의 향기",
+  "orig": "Scent of a Woman",
+  "year": 1992,
+  "runtime": 157,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "가난한 장학생 찰리는 크리스마스에 고향으로 돌아갈 여비를 마련하려고 추수감사절 연휴에 시각장애가 있는 퇴역 중령 프랭크를 돌보는 일을 맡는다. 거친 말투와 고집으로 사람들을 밀어내던 프랭크는 느닷없이 뉴욕 여행을 선언하고, 당황한 찰리까지 동행하게 만든다.",
+  "why": "댓글에서 “패왕별희가 올타임 넘버원입니다. 죽은 시인의 사회 여인의 향기”(추천 7)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Al Pacino",
+    "role": "Lt. Col. Frank Slade",
+    "note": ""
+   },
+   {
+    "name": "Chris O'Donnell",
+    "role": "Charlie Simms",
+    "note": ""
+   },
+   {
+    "name": "James Rebhorn",
+    "role": "Mr. Trask",
+    "note": ""
+   },
+   {
+    "name": "Gabrielle Anwar",
+    "role": "Donna",
+    "note": ""
+   }
+  ],
+  "director": "Martin Brest",
+  "poster": "posters/scentwoman.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "최고급 호텔과 식당을 누비는 동안 찰리는 이 남자의 호탕함 뒤에 감춰진 깊은 절망을 엿본다. 찰리 역시 학교에서 목격한 장난의 주동자를 밝히라는 압박을 받으며 양심과 자신의 미래 사이에서 갈등하고 있다. 세상에 등을 돌린 어른과 아직 세상을 배우는 소년은 사사건건 부딪치면서도 서로에게 쉽게 하지 못했던 이야기를 털어놓는다. 짧은 연휴가 끝나기 전, 두 사람은 각자의 삶을 향해 가장 어려운 한 걸음을 내디뎌야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "bloodytie",
+  "rank": 258,
+  "title": "사생결단",
+  "orig": "사생결단",
+  "year": 2006,
+  "runtime": 116,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 디즈니+ · 웨이브 · 티빙",
+  "synopsis": "1990년대 말 부산, 마약 중간 판매상 이상도는 자신의 구역에서 거침없이 돈을 벌며 살아간다. 그러나 마약계의 거물 장철을 잡겠다는 집념에 사로잡힌 형사 도경장에게 약점을 잡히면서 그의 인생은 완전히 꼬여버린다. 도경장의 협박에 못 이겨 함정 수사에 협조했다",
+  "why": "댓글에서 “사람 잘 모르는데 개쩌는 영화 헤이트풀8 사생결단(류승범 인생연기)”(추천 3)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ryoo Seung-bum",
+    "role": "Oh Sang-do",
+    "note": ""
+   },
+   {
+    "name": "Hwang Jung-min",
+    "role": "Do Jin-gwang",
+    "note": ""
+   },
+   {
+    "name": "Kim Hee-ra",
+    "role": "Lee Taek-jo",
+    "note": ""
+   },
+   {
+    "name": "Choo Ja-hyun",
+    "role": "Ji-young",
+    "note": ""
+   }
+  ],
+  "director": "Choi Ho",
+  "poster": "posters/bloodytie.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가 오히려 감옥에 갇히게 된 상도는 출소 후 다시 찾아온 도경장과 위험한 거래를 맺는다. 장사를 눈감아 주는 대가로 장철 조직의 정보를 넘기기로 한 것이다. 서로를 이용해 원하는 것을 얻으려는 두 남자, 그러나 어느 쪽도 상대를 믿지 않는 가운데 마약 제조 현장을 둘러싼 욕망과 배신은 걷잡을 수 없이 커져만 간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "manchester",
+  "rank": 259,
+  "title": "맨체스터 바이 더 씨",
+  "orig": "Manchester by the Sea",
+  "year": 2016,
+  "runtime": 138,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "보스턴에서 아파트 관리인으로 일하며 사람들과 거리를 두고 살던 리는 형 조가 위독하다는 연락을 받고 고향 맨체스터로 향한다. 형의 임종을 지키지 못한 채 장례를 준비하던 그는 유언에 따라 십 대 조카 패트릭의 후견인으로 지목됐음을 알게 된다.",
+  "why": "댓글에서 “저도 영화 좋아해서..추천하고싶은건 많은데 하나만 꼽자면 최근 몇년간 제 최고의 영화였던 \"맨체스터바이더씨\" 추천합니다. 주로…”(추천 5)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Casey Affleck",
+    "role": "Lee Chandler",
+    "note": ""
+   },
+   {
+    "name": "Lucas Hedges",
+    "role": "Patrick Chandler",
+    "note": ""
+   },
+   {
+    "name": "Michelle Williams",
+    "role": "Randi Chandler",
+    "note": ""
+   },
+   {
+    "name": "Kyle Chandler",
+    "role": "Joe Chandler",
+    "note": ""
+   }
+  ],
+  "director": "Kenneth Lonergan",
+  "poster": "posters/manchester.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "책임을 감당하기 어려운 리는 조카를 데리고 보스턴으로 돌아가려 하지만, 패트릭은 친구와 생활이 있는 고향을 떠나려 하지 않는다. 아버지를 잃은 슬픔을 서로 다른 방식으로 견디는 두 사람은 일상의 사소한 문제부터 앞으로 살 곳까지 끊임없이 부딪힌다. 마을에 머무는 시간이 길어지고 전처 랜디와도 마주하게 되면서 리가 피해 왔던 과거의 기억이 다시 가까워진다. 조카 곁을 지켜야 하는 리는 정작 자신이 이곳에 남을 수 있을지 답하지 못한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "philadelphia",
+  "rank": 260,
+  "title": "필라델피아",
+  "orig": "Philadelphia",
+  "year": 1993,
+  "runtime": 126,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "필라델피아의 대형 법률회사에서 능력을 인정받던 변호사 앤드루 베켓은 중요한 소송 서류를 제대로 관리하지 못했다는 이유로 해고된다. 자신의 성적 지향과 에이즈 감염 사실을 숨겨온 그는 회사가 병을 알아챈 뒤 자신을 내보낼 구실을 만들었다고 의심한다.",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Hanks",
+    "role": "Andrew Beckett",
+    "note": ""
+   },
+   {
+    "name": "Denzel Washington",
+    "role": "Joe Miller",
+    "note": ""
+   },
+   {
+    "name": "Jason Robards",
+    "role": "Charles Wheeler",
+    "note": ""
+   },
+   {
+    "name": "Mary Steenburgen",
+    "role": "Belinda Conine",
+    "note": ""
+   }
+  ],
+  "director": "Jonathan Demme",
+  "poster": "posters/philadelphia.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "부당한 해고에 맞서려 하지만 변호를 맡아줄 사람을 찾기 어렵고, 마지막으로 찾아간 조 밀러 역시 처음에는 그를 거절한다. 앤드루가 겪는 차별을 직접 목격한 조는 자신의 두려움과 편견을 돌아보며 사건을 맡기로 한다. 악화되는 몸을 견디며 법정에 선 앤드루는 회사의 주장 뒤에 가려진 진짜 이유를 입증해야 한다. 서로 다른 삶을 살아온 두 변호사는 한 사람의 명예와 누구에게나 보장되어야 할 권리를 위해 함께 싸운다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "big",
+  "rank": 261,
+  "title": "빅",
+  "orig": "Big",
+  "year": 1988,
+  "runtime": 104,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "fnt",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "13세 난 개구쟁이 조쉬는 어느날 축제에 놀러갔다가 '졸타'라는 기계에 어른이 되고 싶다는 소원을 빌자 다음날 정말 30세의 어른으로 변한다. 커진 조쉬를 본 어머니가 강간범으로 알고 칼을 들고 덤벼들자 어쩔 수 없이 집을 나오게 된다.  일자리를 찾다",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Tom Hanks",
+    "role": "Josh",
+    "note": ""
+   },
+   {
+    "name": "Elizabeth Perkins",
+    "role": "Susan",
+    "note": ""
+   },
+   {
+    "name": "Robert Loggia",
+    "role": "MacMillan",
+    "note": ""
+   },
+   {
+    "name": "John Heard",
+    "role": "Paul",
+    "note": ""
+   }
+  ],
+  "director": "Penny Marshall",
+  "poster": "posters/big.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가 멕밀런 완구회사의 전산과 말단 직원으로 취직한 조쉬는 어린이의 시각에서 어린이가 원하는 장난감의 아이템을 기획해냄으로서 승진을 거듭하게 된다.  갑자기 어른이 되버린 어린 소년 조쉬가 어른의 세계에서 겪게되는 모험과 사랑, 그리고 사업의 세계! 어른이 되면 뭐든 할수 있을 거라는 꿈을 꾸었던 조쉬가 현실과 부딪히면서 갖가지 해프닝이 벌어 진다.  완구회사의 간부 수잔은 그가 평범한 사람들과는 달리 어린 아이처럼 행동하자 호감을 갖고 마침내 두 사람은 사랑하는 사이로 발전한다. 그러나 조쉬는 점점 어린 시절과 집에 대한 향수를 느끼게 되고 자신만을 기다리는 어머니를 만나고 싶어진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "apollo13",
+  "rank": 262,
+  "title": "아폴로 13",
+  "orig": "Apollo 13",
+  "year": 1995,
+  "runtime": 140,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "1969년 아폴로 11호가 인류 최초의 달 착륙에 성공 이후 1 년 뒤, 아폴로 13호가 발사된다. 새턴 5호 로켓에 실린 아폴로 13호는 어마어마한 화염을 일으키며 하늘로 솟아오르지만, 모의 비행 때부터 불길한 조짐을 보였던 아폴로 13호는 우주에 나간 후 산소통과…",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Hanks",
+    "role": "Jim Lovell",
+    "note": ""
+   },
+   {
+    "name": "Bill Paxton",
+    "role": "Fred Haise",
+    "note": ""
+   },
+   {
+    "name": "Kevin Bacon",
+    "role": "Jack Swigert",
+    "note": ""
+   },
+   {
+    "name": "Gary Sinise",
+    "role": "Ken Mattingly",
+    "note": ""
+   }
+  ],
+  "director": "Ron Howard",
+  "poster": "posters/apollo13.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "1969년 아폴로 11호가 인류 최초의 달 착륙에 성공 이후 1 년 뒤, 아폴로 13호가 발사된다. 새턴 5호 로켓에 실린 아폴로 13호는 어마어마한 화염을 일으키며 하늘로 솟아오르지만, 모의 비행 때부터 불길한 조짐을 보였던 아폴로 13호는 우주에 나간 후 산소통과 연료 탱크가 유실되고 자동유도 장치마저 꺼지는 절대절명의 위기를 맞는다. 휴스턴 기지에 수천 명의 전문가가 모여 승무원의 무사귀환을 논의하는 가운데 졸지에 우주 미아가 된 아폴로 13호의 세 우주 비행사는 극도의 두려움을 느끼며 어둠과 추위에 이겨나가려 하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "sleepless",
+  "rank": 263,
+  "title": "시애틀의 잠 못 이루는 밤",
+  "orig": "Sleepless in Seattle",
+  "year": 1993,
+  "runtime": 105,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "아내를 잃은 샘은 아들 조나와 시애틀로 이사하지만, 새로운 도시에서도 사랑했던 사람을 향한 그리움을 떨치지 못한다. 아버지가 다시 행복해지기를 바라는 조나는 크리스마스이브에 라디오 상담 방송으로 전화를 걸어 샘의 이야기를 들려준다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Meg Ryan",
+    "role": "Annie Reed",
+    "note": ""
+   },
+   {
+    "name": "Tom Hanks",
+    "role": "Sam Baldwin",
+    "note": ""
+   },
+   {
+    "name": "Ross Malinger",
+    "role": "Jonah Baldwin",
+    "note": ""
+   },
+   {
+    "name": "Bill Pullman",
+    "role": "Walter",
+    "note": ""
+   }
+  ],
+  "director": "Nora Ephron",
+  "poster": "posters/sleepless.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "볼티모어에서 그 방송을 듣던 기자 애니는 낯선 남자의 진솔한 목소리에 마음이 흔들린다. 다정한 월터와 약혼한 그녀는 안정된 미래를 앞두고도, 얼굴조차 모르는 샘이 자신에게 특별한 사람일지 궁금해진다. 전국에서 샘에게 편지가 쏟아지는 가운데 조나는 애니의 편지에 마음을 빼앗기지만, 샘은 먼 곳에 사는 사람과의 만남을 현실적으로 여기지 않는다. 같은 목소리를 기억하는 두 도시의 밤 속에서, 애니는 우연한 설렘을 그냥 지나쳐도 좋을지 망설인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "fugitive",
+  "rank": 264,
+  "title": "도망자",
+  "orig": "The Fugitive",
+  "year": 1993,
+  "runtime": 131,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "리차드는 저명한 의사로 아내와 시카고 근교의 고급 주택가에서 살고 있다. 어느 날 괴한이 집에 들어와 아내 헬렌을 살해하고 리차드와 사투를 벌이다 도망친다. 경찰은 리차드를 살인범으로 지목하고 그의 주장을 묵살한 채 사형선고를 내린다.",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Harrison Ford",
+    "role": "Richard Kimble",
+    "note": ""
+   },
+   {
+    "name": "Tommy Lee Jones",
+    "role": "Samuel Gerard",
+    "note": ""
+   },
+   {
+    "name": "Joe Pantoliano",
+    "role": "Cosmo Renfro",
+    "note": ""
+   },
+   {
+    "name": "Jeroen Krabbé",
+    "role": "Charles Nichols",
+    "note": ""
+   }
+  ],
+  "director": "Andrew Davis",
+  "poster": "posters/fugitive.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "리차드는 교도소로 향하던 중 탈출하여 진범을 추적하기 시작하고, 형사 샘은 리차드를 추적하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "clearandpresent",
+  "rank": 265,
+  "title": "긴급 명령",
+  "orig": "Clear and Present Danger",
+  "year": 1994,
+  "runtime": 141,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "대통령과 친분이 있는 사업가 일가가 요트에서 살해되자, CIA 분석가 잭 라이언은 사건과 콜롬비아 마약 조직의 연결을 조사한다. 상관 그리어가 병으로 자리를 비우면서 정보 업무를 대신 맡게 된 그는 수사의 책임까지 한꺼번에 떠안는다. 라이언은 의회에 군사 개입이 없다",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Harrison Ford",
+    "role": "Jack Ryan",
+    "note": ""
+   },
+   {
+    "name": "Willem Dafoe",
+    "role": "John Clark",
+    "note": ""
+   },
+   {
+    "name": "Joaquim de Almeida",
+    "role": "Col. Felix V. Cortez",
+    "note": ""
+   },
+   {
+    "name": "Henry Czerny",
+    "role": "CIA Deputy Director Robert Ritter",
+    "note": ""
+   }
+  ],
+  "director": "Phillip Noyce",
+  "poster": "posters/clearandpresent.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "고 약속하며 지원 예산을 요청하지만, 권력 핵심에서는 이미 비밀 작전이 추진되고 있다. 현장 요원 존 클라크가 이끄는 특수부대가 콜롬비아에 투입되면서 마약 조직과 미국 정부 사이의 충돌은 격렬해진다. 공식 설명과 현장의 상황이 어긋난다는 사실을 깨달은 라이언은 자신의 승인과 이름이 어디에 이용됐는지 추적한다. 진실에 다가갈수록 그가 맞서야 할 상대는 국경 밖의 범죄자만이 아니게 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "airforceone",
+  "rank": 266,
+  "title": "에어 포스 원",
+  "orig": "Air Force One",
+  "year": 1997,
+  "runtime": 124,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "미국과 러시아의 합동 작전으로 카자흐스탄의 독재자 라덱 장군이 체포된 지 3주 후, 미국 대통령 제임스 마샬은 모스크바에서 테러리스트와는 결코 협상하지 않겠다고 선언한다.",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Harrison Ford",
+    "role": "James Marshall",
+    "note": ""
+   },
+   {
+    "name": "Gary Oldman",
+    "role": "Ivan Korshunov",
+    "note": ""
+   },
+   {
+    "name": "Glenn Close",
+    "role": "Kathryn Bennett",
+    "note": ""
+   },
+   {
+    "name": "Wendy Crewson",
+    "role": "Grace Marshall",
+    "note": ""
+   }
+  ],
+  "director": "Wolfgang Petersen",
+  "poster": "posters/airforceone.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "연설을 마친 그는 아내 그레이스, 딸 앨리스와 함께 대통령 전용기 에어포스 원에 오르지만, 기자단으로 위장해 탑승한 코르슈노프 일당이 내부 협력자의 도움으로 비행기를 장악한다. 이들은 라덱의 석방을 요구하며 30분마다 인질을 한 명씩 처형하겠다고 위협한다. 모두가 대통령이 탈출 캡슐로 빠져나갔다고 믿는 사이, 마샬은 화물칸에 홀로 숨어 반격의 기회를 노린다. 백악관에서는 베넷 부통령이 피 말리는 협상을 이어 가고, 가족과 승객들의 목숨을 지키기 위한 대통령의 사투가 고도 수만 피트 위에서 펼쳐진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "speed",
+  "rank": 267,
+  "title": "스피드",
+  "orig": "Speed",
+  "year": 1994,
+  "runtime": 116,
+  "genres": [
+   "액션",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "액션",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "하워드 페인은 몸값 370만 불을 요구하며 엘리베이터 인질극을 벌이나 경찰 특수반의 잭과 해리의 활약으로 좌절된다. 앙심을 품은 페인은 버스에 폭탄을 장치해 놓고 잭에게 연락한다.",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Keanu Reeves",
+    "role": "Jack Traven",
+    "note": ""
+   },
+   {
+    "name": "Dennis Hopper",
+    "role": "Howard Payne",
+    "note": ""
+   },
+   {
+    "name": "Sandra Bullock",
+    "role": "Annie",
+    "note": ""
+   },
+   {
+    "name": "Joe Morton",
+    "role": "Capt. McMahon",
+    "note": ""
+   }
+  ],
+  "director": "Jan de Bont",
+  "poster": "posters/speed.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시속 50마일 이하로 속도가 떨어지면 폭발하도록 만들어 놓은 문제의 버스에 잭이 천신만고 끝에 다가가 달리는 버스에 올라탄다. 하지만 마침 타고 있던 범죄자가 자신을 체포하려는 것으로 오인, 총을 쏘는 바람에 버스 운전사가 중상을 입는다. 그래서 승객인 애니가 핸들을 잡고 러쉬아워의 LA 시내를 좌충우돌하며 돌진하게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "therock",
+  "rank": 268,
+  "title": "더 록",
+  "orig": "The Rock",
+  "year": 1996,
+  "runtime": 137,
+  "genres": [
+   "액션",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "액션",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "비밀 작전에서 전사한 부하들의 유가족이 보상받지 못하자 해병대 장군 험멜은 정부에 맞서기 위해 위험한 계획을 실행한다. 무장한 부하들과 알카트라즈섬을 장악한 그는 관광객들을 인질로 잡고, 요구를 거부하면 독가스를 실은 로켓을 샌프란시스코에 쏘겠다고 위협한다.",
+  "why": "댓글에서 “톰 행크스나 해리슨 포드 나오는 영화들이 없네요. 톰 행크스: 필라델피아, 포레스트 검프, 빅, 아폴로13, 시애틀 잠못이루는…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sean Connery",
+    "role": "John Patrick Mason",
+    "note": ""
+   },
+   {
+    "name": "Nicolas Cage",
+    "role": "Dr. Stanley Goodspeed",
+    "note": ""
+   },
+   {
+    "name": "Ed Harris",
+    "role": "Brigadier General Francis X. Hummel, USMC",
+    "note": ""
+   },
+   {
+    "name": "John Spencer",
+    "role": "FBI Director James Womack",
+    "note": ""
+   }
+  ],
+  "director": "Michael Bay",
+  "poster": "posters/therock.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "사태를 해결하려는 FBI는 화학무기 전문가 굿스피드를 투입하지만, 연구실에 익숙한 그에게 무장 병력이 지키는 섬은 낯선 현장이다. 침투 경로를 안내할 사람으로는 비밀리에 수감되어 있던 존 메이슨이 선택된다. 이 감옥에서 살아서 탈출한 메이슨과 독가스를 해체할 굿스피드는 서로를 믿을 틈도 없이 작전에 동행한다. 도시 전체를 겨눈 발사 시한이 다가오는 가운데, 두 사람은 나오는 것조차 불가능하다는 감옥 안으로 들어간다.",
+  "yt": false,
+  "aliases": [
+   "더 록"
+  ],
+  "pick": true
+ },
+ {
+  "id": "evildead",
+  "rank": 269,
+  "title": "이블 데드",
+  "orig": "The Evil Dead",
+  "year": 1981,
+  "runtime": 85,
+  "genres": [
+   "hrr"
+  ],
+  "genresRaw": [
+   "hrr"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "휴가를 맞아 여행을 떠난 5명의 친구는 숙소로 빌린 깊은 산 속에 있는 집을 찾아간다. 낡은 집에서 여장을 푼 일행에게 밤이 되자 집 안에 점차 이상한 현상들이 일어난다. 이들은 지하실에서 녹음이 된 테잎을 발견하게 되고 무심코 이걸 재생해 보는데...",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Bruce Campbell",
+    "role": "Ash",
+    "note": ""
+   },
+   {
+    "name": "Ellen Sandweiss",
+    "role": "Cheryl",
+    "note": ""
+   },
+   {
+    "name": "Richard DeManincor",
+    "role": "Scott",
+    "note": ""
+   },
+   {
+    "name": "Betsy Baker",
+    "role": "Linda",
+    "note": ""
+   }
+  ],
+  "director": "Sam Raimi",
+  "poster": "posters/evildead.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dragmetohell",
+  "rank": 270,
+  "title": "드래그 미 투 헬",
+  "orig": "Drag Me to Hell",
+  "year": 2009,
+  "runtime": 99,
+  "genres": [
+   "hrr",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "hrr",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "은행원 크리스틴은 승진 경쟁에 이기려면 냉정해야 한다는 압박을 받는다. 집을 잃을 처지의 노파가 대출 상환 기한을 늘려 달라며 애원하자, 그녀는 동정심을 누르고 요청을 거절한다. 모욕을 당했다",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Alison Lohman",
+    "role": "Christine Brown",
+    "note": ""
+   },
+   {
+    "name": "Justin Long",
+    "role": "Clay Dalton",
+    "note": ""
+   },
+   {
+    "name": "Lorna Raver",
+    "role": "Mrs. Ganush",
+    "note": ""
+   },
+   {
+    "name": "Dileep Rao",
+    "role": "Rham Jas",
+    "note": ""
+   }
+  ],
+  "director": "Sam Raimi",
+  "poster": "posters/dragmetohell.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "고 여긴 노파는 주차장에서 크리스틴을 습격하고, 기이한 저주를 남긴 채 사라진다. 그날부터 설명할 수 없는 소리와 끔찍한 환영이 일상을 침범하고, 도움을 구한 영매는 악마가 사흘 동안 그녀를 괴롭힌 뒤 지옥으로 끌고 갈 것이라고 경고한다. 남자친구의 위로도 공포를 멈추지 못하는 가운데 크리스틴은 자신이 불러온 재앙에서 벗어나기 위해 필사적으로 방법을 찾는다. 마지막 밤이 다가올수록 선택지는 잔혹해지고, 살아남고 싶다는 마음은 그녀를 또 다른 결정 앞으로 밀어 넣는다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "sevensamurai",
+  "rank": 271,
+  "title": "7인의 사무라이",
+  "orig": "七人の侍",
+  "year": 1954,
+  "runtime": 207,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "일본의 전국시대. 주민들은 황폐한 땅에서 어렵게 수확한 식량으로 한해 한해를 넘기는 빈촌에 살고 있다. 이 빈촌엔 보리 수확이 끝날 무렵이면 어김없이 산적들이 찾아와 모든 식량을 모조리 약탈해 간다. 싸워도 애원해도 소용이 없었다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Toshirō Mifune",
+    "role": "Kikuchiyo",
+    "note": ""
+   },
+   {
+    "name": "Takashi Shimura",
+    "role": "Kambei Shimada",
+    "note": ""
+   },
+   {
+    "name": "Yoshio Inaba",
+    "role": "Gorobei Katayama",
+    "note": ""
+   },
+   {
+    "name": "Seiji Miyaguchi",
+    "role": "Kyuzo",
+    "note": ""
+   }
+  ],
+  "director": "Akira Kurosawa",
+  "poster": "posters/sevensamurai.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가만히 있을 수만은 없던 촌장의 결단으로 사무라이들을 모집하는데, 이들은 풍부한 전쟁 경험을 가진 시마다 칸베에를 포함한 7명이었다. 시마다의 지휘하에 마을은 방위태세를 갖추고 전투훈련도 시작한다. 이윽고 산적들의 공격이 시작되어 치열한 사투가 벌어진다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "kagemusha",
+  "rank": 272,
+  "title": "카게무샤",
+  "orig": "影武者",
+  "year": 1980,
+  "runtime": 180,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "hst",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "도쿠가와 이에야스의 성을 포위하고 있던 다케다 신겐은 저격수에 의해 중상을 입는다. 신겐은 자신의 죽음을 3년 동안 비밀로 하라는 유언을 남긴채 숨을 거두고, 그의 동생인 노부카도는 신겐이 살아있는 것처럼 보이기 위해 신겐과 비슷한 외모의 카게무샤를 내세운다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tatsuya Nakadai",
+    "role": "Shingen Takeda / Kagemusha",
+    "note": ""
+   },
+   {
+    "name": "Tsutomu Yamazaki",
+    "role": "Nobukado Takeda",
+    "note": ""
+   },
+   {
+    "name": "Kenichi Hagiwara",
+    "role": "Katsuyori Takeda",
+    "note": ""
+   },
+   {
+    "name": "Jinpachi Nezu",
+    "role": "Sohachiro Tsuchiya",
+    "note": ""
+   }
+  ],
+  "director": "Akira Kurosawa",
+  "poster": "posters/kagemusha.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "무식한 좀도둑이었던 카게무샤는 신겐처럼 행동하며 신겐의 소실들과 손자까지 속여넘긴다. 인자한 영주로 변한 그가 백성들의 존경을 받기에 이르자 신겐의 아들인 카츠요리는 초조해하는데...",
+  "yt": false,
+  "aliases": [
+   "카케무샤"
+  ],
+  "pick": true
+ },
+ {
+  "id": "mononoke",
+  "rank": 273,
+  "title": "모노노케 히메",
+  "orig": "もののけ姫",
+  "year": 1997,
+  "runtime": 134,
+  "genres": [
+   "액션",
+   "애니메이션"
+  ],
+  "genresRaw": [
+   "액션",
+   "애니메이션",
+   "fnt"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "북쪽의 끝, 에미시족의 마을에 어느 날 갑자기 재앙신이 나타나 마을을 위협한다. 이에 강한 힘을 소유한 에미시족의 후계자인 아시타카는 결투 끝에 포악해진 재앙신을 쓰러트리지만 싸움 도중 오른팔에 저주의 상처를 받고 죽어야 할 운명에 처하게 된다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Yoji Matsuda",
+    "role": "Ashitaka (voice)",
+    "note": ""
+   },
+   {
+    "name": "Yuriko Ishida",
+    "role": "San / Kaya (voice)",
+    "note": ""
+   },
+   {
+    "name": "Yuko Tanaka",
+    "role": "Eboshi Gozen (voice)",
+    "note": ""
+   },
+   {
+    "name": "Kaoru Kobayashi",
+    "role": "Jikobo (voice)",
+    "note": ""
+   }
+  ],
+  "director": "Hayao Miyazaki",
+  "poster": "posters/mononoke.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "결국 재앙신의 탄생 원인을 밝혀 자신의 저주를 없애기 위해 서쪽으로 길을 떠난 아시카타는 여행 중에 지코라는 미스테리한 수도승을 만나 재앙 신이 생겨나게 된 이유가 서쪽 끝에 있는 시시신의 숲과 관련이 깊다는 이야기를 듣게 되고 한시 바삐 서쪽으로 향한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "kwaibridge",
+  "rank": 274,
+  "title": "콰이강의 다리",
+  "orig": "The Bridge on the River Kwai",
+  "year": 1957,
+  "runtime": 162,
+  "genres": [
+   "드라마",
+   "hst"
+  ],
+  "genresRaw": [
+   "드라마",
+   "hst",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "제2차 세계대전 중 태국의 밀림 속 일본군 포로수용소에 도착한 영국군은 콰이강을 가로지르는 철도교 건설에 동원된다. 수용소장 사이토는 정해진 기한 안에 다리를 완성하려 하지만, 영국군을 이끄는 니콜슨은 포로의 권리와 군인의 명예를 앞세워 맞선다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "William Holden",
+    "role": "Cmdr. Shears",
+    "note": ""
+   },
+   {
+    "name": "Alec Guinness",
+    "role": "Col. Nicholson",
+    "note": ""
+   },
+   {
+    "name": "Jack Hawkins",
+    "role": "Maj. Warden",
+    "note": ""
+   },
+   {
+    "name": "Sessue Hayakawa",
+    "role": "Col. Saito",
+    "note": ""
+   }
+  ],
+  "director": "David Lean",
+  "poster": "posters/kwaibridge.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가혹한 환경에서도 부하들의 규율을 지키려는 그의 고집은 공사를 둘러싼 두 지휘관의 대립을 더욱 깊게 만든다. 시간이 흐르며 니콜슨은 제대로 된 다리를 세우는 일이 패배한 병사들의 자긍심을 되찾는 길이라고 생각하기 시작한다. 한편 연합군은 일본군의 보급로가 될 다리를 파괴하기 위해 밀림을 통과하는 위험한 작전을 준비한다. 같은 강을 향해 건설과 파괴의 의지가 모여들면서, 개인의 신념과 전쟁의 목적이 위태롭게 엇갈린다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "metropolis",
+  "rank": 275,
+  "title": "메트로폴리스",
+  "orig": "Metropolis",
+  "year": 1927,
+  "runtime": 123,
+  "genres": [
+   "드라마",
+   "SF"
+  ],
+  "genresRaw": [
+   "드라마",
+   "SF",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠 · Artiflix",
+  "synopsis": "풍요로운 삶을 누리는 지상세계의 프레더는 어느날 마리아를 통해 지하 세계의 비참한 생활상을 알게된다. 프레더는 그의 아버지 프레드슨에게 노동자들의 삶을 개선해 줄 것을 요청하지만 거절당한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Gustav Fröhlich",
+    "role": "Freder Fredersen",
+    "note": ""
+   },
+   {
+    "name": "Brigitte Helm",
+    "role": "Maria / The Machine Man",
+    "note": ""
+   },
+   {
+    "name": "Alfred Abel",
+    "role": "Johann 'Joh' Fredersen",
+    "note": ""
+   },
+   {
+    "name": "Rudolf Klein-Rogge",
+    "role": "C.A. Rotwang",
+    "note": ""
+   }
+  ],
+  "director": "Fritz Lang",
+  "poster": "posters/metropolis.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "한편 마리아가 주도하는 지하 세계의 집회를 목격한 프레드슨은 로트왕에게 마리아와 똑같은 로봇을 만들어 지하세계의 노동자들을 교란할 것을 명령하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "seventhseal",
+  "rank": 276,
+  "title": "제7의 봉인",
+  "orig": "Det sjunde inseglet",
+  "year": 1957,
+  "runtime": 96,
+  "genres": [
+   "드라마",
+   "fnt"
+  ],
+  "genresRaw": [
+   "드라마",
+   "fnt",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "십자군 전쟁을 마치고 돌아온 기사 안토니우스 블로크는 페스트가 휩쓴 스웨덴 해변에서 자신을 데리러 온 죽음의 사자를 만난다. 신의 침묵과 삶의 의미에 괴로워하던 그는 아직 끝내지 못한 일이 있다며 목숨을 건 체스 대결을 제안한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Gunnar Björnstrand",
+    "role": "Jöns",
+    "note": ""
+   },
+   {
+    "name": "Bengt Ekerot",
+    "role": "Death",
+    "note": ""
+   },
+   {
+    "name": "Nils Poppe",
+    "role": "Jof",
+    "note": ""
+   },
+   {
+    "name": "Max von Sydow",
+    "role": "Antonius Block",
+    "note": ""
+   }
+  ],
+  "director": "Ingmar Bergman",
+  "poster": "posters/seventhseal.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "승부가 이어지는 동안 종자 옌스와 고향으로 향하지만, 길에서 마주치는 사람들 역시 질병과 공포 속에서 구원을 갈망한다. 교회에서도 확신을 얻지 못한 블로크 앞에 광대 요프와 미아 부부, 그리고 어린아이가 나타난다. 소박한 가족과 함께하는 잠깐의 평온은 죽음을 늦추려던 그의 여정에 새로운 바람을 불어넣는다. 마지막 수를 피할 수 없는 기사는 남겨진 시간 안에 자신이 지켜야 할 것이 무엇인지 묻는다.",
+  "yt": false,
+  "aliases": [
+   "제7의 인장"
+  ],
+  "pick": true
+ },
+ {
+  "id": "exorcist",
+  "rank": 277,
+  "title": "엑소시스트",
+  "orig": "The Exorcist",
+  "year": 1973,
+  "runtime": 122,
+  "genres": [
+   "hrr"
+  ],
+  "genresRaw": [
+   "hrr"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "조지타운에서 딸 레건과 지내는 배우 크리스는 집 안에서 들리는 이상한 소리와 아이의 달라진 행동 때문에 불안해진다. 평범하던 열두 살 소녀가 낯선 목소리로 욕설을 내뱉고 거칠게 몸을 움직이자, 크리스는 원인을 찾기 위해 병원을 전전한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ellen Burstyn",
+    "role": "Chris MacNeil",
+    "note": ""
+   },
+   {
+    "name": "Linda Blair",
+    "role": "Regan MacNeil",
+    "note": ""
+   },
+   {
+    "name": "Jason Miller",
+    "role": "Father Damien Karras",
+    "note": ""
+   },
+   {
+    "name": "Max von Sydow",
+    "role": "Father Lankester Merrin",
+    "note": ""
+   }
+  ],
+  "director": "William Friedkin",
+  "poster": "posters/exorcist.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "여러 검사와 치료에도 원인을 찾지 못한 채 레건의 상태는 악화되고, 침실에서는 상식으로 받아들이기 어려운 현상이 벌어진다. 더 이상 의학에만 기댈 수 없어진 크리스는 정신의학을 공부한 카라스 신부를 찾아가 딸을 도와 달라고 간청한다. 신앙과 죄책감 사이에서 흔들리던 카라스는 아이에게 깃든 존재를 의심하며, 구마 경험이 있는 메린 신부와 함께 레건의 방으로 들어간다. 소녀를 되찾기 위한 기도 앞에 그들의 믿음까지 흔드는 어둠이 응답한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "insidious",
+  "rank": 278,
+  "title": "인시디어스",
+  "orig": "Insidious",
+  "year": 2010,
+  "runtime": 103,
+  "genres": [
+   "hrr",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "hrr",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "매일 밤, 문 밖을 서성이는 검은 그림자…  절대 ‘그것’을 안에 들이지 마라!  그 순간, 당신의 영혼은 잠식될 것이다!  단란하고 행복해 보이기만 하던 조쉬 부부와 세 자녀.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Patrick Wilson",
+    "role": "Josh Lambert",
+    "note": ""
+   },
+   {
+    "name": "Rose Byrne",
+    "role": "Renai Lambert",
+    "note": ""
+   },
+   {
+    "name": "Lin Shaye",
+    "role": "Elise Rainier",
+    "note": ""
+   },
+   {
+    "name": "Ty Simpkins",
+    "role": "Dalton Lambert",
+    "note": ""
+   }
+  ],
+  "director": "James Wan",
+  "poster": "posters/insidious.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "하지만 그들 주변에 언젠가부터 기이한 현상이 끊이지 않더니  급기야 6살 된 아들 달튼이 다락방 사다리에서 떨어지는 의문의 사고를 당하게 된다.  겉으로는 아무런 외상도 발견되지 않아 대수롭지 않게 지나치고 만다.  하지만 다음 날 아침, 아무리 불러도 잠자리에서 일어나지 않는 아이는,  결국 의사도 해명할 수 없는 원인불명의 혼수상태에 빠져버린다.  6개월 동안을 의식불명인 상태로 꼼짝도 하지 않는 달튼.  그 사이 집안을 감싸던 불길한 공기는 서서히 공포로 번져가고,  정체를 알 수 없는 그 ‘무언가’의 위협적인 존재에 가족은 패닉 상태에 빠져버린다.  3개월 뒤, 이들에게 다가온 구원의 손길.  아이의 영혼이 이대로 텅 빈 채 사라지기 전에 누군가 목숨을 건  어둠 속으로의 ‘영혼의 여행’을 감행해야 한다고 경고하는데…..",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "annabelle",
+  "rank": 279,
+  "title": "애나벨",
+  "orig": "Annabelle",
+  "year": 2014,
+  "runtime": 99,
+  "genres": [
+   "hrr",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "hrr",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "존은 임신 중인 아내 미아에게 흰색의 드레스를 입은 빈티지 인형을 선물한다. 그날 밤, 낯선 부부가 침입해 존과 미아를 공격한다. 한참의 격투 끝에 발견된 건 인형을 무릎 위에 놓고 죽어있는 여인. 여인에게서 흘러내린 피가 인형의 얼굴로 스며들어가는데…",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Annabelle Wallis",
+    "role": "Mia Form",
+    "note": ""
+   },
+   {
+    "name": "Ward Horton",
+    "role": "John Form",
+    "note": ""
+   },
+   {
+    "name": "Tony Amendola",
+    "role": "Father Perez",
+    "note": ""
+   },
+   {
+    "name": "Alfre Woodard",
+    "role": "Evelyn",
+    "note": ""
+   }
+  ],
+  "director": "John R. Leonetti",
+  "poster": "posters/annabelle.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "conjuring",
+  "rank": 280,
+  "title": "컨저링",
+  "orig": "The Conjuring",
+  "year": 2013,
+  "runtime": 112,
+  "genres": [
+   "hrr",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "hrr",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "1971년 로드 아일랜드, 해리스빌. 페론 가족은 꿈에 그리던 새 집으로 이사를 간다. 물론 1863년에 그 집에서 일어난 끔찍한 살인 사건을 전혀 몰랐다. 또한 그 이후에 일어난 많은 무서운 사건에 대해서도 알지 못했다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Vera Farmiga",
+    "role": "Lorraine Warren",
+    "note": ""
+   },
+   {
+    "name": "Patrick Wilson",
+    "role": "Ed Warren",
+    "note": ""
+   },
+   {
+    "name": "Lili Taylor",
+    "role": "Carolyn Perron",
+    "note": ""
+   },
+   {
+    "name": "Ron Livingston",
+    "role": "Roger Perron",
+    "note": ""
+   }
+  ],
+  "director": "James Wan",
+  "poster": "posters/conjuring.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이 가족은 그 집에서 겪은 일이 너무 무서워서 한 마디라도 외부에 언급하는 것을 거절했었다. 지금까지는…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "thething",
+  "rank": 281,
+  "title": "더 씽",
+  "orig": "The Thing",
+  "year": 1982,
+  "runtime": 109,
+  "genres": [
+   "hrr",
+   "SF"
+  ],
+  "genresRaw": [
+   "hrr",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "남극의 노르웨이 탐사팀이 이상한 개를 쫓아 미국 기지까지 오게 된다. 거의 발광하다시피 개를 공격하다가 그만 방어하던 미국인들에게 사살된다. 미국인들은 진상을 조사하기 위해 노르웨이 기지로 사람을 보낸다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Kurt Russell",
+    "role": "MacReady",
+    "note": ""
+   },
+   {
+    "name": "Wilford Brimley",
+    "role": "Blair",
+    "note": ""
+   },
+   {
+    "name": "T.K. Carter",
+    "role": "Nauls",
+    "note": ""
+   },
+   {
+    "name": "David Clennon",
+    "role": "Palmer",
+    "note": ""
+   }
+  ],
+  "director": "John Carpenter",
+  "poster": "posters/thething.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그곳은 사람은 하나도 없고 이상하게 일그러진 시체와 잔해들을 발견한다. 시체들을 해부해 봤지만 별 이상이 발견되지는 않았다. 그러던 어느 날 노르웨이 탐사팀의 추격을 받았던 개가 개집에서 끔찍한 괴물로 변하게 되는데...",
+  "yt": false,
+  "aliases": [
+   "괴물 The Thing"
+  ],
+  "pick": true
+ },
+ {
+  "id": "jasonargonauts",
+  "rank": 282,
+  "title": "제이슨과 아르고넛츠",
+  "orig": "Jason and the Argonauts",
+  "year": 1963,
+  "runtime": 104,
+  "genres": [
+   "액션",
+   "fnt"
+  ],
+  "genresRaw": [
+   "액션",
+   "fnt",
+   "fml"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "왕위를 빼앗기고 목숨까지 잃은 아버지의 뒤를 이어, 청년 제이슨은 고향을 되찾을 희망이 될 황금 양털을 찾아 나서기로 한다. 그를 위협으로 여기는 펠리아스는 위험한 항해에서 돌아오지 못할 것을 기대하며 원정을 부추긴다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Todd Armstrong",
+    "role": "Jason",
+    "note": ""
+   },
+   {
+    "name": "Nancy Kovack",
+    "role": "Medea",
+    "note": ""
+   },
+   {
+    "name": "Gary Raymond",
+    "role": "Acastus",
+    "note": ""
+   },
+   {
+    "name": "Laurence Naismith",
+    "role": "Argos",
+    "note": ""
+   }
+  ],
+  "director": "Don Chaffey",
+  "poster": "posters/jasonargonauts.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "여신 헤라의 조언을 받은 제이슨은 그리스 각지의 용사들을 모으고 아르고호에 올라 미지의 땅 콜키스를 향한다. 헤라클레스까지 합류한 든든한 일행 앞에는 청동 거인과 기괴한 괴물, 배를 삼킬 듯 맞부딪치는 바위가 기다린다. 신들의 도움에도 한계가 있는 가운데 동료들의 욕심과 감춰진 의도는 여정을 더욱 위태롭게 만든다. 전설 속 보물을 손에 넣기 위해 바다를 건넌 이들은 자신의 힘으로 감당해야 할 시험 앞에서 용기와 믿음을 증명해야 한다.",
+  "yt": false,
+  "aliases": [
+   "아르고 황금 대탐험"
+  ],
+  "pick": true
+ },
+ {
+  "id": "danceswolves",
+  "rank": 283,
+  "title": "늑대와 춤을",
+  "orig": "Dances with Wolves",
+  "year": 1990,
+  "runtime": 181,
+  "genres": [
+   "드라마",
+   "wsn"
+  ],
+  "genresRaw": [
+   "드라마",
+   "wsn"
+  ],
+  "nf": false,
+  "watch": "왓챠 · 티빙",
+  "synopsis": "남북전쟁에서 공을 세운 북군 장교 존 던바는 서부의 변경 근무를 자원하고, 아무도 없는 외딴 초소에 도착한다. 말과 함께 고독한 나날을 보내던 그는 주변을 맴도는 늑대에게 조금씩 익숙해지고, 인근에 사는 수족 사람들과 마주친다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Kevin Costner",
+    "role": "Lieutenant Dunbar",
+    "note": ""
+   },
+   {
+    "name": "Mary McDonnell",
+    "role": "Stands With A Fist",
+    "note": ""
+   },
+   {
+    "name": "Graham Greene",
+    "role": "Kicking Bird",
+    "note": ""
+   },
+   {
+    "name": "Rodney A. Grant",
+    "role": "Wind In His Hair",
+    "note": ""
+   }
+  ],
+  "director": "Kevin Costner",
+  "poster": "posters/danceswolves.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "처음에는 언어도 관습도 달라 서로 경계하지만, 반복되는 방문과 조심스러운 교류를 통해 낯선 이들 사이의 거리가 좁혀진다. 수족에게 길러진 백인 여성 주먹 쥐고 일어서가 통역을 돕자 던바는 그들의 생활을 이해하고 그녀에게도 마음을 열기 시작한다. 적이라고 배워 왔던 사람들과 우정과 사랑을 나누는 동안, 서부로 다가오는 군대와 정착민들은 이 땅의 평화를 위협한다. 군복을 입고 찾아온 던바는 이제 자신이 어느 세계에 속하고 싶은지 돌아보게 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "braveheart",
+  "rank": 284,
+  "title": "브레이브하트",
+  "orig": "Braveheart",
+  "year": 1995,
+  "runtime": 178,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마",
+   "hst",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "잉글랜드의 지배를 받는 스코틀랜드에서 어린 시절 가족을 잃은 윌리엄 월레스는, 오랜 세월이 흐른 뒤 고향으로 돌아온다. 그는 싸움 대신 평온한 삶을 바라며 어린 시절 친구 머론과 사랑을 나누고, 영주들의 횡포를 피해 비밀리에 결혼한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Mel Gibson",
+    "role": "William Wallace",
+    "note": ""
+   },
+   {
+    "name": "Catherine McCormack",
+    "role": "Murron MacClannough",
+    "note": ""
+   },
+   {
+    "name": "Sophie Marceau",
+    "role": "Princess Isabelle",
+    "note": ""
+   },
+   {
+    "name": "Patrick McGoohan",
+    "role": "King Edward",
+    "note": ""
+   }
+  ],
+  "director": "Mel Gibson",
+  "poster": "posters/braveheart.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 머론이 잉글랜드 병사들의 폭력에 희생되면서, 조용히 살려던 월레스의 바람은 무너진다. 분노한 그가 마을 사람들과 저항에 나서자 억압에 시달리던 이들이 모여들고, 작은 봉기는 더 큰 군대로 번져간다. 잉글랜드 왕 롱생크가 반란을 진압하려 움직이는 동안, 스코틀랜드 귀족들은 저마다의 지위와 이익을 계산하며 결정을 미룬다. 사랑하는 사람을 잃고 칼을 든 월레스는 이제 병사들을 이끌어, 자신들의 땅에서 자유롭게 살아갈 권리를 요구한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "scarface",
+  "rank": 285,
+  "title": "스카페이스",
+  "orig": "Scarface",
+  "year": 1983,
+  "runtime": 170,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "1980년 5월 쿠바가 마리엘 항을 개항하여 반카스트로 지지자들이 미국 플로리다에 입항한다. 토니 몬타나와 마니리베라도 이민 수용소로 보내진다. 3개월 후 마니가 수용소에 있는 레벤가라는 자를 살해해 주면 신분증을 입수해 주겠다",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Al Pacino",
+    "role": "Tony Montana",
+    "note": ""
+   },
+   {
+    "name": "Steven Bauer",
+    "role": "Manny Ray",
+    "note": ""
+   },
+   {
+    "name": "Michelle Pfeiffer",
+    "role": "Elvira",
+    "note": ""
+   },
+   {
+    "name": "Mary Elizabeth Mastrantonio",
+    "role": "Gina",
+    "note": ""
+   }
+  ],
+  "director": "Brian De Palma",
+  "poster": "posters/scarface.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 일을 받아 수용소에 폭동을 일으켜 레벤가를 암살한다. 접시닦이로 근근히 살아가던 토니는 프랭크의 부하로부터 콜롬비아 마약상과의 거래일을 맡았다가 위험천만한 위기를 넘긴다. 그 사건을 계기로, 토니는 프랭크의 신임을 얻고 그의 부하가 되지만, 수 개월 후 결국 자신을 없애려는 프랭크를 죽이고 조직을 장악, 보스 자리에 오르는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "casablanca",
+  "rank": 286,
+  "title": "카사블랑카",
+  "orig": "Casablanca",
+  "year": 1942,
+  "runtime": 102,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "제2차 세계대전 중 모로코 카사블랑카에는 유럽을 벗어나 미국으로 가려는 피란민들이 통행증을 구하기 위해 모여든다. 미국인 릭의 카페에도 관리와 군인, 브로커들이 드나들지만 그는 누구의 사정에도 관여하지 않는 태도를 지킨다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Humphrey Bogart",
+    "role": "Rick Blaine",
+    "note": ""
+   },
+   {
+    "name": "Ingrid Bergman",
+    "role": "Ilsa Lund",
+    "note": ""
+   },
+   {
+    "name": "Paul Henreid",
+    "role": "Victor Laszlo",
+    "note": ""
+   },
+   {
+    "name": "Claude Rains",
+    "role": "Captain Louis Renault",
+    "note": ""
+   }
+  ],
+  "director": "Michael Curtiz",
+  "poster": "posters/casablanca.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 저항운동 지도자 라즐로와 찾아온 여자가 파리에서 자신을 떠났던 옛 연인 일자임을 알아보고 릭은 동요한다. 독일군의 감시를 받는 라즐로는 도시를 빠져나갈 서류가 필요하고, 그에게 도움을 줄 열쇠는 릭의 손에 있다. 일자의 설명을 듣고도 지난 상처를 쉽게 잊지 못하는 릭 앞에서 경찰서장 르노와 독일군의 압박은 점점 거세진다. 한때 잃어버린 사랑을 되찾을 기회와 누군가를 살릴 기회가 겹친 밤, 무관심을 고집하던 남자는 결정을 미룰 수 없게 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "lalaland",
+  "rank": 287,
+  "title": "라라랜드",
+  "orig": "La La Land",
+  "year": 2016,
+  "runtime": 129,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "뮤지컬",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "차들로 빽빽이 들어찬 LA의 고속도로. 거북이 걸음이던 도로가 뚫리기 시작하지만 미아 지금 손에 든 연기 오디션 대본을 놓지 못한다. 세바스찬은 경적을 누르며 미아를 노려보고는 사라진다. 악연의 시작.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Ryan Gosling",
+    "role": "Sebastian",
+    "note": ""
+   },
+   {
+    "name": "Emma Stone",
+    "role": "Mia",
+    "note": ""
+   },
+   {
+    "name": "John Legend",
+    "role": "Keith",
+    "note": ""
+   },
+   {
+    "name": "Rosemarie DeWitt",
+    "role": "Laura",
+    "note": ""
+   }
+  ],
+  "director": "Damien Chazelle",
+  "poster": "posters/lalaland.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이후 미아는 감미로운 피아노 선율에 이끌려 재즈바로 향하는데, 연주자가 바로 세바스찬이다. 미아가 세바스찬에게 인사를 건네려고 다가가던 순간은 하필 그가 재즈바의 레퍼토리를 무시하고 연주한 탓에 해고된 직후. 세바스찬은 인사를 건네려 다가온 미아를 쌩하니 스쳐 지나가버린다. 세 번째로 두 사람은 파티에 온 손님과 출장 밴드의 키보드 연주자로 다시 만나는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "mockingbird",
+  "rank": 288,
+  "title": "앵무새 죽이기",
+  "orig": "To Kill a Mockingbird",
+  "year": 1962,
+  "runtime": 129,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "대공황의 그늘이 드리운 앨라배마의 작은 마을에서 어린 스카웃과 오빠 젬은 변호사인 아버지 애티커스 핀치와 함께 살아간다. 이웃집에 숨어 지내는 남자를 궁금해하며 세상을 알아 가던 아이들은 아버지가 맡은 사건 때문에 마을의 적의를 마주한다. 백인 여성을 성폭행했다",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Gregory Peck",
+    "role": "Atticus Finch",
+    "note": ""
+   },
+   {
+    "name": "Mary Badham",
+    "role": "Scout Finch",
+    "note": ""
+   },
+   {
+    "name": "Phillip Alford",
+    "role": "Jem",
+    "note": ""
+   },
+   {
+    "name": "John Megna",
+    "role": "Dill Harris",
+    "note": ""
+   }
+  ],
+  "director": "Robert Mulligan",
+  "poster": "posters/mockingbird.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 혐의를 받은 흑인 청년 톰의 변호를 맡은 애티커스는 피부색보다 사실과 증거를 먼저 보려 한다. 하지만 뿌리 깊은 인종적 편견은 재판이 열리기도 전에 사람들의 판단을 가르고, 그를 향한 비난은 아이들에게까지 번진다. 아버지의 선택을 지켜보는 스카웃과 젬은 익숙한 이웃들의 얼굴 뒤에 숨은 두려움과 불의를 조금씩 깨닫는다. 모두가 믿는 말에 맞서는 한 사람의 용기가 두 아이가 바라보는 세상을 조용히 바꾸기 시작한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "closeencounters",
+  "rank": 289,
+  "title": "미지와의 조우",
+  "orig": "Close Encounters of the Third Kind",
+  "year": 1977,
+  "runtime": 137,
+  "genres": [
+   "드라마",
+   "SF"
+  ],
+  "genresRaw": [
+   "드라마",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "UFO로 추정되는 존재들이 세계 곳곳에 남긴 흔적들이 발견되고 일단의 과학자들이 이를 추적하는 가운데, 인디아나에 사는 로이는 정전을 조사하다 우연히 UFO를 목격한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Richard Dreyfuss",
+    "role": "Roy Neary",
+    "note": ""
+   },
+   {
+    "name": "François Truffaut",
+    "role": "Claude Lacombe",
+    "note": ""
+   },
+   {
+    "name": "Teri Garr",
+    "role": "Ronnie Neary",
+    "note": ""
+   },
+   {
+    "name": "Melinda Dillon",
+    "role": "Jillian Guiler",
+    "note": ""
+   }
+  ],
+  "director": "Steven Spielberg",
+  "poster": "posters/closeencounters.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그 날 이후 로리는 UFO에 관한 기사를 모으고, 희미하게 머리 속에 떠오르는 형상을 찰흙으로 빚기도 한다. 한편 전세계의 과학자들은 라콤 박사의 지도하에 외계인과 통신할수 있는 음악 코드를 개발하고 그들과의 접촉을 시도한다. 그 위치는 와이오밍에 있는 데블스 타워였고, 정부는 비밀 유지를 위해 지역 주민들을 모두 대피시킨다. 뉴스를 통해 이를 알게 된 로니는 봉쇄된 도로를 뚫고 데빌스 타워로 향하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "namelessgangster",
+  "rank": 290,
+  "title": "범죄와의 전쟁: 나쁜놈들 전성시대",
+  "orig": "범죄와의 전쟁",
+  "year": 2012,
+  "runtime": 133,
+  "genres": [
+   "액션",
+   "범죄"
+  ],
+  "genresRaw": [
+   "액션",
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 디즈니+ · 웨이브 · 티빙",
+  "synopsis": "1982년 부산, 해고될 위기에 처한 비리 세관원 최익현은 순찰 중 적발한 히로뽕을 일본으로 밀수출하기 위해 부산 최대 조직의 젊은 보스 최형배와 손을 잡는다. 익현은 탁월한 임기응변과 특유의 친화력으로 형배의 신뢰를 얻는 데 성공한다.",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Choi Min-sik",
+    "role": "Choi Ik-hyun",
+    "note": ""
+   },
+   {
+    "name": "Ha Jung-woo",
+    "role": "Choi Hyung-bae",
+    "note": ""
+   },
+   {
+    "name": "Kwak Do-won",
+    "role": "Jo Beom-seok",
+    "note": ""
+   },
+   {
+    "name": "Don Lee",
+    "role": "Hubby Kim Seo-bang",
+    "note": ""
+   }
+  ],
+  "director": "Yoon Jong-bin",
+  "poster": "posters/namelessgangster.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "주먹 넘버원 형배와 로비의 신 익현은 함께 힘을 합쳐 부산을 접수하기 시작하고, 나쁜 놈들의 전성시대가 펼쳐진다. 하지만 1990년 범죄와의 전쟁이 선포되자 조직의 의리는 금이 가고 배신이 시작된다. 살아남기 위해 벌이는 치열한 한판 승부, 최후에 웃는 자는 과연 누가 될 것인가?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "singinrain",
+  "rank": 291,
+  "title": "사랑은 비를 타고",
+  "orig": "Singin' in the Rain",
+  "year": 1952,
+  "runtime": 103,
+  "genres": [
+   "cmy",
+   "rma"
+  ],
+  "genresRaw": [
+   "cmy",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "1920년대 할리우드, 무성영화 스타 돈 록우드는 여배우 리나와 인기 있는 짝을 이루지만 스크린 밖에서는 그녀의 일방적인 관심이 부담스럽다. 팬들을 피해 달아나다 만난 배우 지망생 캐시는 그의 유명세에 아랑곳하지 않고 연기를 비판해 뜻밖의 인상을 남긴다. 두 사람이 다",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Gene Kelly",
+    "role": "Don Lockwood",
+    "note": ""
+   },
+   {
+    "name": "Donald O'Connor",
+    "role": "Cosmo Brown",
+    "note": ""
+   },
+   {
+    "name": "Debbie Reynolds",
+    "role": "Kathy Selden",
+    "note": ""
+   },
+   {
+    "name": "Jean Hagen",
+    "role": "Lina Lamont",
+    "note": ""
+   }
+  ],
+  "director": "Stanley Donen",
+  "poster": "posters/singinrain.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시 만나 가까워질 무렵 유성영화가 흥행하자, 영화사는 돈과 리나의 신작에도 대사와 소리를 넣기로 한다. 하지만 녹음에 익숙하지 않은 현장과 리나의 거친 목소리는 기존의 인기를 한순간에 흔들어 놓는다. 돈은 친구 코스모와 캐시의 도움으로 실패 위기의 영화를 뮤지컬로 바꾸고, 리나의 목소리를 대신 녹음할 방법을 찾는다. 변화에 적응하려는 세 사람의 궁리 위로, 무대 뒤에 감춰진 재능과 사랑이 함께 피어난다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "romeojuliet",
+  "rank": 292,
+  "title": "로미오와 줄리엣",
+  "orig": "Romeo + Juliet",
+  "year": 1996,
+  "runtime": 120,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "정열의 도시 베로나, 태양의 열기가 가득한 이 도시에서 두 가문 몬태규가와 캐플릿가는 끝없이 혈투를 벌인다. 어느 날 캐플릿가의 파티에 몰래 참석한 몬태규가의 로미오는 아름다운 줄리엣을 만나 첫눈에 사랑에 빠진다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Romeo",
+    "note": ""
+   },
+   {
+    "name": "Claire Danes",
+    "role": "Juliet",
+    "note": ""
+   },
+   {
+    "name": "Jesse Bradford",
+    "role": "Balthasar",
+    "note": ""
+   },
+   {
+    "name": "Vondie Curtis-Hall",
+    "role": "Captain Prince",
+    "note": ""
+   }
+  ],
+  "director": "Baz Luhrmann",
+  "poster": "posters/romeojuliet.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "로미오와 줄리엣은 부모 몰래 결혼식을 올리고, 이 결혼이 두 가문의 화해를 가져다 줄 거라 믿은 신부는 그들을 축복한다. 그러나 싸움에 휘말려 줄리엣의 사촌 티볼트를 죽이게 된 로미오가 베로나에서 추방당하게 되고, 줄리엣은 그녀를 좋은 가문에 강제로 결혼시키려는 부모를 피해 수면제를 먹고 죽은 것처럼 가장하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "lifeisbeautiful",
+  "rank": 293,
+  "title": "인생은 아름다워",
+  "orig": "La vita è bella",
+  "year": 1997,
+  "runtime": 116,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma",
+   "전쟁",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "로마에 갓 상경한 시골 총각 귀도는 운명처럼 만난 여인 도라에게 첫눈에 반한다. 넘치는 재치와 유머로 약혼자가 있던 그녀를 사로잡은 귀도는 가정을 꾸리며 분신과도 같은 아들 조수아를 얻는다. 조수아의 다",
+  "why": "댓글에서 “2000년 이전영화.. 대부 1,2 --> 올타임 no1. 로미오와 쥴리엣 길 첨밀밀 인생은 아름다워 타이타닉 저수지의 개들…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Roberto Benigni",
+    "role": "Guido",
+    "note": ""
+   },
+   {
+    "name": "Nicoletta Braschi",
+    "role": "Dora",
+    "note": ""
+   },
+   {
+    "name": "Giorgio Cantarini",
+    "role": "Giosué",
+    "note": ""
+   },
+   {
+    "name": "Giustino Durano",
+    "role": "Zio",
+    "note": ""
+   }
+  ],
+  "director": "Roberto Benigni",
+  "poster": "posters/lifeisbeautiful.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "섯 살 생일, 갑작스레 들이닥친 군인들은 귀도와 조수아를 수용소 행 기차에 실어버리고, 소식을 들은 도라 역시 기차에 따라 오른다. 귀도는 아들을 달래기 위해 무자비한 수용소 생활을 단체게임이라 속이고 1,000점을 따는 우승자에게는 진짜 탱크가 주어진다고 말한다. 하루하루가 지나 어느덧 전쟁이 끝났다는 말을 들은 귀도는 조수아를 창고에 숨겨둔 채 아내를 찾아 나서는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "starwars",
+  "rank": 294,
+  "title": "스타워즈 에피소드 4: 새로운 희망",
+  "orig": "Star Wars",
+  "year": 1977,
+  "runtime": 121,
+  "genres": [
+   "액션",
+   "fnt"
+  ],
+  "genresRaw": [
+   "액션",
+   "fnt",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "공화국이 붕괴하고 제국이 수립된 뒤 20년, 제다이 기사단은 전멸하고 강력한 제국군의 횡포에 은하계는 공포에 휩싸여 있다. 그러던 중 공화국 재건을 노리는 반란군이 제국군의 비밀병기 데스스타 설계도를 훔쳐 달아나고 제국군은 이를 쫓는다.",
+  "why": "추천 글과 댓글에서 고른 작품.",
+  "cast": [
+   {
+    "name": "Mark Hamill",
+    "role": "Luke Skywalker",
+    "note": ""
+   },
+   {
+    "name": "Harrison Ford",
+    "role": "Han Solo",
+    "note": ""
+   },
+   {
+    "name": "Carrie Fisher",
+    "role": "Princess Leia Organa",
+    "note": ""
+   },
+   {
+    "name": "Peter Cushing",
+    "role": "Grand Moff Tarkin",
+    "note": ""
+   }
+  ],
+  "director": "George Lucas",
+  "poster": "posters/starwars.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "하지만 결국 제국의 손에 붙잡히게 된 그들은 드로이드 R2-D2에 설계도를 넣어서 R2의 친구 C-3PO와 탈출시키는 데 성공하고, 두 드로이드 콤비는 타투인의 시골 마을에서 숙부와 함께 살고 있던 청년 루크 스카이워커에게 오게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "terminator",
+  "rank": 295,
+  "title": "터미네이터",
+  "orig": "The Terminator",
+  "year": 1984,
+  "runtime": 107,
+  "genres": [
+   "액션",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "액션",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "1997년, 인간이 만든 인공지능 컴퓨터 전략 방어 네트워크가 스스로의 지능을 갖추고는 인류를 핵전쟁의 참화을 일으켜 30억이라는 인류를 잿더미 속에 묻어버린다. 그리고 남은 인간들은 기계의 지배를 받아 시체를 처리하는 일 등에 동원된다.",
+  "why": "댓글에서 “2000년 이전영화.. 대부 1,2 --> 올타임 no1. 로미오와 쥴리엣 길 첨밀밀 인생은 아름다워 타이타닉 저수지의 개들…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Arnold Schwarzenegger",
+    "role": "Terminator",
+    "note": ""
+   },
+   {
+    "name": "Michael Biehn",
+    "role": "Kyle Reese",
+    "note": ""
+   },
+   {
+    "name": "Linda Hamilton",
+    "role": "Sarah Connor",
+    "note": ""
+   },
+   {
+    "name": "Paul Winfield",
+    "role": "Traxler",
+    "note": ""
+   }
+  ],
+  "director": "James Cameron",
+  "poster": "posters/terminator.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이때 비상한 지휘력과 작전으로 인간들을 이끌던 사령관 존 코너는 반기계 연합을 구성, 기계와의 전쟁을 시작하면서 상황은 반전된다. 이에 기계는 존 코너의 탄생 자체를 막기 위해 2029년의 어느 날 타임머신에 터미네이터를 태워서 1984년의 L.A로 보내게 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "inthemood",
+  "rank": 296,
+  "title": "화양연화",
+  "orig": "花樣年華",
+  "year": 2000,
+  "runtime": 99,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 디즈니+ · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "홍콩의 지역 매일 신문 편집장인 초 모완, 수출회사의 비서로 근무하는 수 리첸. 둘은 상하이 지역의 한 건물로 같은 날 이사하게 된다. 이사 날부터 의도치 않게 오가며 자주 부딪히게 되는 두 사람. 둘 다",
+  "why": "댓글에서 “트루먼쇼, 매트릭스 시리즈, 블레이드러너(리들리스콧), 글래디에이터, 에일리언 시리즈, 중경삼림, 화양연화, 스피드 등 키우누…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Maggie Cheung Man-yuk",
+    "role": "Su Li-zhen",
+    "note": ""
+   },
+   {
+    "name": "Tony Leung Chiu-wai",
+    "role": "Chow Mo-wan",
+    "note": ""
+   },
+   {
+    "name": "Siu Ping-lam",
+    "role": "Ah Ping",
+    "note": ""
+   },
+   {
+    "name": "Rebecca Pan",
+    "role": "Mrs. Suen",
+    "note": ""
+   }
+  ],
+  "director": "Wong Kar-wai",
+  "poster": "posters/inthemood.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가정이 있지만 어쩐지 배우자들은 자리를 비우는 날이 더 많고 두 사람의 외로움은 서로에게 낯설지 않게 다가와 둘을 가깝게 한다. 두 사람은 점점 감정이 깊어질수록 겉으로는 더욱 조심스러워지고 예견되어 있는 이별 앞에 마음이 혼란스럽고, 서로의 자리에서 마음으로 바라는 그들의 사랑은 애절하기만 하다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "infinitywar",
+  "rank": 297,
+  "title": "어벤져스: 인피니티 워",
+  "orig": "Avengers: Infinity War",
+  "year": 2018,
+  "runtime": 149,
+  "genres": [
+   "액션",
+   "SF"
+  ],
+  "genresRaw": [
+   "액션",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "타노스는 6개의 인피니티 스톤을 획득해 신으로 군림하려 한다. 그것은 곧 인류의 절반을 학살해 우주의 균형을 맞추겠다는 뜻. 타노스는 닥터 스트레인지가 소유한 타임 스톤, 비전의 이마에 박혀 있는 마인드 스톤을 차지하기 위해 지구를 침략한다.",
+  "why": "댓글에서 “시카리오 어벤져스 인피니트 워 아바타”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Robert Downey Jr.",
+    "role": "Tony Stark / Iron Man",
+    "note": ""
+   },
+   {
+    "name": "Chris Evans",
+    "role": "Steve Rogers / Captain America",
+    "note": ""
+   },
+   {
+    "name": "Chris Hemsworth",
+    "role": "Thor",
+    "note": ""
+   },
+   {
+    "name": "Josh Brolin",
+    "role": "Thanos",
+    "note": ""
+   }
+  ],
+  "director": "Anthony Russo",
+  "poster": "posters/infinitywar.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "아이언맨과 스파이더맨은 가디언즈 오브 갤럭시의 멤버들과 타노스를 상대한다. 지구에선 캡틴 아메리카, 완다, 블랙 위도우, 블랙 팬서 등이 비전을 지키기 위해 뭉친다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "avatar",
+  "rank": 298,
+  "title": "아바타",
+  "orig": "Avatar",
+  "year": 2009,
+  "runtime": 162,
+  "genres": [
+   "액션",
+   "fnt"
+  ],
+  "genresRaw": [
+   "액션",
+   "fnt",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "가까운 미래, 지구는 에너지 고갈 문제를 해결하기 위해 머나먼 행성 판도라에서 대체 자원을 채굴하기 시작한다. 하지만 판도라의 독성을 지닌 대기로 인해 자원 획득에 어려움을 겪게 된 인류는 판도라의 토착민 나비의 외형에 인간의 의식을 주입, 원격 조종이 가능한 새로운…",
+  "why": "댓글에서 “시카리오 어벤져스 인피니트 워 아바타”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sam Worthington",
+    "role": "Jake Sully",
+    "note": ""
+   },
+   {
+    "name": "Zoe Saldaña",
+    "role": "Neytiri",
+    "note": ""
+   },
+   {
+    "name": "Sigourney Weaver",
+    "role": "Dr. Grace Augustine",
+    "note": ""
+   },
+   {
+    "name": "Stephen Lang",
+    "role": "Colonel Miles Quaritch",
+    "note": ""
+   }
+  ],
+  "director": "James Cameron",
+  "poster": "posters/avatar.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가까운 미래, 지구는 에너지 고갈 문제를 해결하기 위해 머나먼 행성 판도라에서 대체 자원을 채굴하기 시작한다. 하지만 판도라의 독성을 지닌 대기로 인해 자원 획득에 어려움을 겪게 된 인류는 판도라의 토착민 나비의 외형에 인간의 의식을 주입, 원격 조종이 가능한 새로운 생명체를 탄생시키는 프로그램을 개발한다. 한편 하반신이 마비된 전직 해병대원 제이크 설리는 아바타 프로그램에 참가할 것을 제안받는다. 그 곳에서 자신의 아바타를 통해 자유롭게 걸을 수 있게 된 제이크는 자원 채굴을 막으려는 나비의 무리에 침투하라는 임무를 부여받는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "tremors",
+  "rank": 299,
+  "title": "트레머스",
+  "orig": "Tremors",
+  "year": 1990,
+  "runtime": 96,
+  "genres": [
+   "cmy",
+   "hrr"
+  ],
+  "genresRaw": [
+   "cmy",
+   "hrr",
+   "SF"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "네바다 사막의 작은 마을 퍼펙션에서 잡일을 하며 지내는 발과 얼은 지긋지긋한 생활을 끝내고 더 큰 도시로 떠나기로 한다. 그러나 마을을 벗어나려던 길에서 송전탑 위의 시신을 발견하고, 뒤이어 사람과 가축들이 이상한 흔적을 남긴 채 사라진다.",
+  "why": "댓글에서 “tremors 1990 B급명작”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Kevin Bacon",
+    "role": "Valentine McKee",
+    "note": ""
+   },
+   {
+    "name": "Fred Ward",
+    "role": "Earl Bassett",
+    "note": ""
+   },
+   {
+    "name": "Finn Carter",
+    "role": "Rhonda LeBeck",
+    "note": ""
+   },
+   {
+    "name": "Michael Gross",
+    "role": "Burt Gummer",
+    "note": ""
+   }
+  ],
+  "director": "Ron Underwood",
+  "poster": "posters/tremors.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "유일한 도로는 무너지고 전화선까지 끊기면서 주민들은 외부에 도움을 청하기도 어려운 처지가 된다. 지진을 연구하던 대학원생 론다와 함께 원인을 쫓던 두 사람은 거대한 생물이 땅속을 헤엄치듯 움직이고 있다는 사실을 알아낸다. 소리보다 지면의 진동을 감지하는 괴물 앞에서 안전하던 길과 집은 언제 무너질지 모르는 함정으로 바뀐다. 지붕과 바위 위로 몸을 피한 주민들은 발밑의 사냥꾼을 따돌릴 방법을 궁리하며, 내딛는 한 걸음까지 계산해야 한다.",
+  "yt": false,
+  "aliases": [
+   "불가사리",
+   "Tremors"
+  ],
+  "pick": true
+ },
+ {
+  "id": "clockwork",
+  "rank": 300,
+  "title": "시계태엽 오렌지",
+  "orig": "A Clockwork Orange",
+  "year": 1971,
+  "runtime": 137,
+  "genres": [
+   "범죄",
+   "SF"
+  ],
+  "genresRaw": [
+   "범죄",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "10대 소년 알렉스는 친구들과 극악한 비행을 저지르고 다닌다. 어느 날 차를 훔쳐 드라이브를 즐기던 이들은 작가 알렉산더의 집을 습격해 그를 폭행하고 그의 아내를 강간한다. 이튿날 알렉스는 불평을 늘어놓는 친구들을 힘으로 제압하고 자신이 무리의 리더임을 확인시킨다.",
+  "why": "댓글에서 “인생 같은 장예모 감독 영화도 괜찮고. 큐브릭 감독의 시계태엽오렌지 드라이브마이카. 마스터 (폴 토마스 앤더슨 꺼) 굿바이 (…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Malcolm McDowell",
+    "role": "Alex",
+    "note": ""
+   },
+   {
+    "name": "Patrick Magee",
+    "role": "Mr. Alexander",
+    "note": ""
+   },
+   {
+    "name": "Carl Duering",
+    "role": "Dr. Brodsky",
+    "note": ""
+   },
+   {
+    "name": "Michael Bates",
+    "role": "Chief Guard",
+    "note": ""
+   }
+  ],
+  "director": "Stanley Kubrick",
+  "poster": "posters/clockwork.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그날 밤 알렉스는 한 저택에 침입해 집주인을 죽이고 도망치던 중 친구들의 배신으로 문 앞에 쓰러진다. 검거된 알렉스는 살인죄로 14년형을 언도받는다. 2년 뒤, 알렉스는 좀 더 빨리 감옥 밖으로 나오고 싶은 마음에 재소자에게 약물과 충격요법으로 범죄에 대한 혐오를 불러일으키는 교화 방법인 루도비코 갱생 프로그램에 자원하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "drivemycar",
+  "rank": 301,
+  "title": "드라이브 마이 카",
+  "orig": "ドライブ・マイ・カー",
+  "year": 2021,
+  "runtime": 179,
+  "genres": [
+   "드라마"
+  ],
+  "genresRaw": [
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠 · 티빙",
+  "synopsis": "누가 봐도 아름다운 부부 가후쿠와 오토.  우연히 아내의 외도를 목격한 가후쿠는 이유를 묻지 못한 채 갑작스럽게 아내의 죽음을 맞이하게 된다. 2년 후 히로시마의 연극제에 초청되어 작품의 연출을 하게 된 가후쿠. 그는 그곳에서 자신의 전속 드라이버 미사키를 만나게 된다",
+  "why": "댓글에서 “인생 같은 장예모 감독 영화도 괜찮고. 큐브릭 감독의 시계태엽오렌지 드라이브마이카. 마스터 (폴 토마스 앤더슨 꺼) 굿바이 (…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Hidetoshi Nishijima",
+    "role": "Yūsuke Kafuku",
+    "note": ""
+   },
+   {
+    "name": "Tôko Miura",
+    "role": "Misaki Watari",
+    "note": ""
+   },
+   {
+    "name": "Masaki Okada",
+    "role": "Kōshi Takatsuki",
+    "note": ""
+   },
+   {
+    "name": "Reika Kirishima",
+    "role": "Oto Kafuku",
+    "note": ""
+   }
+  ],
+  "director": "Ryūsuke Hamaguchi",
+  "poster": "posters/drivemycar.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": ". 말없이 묵묵히 가후쿠의 차를 운전하는 미사키와 오래된 습관인 아내가 녹음한 테이프를 들으며 대사를 연습하는 가후쿠. 조용한 차 안에서 두 사람은 점점 마음을 열게 되고, 서로가 과거의 아픔에서 벗어나지 못한 것을 알게 된다.  그리고 눈 덮인 홋카이도에서 내면에 깊숙이 자리 잡은 서로의 슬픔을 들여다보게 되는데….",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "themaster",
+  "rank": 302,
+  "title": "마스터",
+  "orig": "The Master",
+  "year": 2012,
+  "runtime": 144,
+  "genres": [
+   "드라마",
+   "eur"
+  ],
+  "genresRaw": [
+   "드라마",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 티빙",
+  "synopsis": "전쟁에서 돌아온 해군 출신 프레디 퀠은 충동적인 행동과 술 때문에 일자리에 정착하지 못하고 떠돈다. 독한 술을 직접 만들어 마시던 그는 정박한 요트에 숨어들었다가 사람들의 존경을 받는 랭커스터 도드를 만난다. 인간의 마음과 과거를 탐구한다",
+  "why": "댓글에서 “인생 같은 장예모 감독 영화도 괜찮고. 큐브릭 감독의 시계태엽오렌지 드라이브마이카. 마스터 (폴 토마스 앤더슨 꺼) 굿바이 (…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Joaquin Phoenix",
+    "role": "Freddie Quell",
+    "note": ""
+   },
+   {
+    "name": "Philip Seymour Hoffman",
+    "role": "Lancaster Dodd",
+    "note": ""
+   },
+   {
+    "name": "Amy Adams",
+    "role": "Peggy Dodd",
+    "note": ""
+   },
+   {
+    "name": "Rami Malek",
+    "role": "Clark",
+    "note": ""
+   }
+  ],
+  "director": "Paul Thomas Anderson",
+  "poster": "posters/themaster.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "는 단체를 이끄는 도드는 불안정한 프레디에게 관심을 보이며 자신의 가족과 함께 머물도록 허락한다. 반복되는 질문과 심리 훈련을 받는 프레디는 그를 의지하기 시작하고, 가르침을 전하는 여행에도 따라나선다. 하지만 도드의 말에 의문을 품는 사람들에게 프레디가 폭력적으로 반응하자, 가족과 추종자들은 그가 공동체에 도움이 되는지 걱정한다. 서로에게서 필요한 무언가를 발견한 두 남자 사이에서 믿음과 통제의 경계가 점점 흐릿해지는데...",
+  "yt": false,
+  "aliases": [
+   "마스터"
+  ],
+  "pick": true
+ },
+ {
+  "id": "birdman",
+  "rank": 303,
+  "title": "버드맨",
+  "orig": "Birdman or (The Unexpected Virtue of Ignorance)",
+  "year": 2014,
+  "runtime": 119,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "슈퍼히어로 버드맨으로 이름을 날렸지만 이제는 잊혀 가는 배우 리건 톰슨은 브로드웨이 연극을 통해 다시 인정받으려 한다. 영웅의 이미지에서 벗어나 진지한 배우임을 증명하고 싶지만, 공연을 준비하는 극장에는 돈 문제와 재기에 대한 불안이 쌓인다.",
+  "why": "댓글에서 “인생 같은 장예모 감독 영화도 괜찮고. 큐브릭 감독의 시계태엽오렌지 드라이브마이카. 마스터 (폴 토마스 앤더슨 꺼) 굿바이 (…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Michael Keaton",
+    "role": "Riggan",
+    "note": ""
+   },
+   {
+    "name": "Emma Stone",
+    "role": "Sam",
+    "note": ""
+   },
+   {
+    "name": "Zach Galifianakis",
+    "role": "Jake",
+    "note": ""
+   },
+   {
+    "name": "Edward Norton",
+    "role": "Mike",
+    "note": ""
+   }
+  ],
+  "director": "Alejandro G. Iñárritu",
+  "poster": "posters/birdman.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "평단의 사랑을 받는 배우 마이크는 무대에서 예측하기 어려운 행동을 하고, 다른 출연자들도 저마다의 고민으로 리건을 몰아붙인다. 보조 일을 돕는 딸 샘과의 관계마저 매끄럽지 않은 데다 영향력 있는 평론가는 그의 도전에 호의적이지 않다. 공연이 다가올수록 현실의 소란과 과거의 버드맨을 떠올리게 하는 내면의 목소리가 리건의 판단을 흔든다. 다시 주목받고 싶은 남자는 무대 위에서 무엇을 보여 줘야 살아 있는 배우임을 증명할 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "cinemaparadiso",
+  "rank": 304,
+  "title": "시네마 천국",
+  "orig": "Nuovo Cinema Paradiso",
+  "year": 1988,
+  "runtime": 174,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "어린 시절 영화가 세상의 전부였던 소년 토토는 학교 수업을 마치면 마을 광장에 있는 낡은 시네마 천국이라는 극장으로 달려가 영사 기사 알프레도와 친구로 지내며 어깨너머로 영사기술을 배운다.",
+  "why": "댓글에서 “웰컴투뉴욕: 지금 채널 시네마천국에서 시청 중. 제라드드 파르디유가 도미니크 슈트라우스-칸(전 IMF 총재)을 연기하네요. 프…”(추천 2)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Philippe Noiret",
+    "role": "Alfredo",
+    "note": ""
+   },
+   {
+    "name": "Jacques Perrin",
+    "role": "Salvatore 'Totò' Di Vita (adult)",
+    "note": ""
+   },
+   {
+    "name": "Marco Leonardi",
+    "role": "Salvatore 'Totò' Di Vita (teen)",
+    "note": ""
+   },
+   {
+    "name": "Salvatore Cascio",
+    "role": "Salvatore 'Totò' Di Vita (child)",
+    "note": ""
+   }
+  ],
+  "director": "Giuseppe Tornatore",
+  "poster": "posters/cinemaparadiso.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 관객들을 위해 광장에서 야외 상영을 해주던 알프레도가 그만 화재 사고로 실명하게 되고, 토토가 그의 뒤를 이어 시네마 천국의 영상기사로 일하게 된다. 실명한 후에도 토토의 친구이자 아버지로 든든한 정신적 지주가 되어준 알프레도는 청년이 된 토토가 사랑하는 여자 엘레나의 부모님의 반대로 좌절하자 넓은 세상으로 나가서 더 많은 것을 배우라며 권유하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "kidwithbike",
+  "rank": 305,
+  "title": "자전거 탄 소년",
+  "orig": "Le Gamin au vélo",
+  "year": 2011,
+  "runtime": 87,
+  "genres": [
+   "드라마",
+   "eur"
+  ],
+  "genresRaw": [
+   "드라마",
+   "eur"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "보육시설에서 지내는 열두 살 시릴은 아버지가 자신을 데리러 올 것이라는 믿음을 놓지 못한 채 사라진 자전거에 매달린다. 아버지를 찾아 시설을 빠져나온 날, 그는 우연히 미용실 주인 사만다와 마주치고 도움을 받는다. 사만다는 팔려간 자전거를 되찾아 주고 주말마다",
+  "why": "댓글에서 “좋아하는 감독들 대부분 댓글에 나오긴했는데 아직 언급 없는 감독 추천하자면 다르덴 형제요! 자전거 탄 소년, 로제타, 아들,…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Cécile de France",
+    "role": "Samantha",
+    "note": ""
+   },
+   {
+    "name": "Thomas Doret",
+    "role": "Cyril",
+    "note": ""
+   },
+   {
+    "name": "Jérémie Renier",
+    "role": "Guy",
+    "note": ""
+   },
+   {
+    "name": "Fabrizio Rongione",
+    "role": "Le libraire",
+    "note": ""
+   }
+  ],
+  "director": "Jean-Pierre Dardenne",
+  "poster": "posters/kidwithbike.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시릴을 돌보기로 하지만, 소년은 건네받은 다정함보다 아버지를 다시 만나는 일에 마음을 쏟는다. 거절당할까 두려운 마음을 분노로 드러내는 시릴과 그런 아이를 받아들이려는 사만다의 관계는 흔들린다. 그 틈에 동네 문제아 웨스가 친근하게 다가오자, 누군가에게 인정받고 싶은 시릴은 사만다의 만류에도 그를 따르려 한다. 버림받았다는 사실을 견디기 어려운 소년 앞에, 자신을 붙잡는 손과 위험으로 이끄는 손이 함께 놓인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "rosetta",
+  "rank": 306,
+  "title": "로제타",
+  "orig": "Rosetta",
+  "year": 1999,
+  "runtime": 95,
+  "genres": [
+   "드라마",
+   "eur"
+  ],
+  "genresRaw": [
+   "드라마",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "18살의 로제타는 수습기간이 끝나자 공장에서 쫓겨난다. 해고 통보를 받고 반항도 해보지만 그렇다고 딱히 방법이 있는 것은 아니다. 알코올 중독의 어머니와 함께 이동식 트레일러에서 생활하는 로제타에게 가난은 이제 일상이 됐다. 헌옷을 주워서 어머니가 수선하면 그것을 내다",
+  "why": "댓글에서 “좋아하는 감독들 대부분 댓글에 나오긴했는데 아직 언급 없는 감독 추천하자면 다르덴 형제요! 자전거 탄 소년, 로제타, 아들,…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Émilie Dequenne",
+    "role": "Rosetta",
+    "note": ""
+   },
+   {
+    "name": "Olivier Gourmet",
+    "role": "Patron",
+    "note": ""
+   },
+   {
+    "name": "Fabrizio Rongione",
+    "role": "Riquet",
+    "note": ""
+   },
+   {
+    "name": "Anne Yernaux",
+    "role": "Mother",
+    "note": ""
+   }
+  ],
+  "director": "Jean-Pierre Dardenne",
+  "poster": "posters/rosetta.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "팔고 음식이 풍족하지 않아 강에서 숭어를 잡을 때도 있다. 그래도 여전히 살기는 어렵다. 공장에서 일한 기간이 짧아 실업급여는 나오지 않고 다른 일거리를 찾는 일마저 불가능해 보인다.  그러다 로제타는 근처 와플 가게에서 일하는 리케와 친구가 된다. 이후 사장의 도움으로 와플을 반죽하는 일을 맡지만, 3일 뒤 사장의 아들이 퇴학당하면서 내쫓기고 만다. 그 사이에 로제타는 원인을 알 수 없는 복통에 시달린다. 그녀가 원하는 것은 단지 ‘평범한 삶’일 뿐인데, 다른 사람들 속에서 다른 사람들처럼 사는 일이 그녀에겐 너무 어렵다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "theson",
+  "rank": 307,
+  "title": "아들",
+  "orig": "Le Fils",
+  "year": 2002,
+  "runtime": 103,
+  "genres": [
+   "드라마",
+   "eur"
+  ],
+  "genresRaw": [
+   "드라마",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "가구제작훈련센터에서 소년원에서 나온 소년들을 가르치는 올리비에는 5년 전 아들을 잃고 아내와 이혼한 뒤 혼자 살고 있다. 어느날 열여섯살 소년 프랜시스가 새로 훈련센터에 들어오게 되고 올리비에는 이상스레 불안과 흥분을 보이며 프랜시스를 은밀하고도 집요한 시선으로 쫓는다",
+  "why": "댓글에서 “시대별로/장르별로 나눠서 감독과 배우중심으로 어디를 오마쥬 했는지 역을 파보면서 영화들 보는 것도 괜찮은 전략입니다. 가령 9…”(추천 10)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Olivier Gourmet",
+    "role": "Olivier",
+    "note": ""
+   },
+   {
+    "name": "Morgan Marinne",
+    "role": "Francis",
+    "note": ""
+   },
+   {
+    "name": "Isabella Soupart",
+    "role": "Magali",
+    "note": ""
+   },
+   {
+    "name": "Nassim Hassaïni",
+    "role": "Omar",
+    "note": ""
+   }
+  ],
+  "director": "Jean-Pierre Dardenne",
+  "poster": "posters/theson.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": ". 그러던 어느날 올리비에는 프란시스에게 목재를 가지러 가자며 외딴 벌목원으로 데려가는데....",
+  "yt": false,
+  "aliases": [
+   "아들"
+  ],
+  "pick": true
+ },
+ {
+  "id": "unknowngirl",
+  "rank": 308,
+  "title": "언노운 걸",
+  "orig": "La Fille inconnue",
+  "year": 2016,
+  "runtime": 106,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "의사 '제니'는 한밤 중 누군가 병원 문을 두드리지만 진료가 끝나 문을 열어주지 않는다. 다음 날 병원 문을 두드렸던 신원미상의 소녀가 변사체로 발견되었다는 소식을 듣게 되고 죄책감에 사로잡힌 '제니'는 소녀의 행적을 직접 찾아 나서는데...",
+  "why": "댓글에서 “좋아하는 감독들 대부분 댓글에 나오긴했는데 아직 언급 없는 감독 추천하자면 다르덴 형제요! 자전거 탄 소년, 로제타, 아들,…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Adèle Haenel",
+    "role": "Jenny Davin",
+    "note": ""
+   },
+   {
+    "name": "Olivier Bonnaud",
+    "role": "Julien",
+    "note": ""
+   },
+   {
+    "name": "Jérémie Renier",
+    "role": "Bryan's father",
+    "note": ""
+   },
+   {
+    "name": "Louka Minnella",
+    "role": "Bryan",
+    "note": ""
+   }
+  ],
+  "director": "Jean-Pierre Dardenne",
+  "poster": "posters/unknowngirl.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "historyofviolence",
+  "rank": 309,
+  "title": "폭력의 역사",
+  "orig": "A History of Violence",
+  "year": 2005,
+  "runtime": 96,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스",
+  "synopsis": "식당 주인 톰은 아내 에디와 아이들을 돌보며 이웃에게도 친절한 가장으로 살아간다. 어느 날 식당에 무장한 강도들이 들이닥치자 그는 순식간에 상대를 제압해 사람들을 구하고, 사건이 보도되면서 마을의 영웅이 된다.",
+  "why": "댓글에서 “데이비드 크로넨버그 감독-비고 모텐슨 배우 합이 좋았어요. 폭력의 역사, 이스턴프라미스 추천드립니다”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Viggo Mortensen",
+    "role": "Tom Stall / Joey Cusack",
+    "note": ""
+   },
+   {
+    "name": "Maria Bello",
+    "role": "Edie Stall",
+    "note": ""
+   },
+   {
+    "name": "Ed Harris",
+    "role": "Carl Fogarty",
+    "note": ""
+   },
+   {
+    "name": "William Hurt",
+    "role": "Richie Cusack",
+    "note": ""
+   }
+  ],
+  "director": "David Cronenberg",
+  "poster": "posters/historyofviolence.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "평온을 되찾을 것 같던 때 낯선 갱단 인물 포가티가 찾아와 톰을 다른 이름으로 부르며 자신이 아는 위험한 남자라고 주장한다. 톰은 사람을 잘못 보았다며 부인하지만, 포가티는 물러서지 않은 채 아내와 아이들 가까이 다가가 가족의 일상을 위협한다. 에디는 남편을 믿고 싶으면서도 자신이 몰랐던 폭력적인 모습과 낯선 이의 집요함 때문에 설명하기 어려운 의심을 품는다. 가족을 지키려는 톰이 다시 행동해야 할수록, 그들이 믿어 온 평범한 삶의 의미도 흔들리기 시작한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "easternpromises",
+  "rank": 310,
+  "title": "이스턴 프라미스",
+  "orig": "Eastern Promises",
+  "year": 2007,
+  "runtime": 100,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "웨이브",
+  "synopsis": "런던의 한 병원에서 출산 도중 숨진 열네 살 러시아 소녀가 남긴 것은 갓 태어난 아기와 러시아어 일기장, 그리고 고급 레스토랑의 명함 한 장뿐이었다. 조산사 안나는 아기의 혈육을 찾아 주려다 어둠 속 진실과 마주한다.",
+  "why": "댓글에서 “데이비드 크로넨버그 감독-비고 모텐슨 배우 합이 좋았어요. 폭력의 역사, 이스턴프라미스 추천드립니다”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Viggo Mortensen",
+    "role": "Nikolai Luzhin",
+    "note": ""
+   },
+   {
+    "name": "Naomi Watts",
+    "role": "Anna Ivanovna Khitrova",
+    "note": ""
+   },
+   {
+    "name": "Vincent Cassel",
+    "role": "Kirill",
+    "note": ""
+   },
+   {
+    "name": "Armin Mueller-Stahl",
+    "role": "Semyon",
+    "note": ""
+   }
+  ],
+  "director": "David Cronenberg",
+  "poster": "posters/easternpromises.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "친절한 미소로 그녀를 맞은 그곳의 주인 세묜은 암흑가를 쥔 러시아 마피아의 보스였고, 소녀의 일기장에는 조직의 추악한 범죄가 고스란히 적혀 있었다. 비밀을 덮으려는 세묜과 충동적인 아들 키릴의 위협이 안나와 가족을 죄어 오는 가운데, 조직의 궂은일을 도맡는 냉혹한 운전사 니콜라이가 일기장을 회수하러 나타난다. 아기를 지키려던 작은 선의는 이제 피와 침묵이 지배하는 목숨 건 거래로 뒤바뀐다. \"달콤한 약속을 믿지 마라. 어둠 속의 진실은 피로 대가를 치른다.\"",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "edgeoftomorrow",
+  "rank": 311,
+  "title": "엣지 오브 투모로우",
+  "orig": "Edge of Tomorrow",
+  "year": 2014,
+  "runtime": 113,
+  "genres": [
+   "액션",
+   "SF"
+  ],
+  "genresRaw": [
+   "액션",
+   "SF"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠",
+  "synopsis": "외계 종족 미믹의 침공으로 인류가 벼랑 끝에 몰린 미래, 실전 경험이 없는 장교 빌 케이지는 대규모 상륙작전의 최전선에 투입된다. 제대로 싸워 보지도 못한 채 목숨을 잃은 그는 전투 전날의 같은 장소에서 깨어나 똑같은 하루를 다시 맞는다. 죽을 때마다",
+  "why": "댓글에서 “톰크루즈는 엣지오브투모로우 띵작”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Cruise",
+    "role": "Cage",
+    "note": ""
+   },
+   {
+    "name": "Emily Blunt",
+    "role": "Rita",
+    "note": ""
+   },
+   {
+    "name": "Brendan Gleeson",
+    "role": "General Brigham",
+    "note": ""
+   },
+   {
+    "name": "Bill Paxton",
+    "role": "Master Sergeant Farell",
+    "note": ""
+   }
+  ],
+  "director": "Doug Liman",
+  "poster": "posters/edgeoftomorrow.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시간이 되돌아가는 상황에 갇힌 케이지는 누구에게 설명해도 믿음을 얻지 못한 채 전장의 공포를 반복한다. 그러던 중 전사 리타를 만나 자신에게 벌어지는 일을 이해할 단서를 얻고, 그녀의 도움으로 전투 훈련을 시작한다. 실패와 죽음이 쌓일수록 적의 움직임을 익혀 가지만, 살아남는 것만으로는 인류에게 닥칠 패배를 막을 수 없다. 케이지는 끝없이 되풀이되는 하루 안에서 리타와 함께 전쟁의 흐름을 바꿀 가능성을 찾아 나선다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "childrenofmen",
+  "rank": 312,
+  "title": "칠드런 오브 맨",
+  "orig": "Children of Men",
+  "year": 2006,
+  "runtime": 109,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "서기 2027년, 전 세계 모든 여성이 알 수 없는 이유로 임신기능을 상실한 종말의 시대. 세계 각지에서는 폭동과 테러가 비일비재하고 대부분의 국가가 무정부 상태로 무너져 내린 가운데, 유일하게 군대가 살아남은 국가 영국에는 불법이민자들이 넘쳐 난다.",
+  "why": "댓글에서 “칠드런 오브 멘 블레이드 러너, 블레이드 러너 2049 판의 미로 허공에의 질주 21그램 히트 제리 맥과이어 대부 1, 2 지…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Clive Owen",
+    "role": "Theo Faron",
+    "note": ""
+   },
+   {
+    "name": "Clare-Hope Ashitey",
+    "role": "Kee",
+    "note": ""
+   },
+   {
+    "name": "Chiwetel Ejiofor",
+    "role": "Luke",
+    "note": ""
+   },
+   {
+    "name": "Julianne Moore",
+    "role": "Julian",
+    "note": ""
+   }
+  ],
+  "director": "Alfonso Cuarón",
+  "poster": "posters/childrenofmen.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "한편, 아들이 죽은 후, 세상을 바꾸겠다는 의지 따위는 모두 잃어버린 남자 테오. 그의 앞에 20년 만에 나타난 전 부인 줄리안은 기적적으로 임신한 흑인 소녀 키를 그에게 부탁한다. 믿을 수 없는 기적을 눈 앞에서 마주한 테오. 그는 키가 안전하게 출산할 수 있도록 인간프로젝트를 성공시켜야만 하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "21grams",
+  "rank": 313,
+  "title": "21그램",
+  "orig": "21 Grams",
+  "year": 2003,
+  "runtime": 124,
+  "genres": [
+   "범죄",
+   "드라마"
+  ],
+  "genresRaw": [
+   "범죄",
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "심장 질환을 앓는 대학교수 폴은 이식 수술을 기다리며, 아이를 원하는 아내와 불확실한 미래를 버틴다. 과거의 중독에서 벗어난 크리스티나는 남편과 두 딸이 있는 가정에서 힘겹게 되찾은 평온을 누린다.",
+  "why": "댓글에서 “칠드런 오브 멘 블레이드 러너, 블레이드 러너 2049 판의 미로 허공에의 질주 21그램 히트 제리 맥과이어 대부 1, 2 지…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sean Penn",
+    "role": "Paul Rivers",
+    "note": ""
+   },
+   {
+    "name": "Naomi Watts",
+    "role": "Cristina Peck",
+    "note": ""
+   },
+   {
+    "name": "Benicio del Toro",
+    "role": "Jack Jordan",
+    "note": ""
+   },
+   {
+    "name": "Charlotte Gainsbourg",
+    "role": "Mary Rivers",
+    "note": ""
+   }
+  ],
+  "director": "Alejandro G. Iñárritu",
+  "poster": "posters/21grams.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "전과자인 잭은 신앙에 의지해 새사람이 되려 하지만, 생계를 꾸리고 가족을 지키는 일은 여전히 쉽지 않다. 서로를 모르던 세 사람의 일상은 교통사고를 계기로 돌이킬 수 없이 얽히고, 누군가의 상실이 다른 사람에게는 살 수 있는 기회가 된다. 다시 주어진 생명의 근원을 알고 싶은 폴과 모든 것을 잃은 크리스티나, 죄책감에 사로잡힌 잭은 저마다 감당할 수 없는 질문을 품는다. 사랑과 분노, 구원의 바람이 교차하는 가운데 이들은 사고 이전으로 돌아갈 수 없는 삶을 마주한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "apocalypsenow",
+  "rank": 314,
+  "title": "지옥의 묵시록",
+  "orig": "Apocalypse Now",
+  "year": 1979,
+  "runtime": 153,
+  "genres": [
+   "드라마",
+   "전쟁"
+  ],
+  "genresRaw": [
+   "드라마",
+   "전쟁"
+  ],
+  "nf": false,
+  "watch": " · 대여 웨이브",
+  "synopsis": "베트남전 중 윌라드 대위는 군의 통제를 벗어나 캄보디아 정글에 자기 세력을 구축한 커츠 대령을 제거하라는 명령을 받는다. 한때 촉망받던 장교가 왜 반역자로 지목되었는지 알지 못한 채, 그는 네 명의 승조원이 탄 소형 순찰정에 오른다.",
+  "why": "댓글에서 “칠드런 오브 멘 블레이드 러너, 블레이드 러너 2049 판의 미로 허공에의 질주 21그램 히트 제리 맥과이어 대부 1, 2 지…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Martin Sheen",
+    "role": "Captain Benjamin Willard",
+    "note": ""
+   },
+   {
+    "name": "Marlon Brando",
+    "role": "Colonel Walter Kurtz",
+    "note": ""
+   },
+   {
+    "name": "Frederic Forrest",
+    "role": "Jay 'Chef' Hicks",
+    "note": ""
+   },
+   {
+    "name": "Albert Hall",
+    "role": "Chief Phillips",
+    "note": ""
+   }
+  ],
+  "director": "Francis Ford Coppola",
+  "poster": "posters/apocalypsenow.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "강을 거슬러 오르는 여정에는 헬리콥터의 폭격과 무너진 지휘 체계, 전투와 유희가 뒤섞인 기이한 풍경이 이어진다. 목적지를 향할수록 승조원들은 두려움과 피로에 잠식되고, 비밀 임무를 우선하는 윌라드와의 긴장도 깊어진다. 커츠의 기록을 읽으며 그의 행적을 따라가던 윌라드는 처단해야 할 남자와 자신을 둘러싼 전쟁 사이에서 닮은 모습을 발견한다. 명령을 수행하러 떠난 배가 정글 깊숙이 들어설 때, 누가 광기에 빠졌는지 판단할 기준마저 흔들린다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "alien",
+  "rank": 315,
+  "title": "에이리언",
+  "orig": "Alien",
+  "year": 1979,
+  "runtime": 117,
+  "genres": [
+   "hrr",
+   "SF"
+  ],
+  "genresRaw": [
+   "hrr",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "2122년, 2천만톤의 광물과 7명의 승무원을 태우고 지구로 귀환중인 화물선 노스트로모호의 메인 컴퓨터 마더는 어떤 위성에서 나오는 알 수 없는 신호를 포착하게 된다. 마더에 의해 동면중 깨어난 승무원들은 이 신호를 조사하기 위해 혹성 LA-426에 착륙한다.",
+  "why": "댓글에서 “에이리언 1, 2도요”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tom Skerritt",
+    "role": "Dallas",
+    "note": ""
+   },
+   {
+    "name": "Sigourney Weaver",
+    "role": "Ripley",
+    "note": ""
+   },
+   {
+    "name": "Veronica Cartwright",
+    "role": "Lambert",
+    "note": ""
+   },
+   {
+    "name": "Harry Dean Stanton",
+    "role": "Brett",
+    "note": ""
+   }
+  ],
+  "director": "Ridley Scott",
+  "poster": "posters/alien.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이들 중엔 2등 항해사인 엘렌 리플리도 있다. 혹성에서 정체 불명의 우주선을 발견한 그들은 탐사에 나서지만, 우주선은 이미 오래전에 파괴되어 썩고 있었으며 승무원들은 모두 미이라로 변해 있다. 사고 원인을 찾기 위해 좀 더 안으로 들어간 조사반은 여기저기 계란 모양의 물체가 있는 산란실을 발견하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "aliens",
+  "rank": 316,
+  "title": "에이리언 2",
+  "orig": "Aliens",
+  "year": 1986,
+  "runtime": 137,
+  "genres": [
+   "액션",
+   "hrr"
+  ],
+  "genresRaw": [
+   "액션",
+   "hrr",
+   "스릴러",
+   "SF"
+  ],
+  "nf": false,
+  "watch": "디즈니+",
+  "synopsis": "에일리언과의 싸움에서 간신히 살아남은 리플리는 잠든 채로 57년을 떠돌다 구조선에 의해 구출된다. 회사는 리플리를 비롯한 당시 승무원들이 노스트로모호를 잃어버린 것을 추궁하지만 에이리언 얘기는 믿지 않는다.",
+  "why": "댓글에서 “트루먼쇼, 매트릭스 시리즈, 블레이드러너(리들리스콧), 글래디에이터, 에일리언 시리즈, 중경삼림, 화양연화, 스피드 등 키우누…”(추천 1)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Sigourney Weaver",
+    "role": "Ripley",
+    "note": ""
+   },
+   {
+    "name": "Carrie Henn",
+    "role": "Newt",
+    "note": ""
+   },
+   {
+    "name": "Michael Biehn",
+    "role": "Corporal Hicks",
+    "note": ""
+   },
+   {
+    "name": "Paul Reiser",
+    "role": "Burke",
+    "note": ""
+   }
+  ],
+  "director": "James Cameron",
+  "poster": "posters/aliens.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "이때 지구와 한 혹성 거주민들의 통신이 두절되는 사건이 벌어지자 리플리는 고문 자격으로 해병대와 동행하게 된다. 혹성에 도착한 해병대원들은 곧 혹성 거주민들이 에일리언 유충의 산 먹이로 된 것을 목격하고, 곧이어 벌어진 교전에서 여러 대원들을 잃는다. 그들은 혹성 거주민들의 실험실로 대피하고, 리플리는 이곳에서 마지막 생존자인 뉴트를 발견하게 된다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "standbyme",
+  "rank": 317,
+  "title": "스탠 바이 미",
+  "orig": "Stand by Me",
+  "year": 1986,
+  "runtime": 89,
+  "genres": [
+   "액션",
+   "드라마"
+  ],
+  "genresRaw": [
+   "액션",
+   "드라마"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "1959년 여름, 오리건의 작은 마을에 사는 고디와 크리스, 테디, 번은 숲속에 실종 소년의 시체가 있다는 이야기를 듣는다. 어른들보다 먼저 찾아내면 마을의 영웅이 될 수 있다는 생각에, 네 친구는 집에 다른 핑계를 대고 철길을 따라 걷기 시작한다.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Wil Wheaton",
+    "role": "Gordie Lachance",
+    "note": ""
+   },
+   {
+    "name": "River Phoenix",
+    "role": "Chris Chambers",
+    "note": ""
+   },
+   {
+    "name": "Corey Feldman",
+    "role": "Teddy Duchamp",
+    "note": ""
+   },
+   {
+    "name": "Jerry O'Connell",
+    "role": "Vern Tessio",
+    "note": ""
+   }
+  ],
+  "director": "Rob Reiner",
+  "poster": "posters/standbyme.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "먹을 것을 나누고 시시한 말다툼을 벌이던 발걸음은, 철교 위로 달려오는 기차를 마주하자 위험한 도주로 바뀐다. 형을 잃은 뒤 부모에게 소외된 고디와 나쁜 집안의 아이라는 시선에 시달리는 크리스는 걸음을 맞추며 속마음을 꺼낸다. 전쟁 영웅인 아버지를 존경하는 테디는 그를 모욕하는 말에 발끈하고, 나머지 아이들은 흥분한 친구를 말린다. 시체를 찾으러 향하는 길에서, 이들은 가족에게도 말하지 못한 서로의 외로움에 귀를 기울인다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "flipped",
+  "rank": 318,
+  "title": "플립",
+  "orig": "Flipped",
+  "year": 2010,
+  "runtime": 89,
+  "genres": [
+   "cmy",
+   "드라마"
+  ],
+  "genresRaw": [
+   "cmy",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠",
+  "synopsis": "건너편에 이사 온 브라이스를 보고 첫 눈에 사랑을 직감한 7살 줄리. 그 후로 줄리는 브라이스에게 끊임없이 마음을 표현하지만, 나무가 잘리는 걸 막기 위해 시위를 하는 등 남다른 행동을 하는 줄리의 모습이 이상할 뿐이다. 그런 줄리를 요리조리 피해 다니기를 6년.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Madeline Carroll",
+    "role": "Juli Baker",
+    "note": ""
+   },
+   {
+    "name": "Callan McAuliffe",
+    "role": "Bryce Loski",
+    "note": ""
+   },
+   {
+    "name": "Rebecca De Mornay",
+    "role": "Patsy Loski",
+    "note": ""
+   },
+   {
+    "name": "Anthony Edwards",
+    "role": "Steven Loski",
+    "note": ""
+   }
+  ],
+  "director": "Rob Reiner",
+  "poster": "posters/flipped.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날, 줄리가 정성들여 키운 닭의 계란을 선물 받고 바로 쓰레기통에 버리던 브라이스의 모습을 줄리에게 들키고 만다. 브라이스는 화가 난 줄리에게 미안함을 느끼며 자꾸 신경이 쓰인다. 철없는 브라이스에 비해, 가난하지만 화목한 가정 속에서 현명하게 살아가는 마음이 예쁜 줄리. 그런 그녀를 보며 사랑임을 확신하는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "misery",
+  "rank": 319,
+  "title": "미저리",
+  "orig": "Misery",
+  "year": 1990,
+  "runtime": 107,
+  "genres": [
+   "드라마",
+   "스릴러"
+  ],
+  "genresRaw": [
+   "드라마",
+   "스릴러"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "인기 소설가 폴 셸던은 미저리 시리즈를 끝내고 새로운 작품을 쓰려 하지만, 눈보라 속 교통사고로 크게 다친다. 외딴집으로 그를 데려온 간호사 출신 애니는 자신이 최고의 팬이라며 정성껏 돌보고, 움직일 수 없는 폴은 그녀에게 의지한다.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Kathy Bates",
+    "role": "Annie Wilkes",
+    "note": ""
+   },
+   {
+    "name": "James Caan",
+    "role": "Paul Sheldon",
+    "note": ""
+   },
+   {
+    "name": "Richard Farnsworth",
+    "role": "Buster",
+    "note": ""
+   },
+   {
+    "name": "Lauren Bacall",
+    "role": "Marcia Sindell",
+    "note": ""
+   }
+  ],
+  "director": "Rob Reiner",
+  "poster": "posters/misery.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "그러나 애니는 길이 막히고 전화가 끊겼다는 말만 되풀이할 뿐 병원이나 바깥세상과 그를 연결해 주지 않는다. 새 소설에서 사랑하던 인물의 죽음을 읽은 그녀는 분노를 터뜨리며 폴에게 이야기를 다시 쓰라고 요구한다. 도움을 기다리던 침대는 감옥으로 바뀌고, 타자기 앞의 한 문장조차 애니의 기분을 거스르지 않아야 한다. 자신을 살려준 여자의 집에서 벗어나기 위해, 폴은 그녀가 원하는 소설과 자신만의 탈출 계획을 동시에 써 내려간다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "mylifeasadog",
+  "rank": 320,
+  "title": "개 같은 내 인생",
+  "orig": "Mitt liv som hund",
+  "year": 1985,
+  "runtime": 101,
+  "genres": [
+   "드라마",
+   "코미디"
+  ],
+  "genresRaw": [
+   "드라마",
+   "코미디"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "어머니가 병원에 입원한 틈에 친척 집으로 보내진 소년 잉베가 개와 함께하는 한여름을 통해 상실을 견디며 자라는 이야기.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "안톤 글란젤리우스",
+    "role": "",
+    "note": ""
+   },
+   {
+    "name": "아니카 에크",
+    "role": "",
+    "note": ""
+   }
+  ],
+  "director": "라세 할스트룀",
+  "poster": "",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "1950년대 스웨덴. 아버지가 없는 소년 잉베가 병든 어머니와 떨어져 삼촌 집에서 지내며, 우주개 라이카의 운명에 자신을 겹쳐 보며 상처를 웃음으로 넘긴다.",
+  "yt": false,
+  "aliases": [
+   "My Life as a Dog"
+  ],
+  "pick": true
+ },
+ {
+  "id": "gilbertgrape",
+  "rank": 321,
+  "title": "길버트 그레이프",
+  "orig": "What's Eating Gilbert Grape",
+  "year": 1993,
+  "runtime": 118,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠 · 티빙",
+  "synopsis": "아이오와의 작은 마을에서 식료품점 직원으로 일하는 길버트는 아버지가 세상을 떠난 뒤 가족의 생계를 책임져 왔다. 집 밖에 거의 나가지 않는 어머니와 누이들, 늘 돌봄이 필요한 동생 어니를 챙기다 보면 자신의 미래를 생각할 틈도 없다.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Johnny Depp",
+    "role": "Gilbert Grape",
+    "note": ""
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "role": "Arnie Grape",
+    "note": ""
+   },
+   {
+    "name": "Juliette Lewis",
+    "role": "Becky",
+    "note": ""
+   },
+   {
+    "name": "Mary Steenburgen",
+    "role": "Betty Carver",
+    "note": ""
+   }
+  ],
+  "director": "Lasse Hallström",
+  "poster": "posters/gilbertgrape.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "가족을 사랑하면서도 일상에서 벗어나고 싶은 마음은 커지고, 그가 일하는 가게마저 새 대형 슈퍼마켓 때문에 위태로워진다. 어느 날 자동차 고장으로 마을에 머물게 된 베키를 만나면서 길버트는 지금과 다른 삶을 상상한다. 있는 그대로의 자신과 가족을 바라봐 주는 그녀에게 마음이 기울지만, 사랑에 시간을 내는 일조차 어니를 향한 책임과 부딪힌다. 동생의 생일이 가까워지는 여름, 길버트는 누군가의 보호자이기 전에 자신도 꿈을 가진 사람임을 돌아본다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "ciderhouse",
+  "rank": 322,
+  "title": "사이더 하우스",
+  "orig": "The Cider House Rules",
+  "year": 1999,
+  "runtime": 126,
+  "genres": [
+   "다큐멘터리",
+   "드라마"
+  ],
+  "genresRaw": [
+   "다큐멘터리",
+   "드라마",
+   "rma"
+  ],
+  "nf": false,
+  "watch": "",
+  "synopsis": "메인주의 고아원에서 자란 호머는 자신을 아들처럼 돌본 의사 라치에게 출산을 돕는 기술을 배우며 아이들과 함께 살아간다. 라치는 그가 언젠가 자신의 자리를 잇기를 바라지만, 호머는 아직 보지 못한 바깥세상이 궁금하다.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Tobey Maguire",
+    "role": "Homer Wells",
+    "note": ""
+   },
+   {
+    "name": "Charlize Theron",
+    "role": "Candy Kendall",
+    "note": ""
+   },
+   {
+    "name": "Michael Caine",
+    "role": "Dr. Wilbur Larch",
+    "note": ""
+   },
+   {
+    "name": "Delroy Lindo",
+    "role": "Arthur Rose",
+    "note": ""
+   }
+  ],
+  "director": "Lasse Hallström",
+  "poster": "posters/ciderhouse.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느 날 고아원을 찾은 젊은 연인 캔디와 월리를 따라 길을 나선 그는 월리 가족의 사과농장에서 일을 시작한다. 월리가 전쟁터로 돌아간 뒤, 호머는 함께 숙소를 쓰는 계절 노동자들에게 일을 배우며 농장 생활에 익숙해진다. 홀로 남은 캔디와 가까워지는 호머는 처음 겪는 사랑뿐 아니라 고아원에서 믿어 온 원칙으로는 쉽게 판단할 수 없는 현실을 마주한다. 사과농장의 숙소에 붙은 규칙들을 읽어 주던 청년은 이제 자신의 삶에서 어떤 규칙을 지킬지 직접 결정해야 한다.",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dogspurpose",
+  "rank": 323,
+  "title": "베일리 어게인",
+  "orig": "A Dog's Purpose",
+  "year": 2017,
+  "runtime": 100,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy",
+   "드라마",
+   "fnt",
+   "fml"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "귀여운 소년 ‘이든’의 단짝 반려견 ‘베일리’는 행복한 생을 마감한다. 하지만 눈을 떠보니 다시 시작된 견생 2회차, 아니 3회차?! 1등 경찰견 ‘엘리’에서 찰떡같이 마음을 알아주는 소울메이트 ‘티노’까지! 다시 태어날 때마다",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Josh Gad",
+    "role": "Dogs: Bailey / Buddy / Tino / Ellie (voice)",
+    "note": ""
+   },
+   {
+    "name": "KJ Apa",
+    "role": "Teen Ethan",
+    "note": ""
+   },
+   {
+    "name": "Britt Robertson",
+    "role": "Teen Hannah",
+    "note": ""
+   },
+   {
+    "name": "Juliet Rylance",
+    "role": "Elizabeth - Ethan's Mom",
+    "note": ""
+   }
+  ],
+  "director": "Lasse Hallström",
+  "poster": "posters/dogspurpose.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "성별과 생김새, 직업(?)에 이름도 바뀌지만, 여전히 영혼만은 사랑 충만! 애교 충만! 주인바라기 ‘베일리’ 어느덧 견생 4회차, 방랑견이 되어 떠돌던 ‘베일리’는 마침내 자신이 돌아온 진짜 이유를 깨닫고 어딘가로 달려가기 시작하는데…",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "dogsjourney",
+  "rank": 324,
+  "title": "안녕 베일리",
+  "orig": "A Dog's Journey",
+  "year": 2019,
+  "runtime": 109,
+  "genres": [
+   "액션",
+   "cmy"
+  ],
+  "genresRaw": [
+   "액션",
+   "cmy",
+   "드라마",
+   "fnt",
+   "fml"
+  ],
+  "nf": false,
+  "watch": "왓챠 · 티빙",
+  "synopsis": "환생만 벌써 5번째! 도무지 끝날 줄 모르는 ‘베일리’의 삶에 새로운 미션이 생겼다?! 바로 ‘이든’의 작은 베이비 ‘씨제이’를 돌보는 것.",
+  "why": "댓글에서 “전 라센할스트롬 , 로브라이너 감독 작품들 좋아해요. 잔잔한 감동영화. 보고나면 여운이 남는 영화들이네요. 두분 다 다작이라서…”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Marg Helgenberger",
+    "role": "Hannah Montgomery",
+    "note": ""
+   },
+   {
+    "name": "Betty Gilpin",
+    "role": "Gloria Mitchell",
+    "note": ""
+   },
+   {
+    "name": "Henry Lau",
+    "role": "Trent",
+    "note": ""
+   },
+   {
+    "name": "Kathryn Prescott",
+    "role": "Clarity June \"CJ\" Mitchell",
+    "note": ""
+   }
+  ],
+  "director": "Gail Mancuso",
+  "poster": "posters/dogsjourney.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "소꿉놀이도 해야 하고 위험한 곳에 들어가면 짖어서 알려줘야 하고, ‘씨제이’와 함께 해야 할 일이 너무나도 많이 남았는데 ‘씨제이’는 ‘베일리’와 ‘이든’의 곁을 떠나 도시로 향한다. 7년 후 ‘몰리’로 다시 태어난 ‘베일리’는 우여곡절 끝에 ‘씨제이’의 집으로 입양되고 ‘씨제이’가 행복할 때, 슬플 때, 외로울 때 항상 옆에 있어준다. 주유소의 ‘빅독’으로 다시 태어난 ‘베일리’. ‘씨제이’를 만나기만을 기다리지만 우연히 만나게 된 ‘씨제이’는 ‘베일리’를 알아보지 못하고 떠나버린다. 킁킁킁… 어디서 ‘씨제이’ 냄새 안나요? ‘맥스’로 환생한 ‘베일리’는 오직 일견단심 ‘씨제이’를 기다리던 중 유기견 입양소에서 드디어 ‘씨제이’를 다시 만나게 된다. 인생은 길고 견생은 짧다는데, 저 녀석을 끝까지 지켜줄 수 있을까?",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "thepiano",
+  "rank": 325,
+  "title": "피아노",
+  "orig": "The Piano",
+  "year": 1993,
+  "runtime": 120,
+  "genres": [
+   "드라마",
+   "뮤지컬"
+  ],
+  "genresRaw": [
+   "드라마",
+   "뮤지컬",
+   "rma",
+   "eur"
+  ],
+  "nf": false,
+  "watch": "웨이브 · 왓챠 · 티빙",
+  "synopsis": "19세기 말. 20대의 미혼모 에이다는 아홉 살 난 사생아 딸 플로라를 데리고 얼굴도 모르는 남자와 결혼하기 위해 낯선 땅 뉴질랜드에 도착한다. 여섯 살 때부터 말하기를 그만두고 침묵을 선택한 에이다를 세상과 이어주는 유일한 통로는 피아노와 딸 플로라 뿐이다.",
+  "why": "댓글에서 “위에 없어 보이는 것만 적어 보면 피아노 쉰들러리스트 콘스탄틴 공동경비구역JSA (그 외 박찬욱 감독 작 대부분)”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Holly Hunter",
+    "role": "Ada McGrath",
+    "note": ""
+   },
+   {
+    "name": "Harvey Keitel",
+    "role": "George Baines",
+    "note": ""
+   },
+   {
+    "name": "Sam Neill",
+    "role": "Alisdair Stewart",
+    "note": ""
+   },
+   {
+    "name": "Anna Paquin",
+    "role": "Flora McGrath",
+    "note": ""
+   }
+  ],
+  "director": "Jane Campion",
+  "poster": "posters/thepiano.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "모녀를 데려가기 위해 해변가에 온 남편 스튜어트는 에이다에게 생명만큼이나 소중한 피아노를 해변가에 버려두고 집으로 향하게 한다. 피아노를 두고 갈 수 없었던 에이다는 바닷가에서 피아노를 연주하고 이 모습에 반한 베인스는 그녀와 비밀스럽고도 열정적인 사랑에 빠져드는데….",
+  "yt": false,
+  "aliases": [
+   "피아노"
+  ],
+  "pick": true
+ },
+ {
+  "id": "constantine",
+  "rank": 326,
+  "title": "콘스탄틴",
+  "orig": "Constantine",
+  "year": 2005,
+  "runtime": 121,
+  "genres": [
+   "액션",
+   "fnt"
+  ],
+  "genresRaw": [
+   "액션",
+   "fnt",
+   "hrr",
+   "스릴러"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 웨이브 · 왓챠",
+  "synopsis": "인간의 형상을 한 혼혈 천사와 혼혈 악마가 존재하는 세상. 태어날 때부터 그들을 구분하는 능력을 타고난 존 콘스탄틴은 자신의 능력을 저주하며 운명에서 벗어나기 위해 자살을 시도하지만 실패하고 만다. 그 후 다",
+  "why": "댓글에서 “위에 없어 보이는 것만 적어 보면 피아노 쉰들러리스트 콘스탄틴 공동경비구역JSA (그 외 박찬욱 감독 작 대부분)”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Keanu Reeves",
+    "role": "John Constantine",
+    "note": ""
+   },
+   {
+    "name": "Rachel Weisz",
+    "role": "Angela Dodson / Isabel Dodson",
+    "note": ""
+   },
+   {
+    "name": "Shia LaBeouf",
+    "role": "Chas Kramer",
+    "note": ""
+   },
+   {
+    "name": "Djimon Hounsou",
+    "role": "Midnite",
+    "note": ""
+   }
+  ],
+  "director": "Francis Lawrence",
+  "poster": "posters/constantine.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "시 살아난 그는 천국과 지옥의 경계를 넘나들며 세상에 존재하는 악을 지옥으로 돌려보내기에 나선다. 그래야만 지옥으로 가게 되어 있는 자신의 운명이 뒤바뀌어 천국으로 들어갈 수 있음을 깨달았기 때문이다. 술, 담배에 쩔어 살면서 계속되는 전투에 지쳐만 가던 콘스탄틴. 그런 그에게 어느 날, LA 강력계 소속의 형사 안젤라가 찾아와 쌍둥이 동생의 죽음에 대한 의문을 풀기 위해 도움을 요청한다. 그러나 사건을 파헤칠수록 거대한 어둠의 힘 속으로 빨려 들게 되는데...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "autumnlegends",
+  "rank": 327,
+  "title": "가을의 전설",
+  "orig": "Legends of the Fall",
+  "year": 1994,
+  "runtime": 133,
+  "genres": [
+   "드라마",
+   "rma"
+  ],
+  "genresRaw": [
+   "드라마",
+   "rma",
+   "전쟁",
+   "wsn"
+  ],
+  "nf": false,
+  "watch": "왓챠",
+  "synopsis": "대령 러드로우는 퇴역 후 알프레드, 트리스탄, 새뮤얼이라는 삼형제와 몬타나에서 살고 있다. 첫째인 알프레드는 성실하고 부지런한 모범생이었고, 둘째인 트리스탄은 강한 성격과 정렬적이며 남성적인 매력을 가지고 있었고, 막내 새뮤얼은 밝은 청년이었다.",
+  "why": "댓글에서 “가을의전설”(추천 0)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Brad Pitt",
+    "role": "Tristan Ludlow",
+    "note": ""
+   },
+   {
+    "name": "Anthony Hopkins",
+    "role": "Col. William Ludlow",
+    "note": ""
+   },
+   {
+    "name": "Aidan Quinn",
+    "role": "Alfred Ludlow",
+    "note": ""
+   },
+   {
+    "name": "Julia Ormond",
+    "role": "Susannah Fincannon Ludlow",
+    "note": ""
+   }
+  ],
+  "director": "Edward Zwick",
+  "poster": "posters/autumnlegends.jpg",
+  "tags": [
+   "fun",
+   "critic"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "어느날 막내 새뮤얼은 매력적인 약혼녀 수산나를 고향으로 데리고 온다. 수산나는 보는 순간 알프레드와 트리스탄 역시 그녀에게 반해버린다. 그러나 제1차 세계대전이 발발해 세 형제는 모두 전쟁에 참가하나 새뮤얼은 적군의 총에 맞아 어이 없이 목슴을 잃게 되고, 알프레드는 불구가 된다. 동생을 지키지 못했다는 죄책감에 트리스탄은 바다로 떠나버린다. 그 후 알프레드와 수산나는 서로 사랑하게 되지만 어느날 트리스탄이 고향에 돌아오게 되고...",
+  "yt": false,
+  "pick": true
+ },
+ {
+  "id": "pacificrim",
+  "rank": 328,
+  "title": "퍼시픽 림",
+  "orig": "Pacific Rim",
+  "year": 2013,
+  "runtime": 131,
+  "genres": [
+   "액션",
+   "SF"
+  ],
+  "genresRaw": [
+   "액션",
+   "SF"
+  ],
+  "nf": true,
+  "watch": "넷플릭스 · 왓챠",
+  "synopsis": "태평양 심해의 균열에서 나타난 거대 괴수 카이주가 해안 도시들을 파괴하자, 인류는 두 조종사가 정신을 연결해 움직이는 로봇 예거를 만든다. 그러나 거듭되는 습격으로 전력은 소진되고, 세계의 지도자들은 예거 대신 거대한 방벽에 희망을 건다.",
+  "why": "댓글에서 “조디악, 세븐, 파이트 클럽을 재밌게 보셨다면 같은 감독 작품인 <소셜 네트워크> 추천합니다 ㅎㅎ 톰 크루즈를 좋아하신다면 매…”(추천 21)로 추천됐다.",
+  "cast": [
+   {
+    "name": "Charlie Hunnam",
+    "role": "Raleigh Becket",
+    "note": ""
+   },
+   {
+    "name": "Rinko Kikuchi",
+    "role": "Mako Mori",
+    "note": ""
+   },
+   {
+    "name": "Idris Elba",
+    "role": "Stacker Pentecost",
+    "note": ""
+   },
+   {
+    "name": "Max Martini",
+    "role": "Herc Hansen",
+    "note": ""
+   }
+  ],
+  "director": "Guillermo del Toro",
+  "poster": "posters/pacificrim.jpg",
+  "tags": [
+   "fun"
+  ],
+  "quote": {
+   "ko": "",
+   "en": "",
+   "who": ""
+  },
+  "awards": [],
+  "bo": "",
+  "ev": "",
+  "fun": "",
+  "era": "",
+  "based": "",
+  "prep": "",
+  "plot": "전투 중 형을 잃고 조종석을 떠난 롤리는 방벽마저 무력해진 상황에서 사령관 펜테코스트의 요청으로 복귀한다. 홍콩 기지에 모인 마지막 예거들과 함께할 그에게는 자신의 기억과 상처까지 공유할 새로운 파트너가 필요하다. 뛰어난 자질을 지닌 마코가 후보로 나서지만, 서로의 마음을 연결하는 일은 조종 기술만으로 해결되지 않는다. 더 강한 괴수들이 몰려오는 가운데 두 사람은 공포를 견디며 호흡을 맞춰, 인류에게 남은 마지막 공격 기회를 준비한다.",
+  "yt": false,
+  "pick": true
  }
 ];
