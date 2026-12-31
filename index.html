@@ -684,7 +684,8 @@ footer b{color:var(--quiet);font-weight:700}
     {k:'classic', label:'고전'},
     {k:'growth',  label:'성장·번아웃'},
     {k:'me',      label:'밀리 전자책'},
-    {k:'ma',      label:'밀리 오디오북'}
+    {k:'ma',      label:'밀리 오디오북'},
+    {k:'wish',    label:'찜한 책'}
   ];
   var LIB_COLLS = [
     {k:'all',  label:'전체'},
@@ -923,6 +924,7 @@ footer b{color:var(--quiet);font-weight:700}
       if (coll === 'growth')  return items.filter(function(x){ return !!x.growth; });
       if (coll === 'me')      return items.filter(function(x){ return millieHas(x.id, 'e'); });
       if (coll === 'ma')      return items.filter(function(x){ return millieHas(x.id, 'a'); });
+      if (coll === 'wish')    return items.filter(function(x){ return flag('wish', 'book', x.id); });
     } else {
       if (coll === 'wish') return items.filter(function(x){ return flag('wish',x.kind,x.id); });
       if (coll === 'done') return items.filter(function(x){ return doneFlag(x); });
@@ -1570,6 +1572,7 @@ footer b{color:var(--quiet);font-weight:700}
   function emptyMsg(){
     if (S.seg === 'lib' && S.coll === 'wish') return ['아직 찜한 항목이 없어요','카드의 찜을 누르면 여기에 모입니다.'];
     if (S.seg === 'lib' && S.coll === 'done') return ['아직 완료한 항목이 없어요','본 영화·다 읽은 책을 완료로 표시해 두세요.'];
+    if (S.seg === 'book' && S.coll === 'wish') return ['아직 찜한 책이 없어요','책 카드의 찜을 누르면 여기에 모입니다.'];
     if (S.seg === 'book' && S.coll === 'me') return ['밀리 전자책이 있는 책이 없어요','다른 목록을 골라 보세요.'];
     if (S.seg === 'book' && S.coll === 'ma') return ['밀리 오디오북이 있는 책이 없어요','다른 목록을 골라 보세요.'];
     if (S.seg === 'book') return ['조건에 맞는 책이 없어요','검색어나 분야를 바꿔 보세요.'];
@@ -1593,6 +1596,7 @@ footer b{color:var(--quiet);font-weight:700}
       var bk = sortKey('book');
       if (bk === 'new') return '출판연도 최신순';
       if (bk === 'title') return '제목 가나다순';
+      if (S.coll === 'wish') return '찜한 책';
       if (S.coll === 'growth') return '성장·번아웃 추천';
       return '인기 추천 순';
     }
