@@ -400,31 +400,31 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .lswitch button{appearance:none;border:0;background:transparent;color:var(--quiet);min-height:44px;min-width:0;border-radius:12px;padding:0 6px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;justify-content:center;transition:background .15s ease-out,color .15s ease-out}
 .lswitch button.on{background:var(--seg-on);color:var(--text);box-shadow:var(--seg-sh)}
 .lswitch button:active{transform:scale(.97)}
-.ccard{background:var(--card);border-radius:var(--r);padding:14px 14px 13px}
-.crow{display:flex;align-items:center;gap:5px 6px;flex-wrap:wrap}
-.cday{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap}
-.cbadge{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
-.cbadge.eve{background:var(--gold-bg);color:var(--gold)}
-.cbadge.day{background:var(--fill);color:var(--quiet)}
-.cbadge.ok{background:var(--green-bg);color:var(--green)}
-.cbadge.hot{background:var(--red-bg);color:var(--red)}
-.cbadge.wait{background:var(--fill2);color:var(--quiet)}
-.ctitle{margin:7px 0 0;font-size:16.5px;font-weight:800;letter-spacing:-.45px;line-height:1.32;text-wrap:balance}
-.cmenu{margin:7px 0 0;font-size:13px;line-height:1.5;color:var(--text)}
-.cmeta{margin:5px 0 0;font-size:12px;color:var(--quiet);line-height:1.5}
-.cfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
-.cprice{font-size:15.5px;font-weight:800;letter-spacing:-.3px}
-.cprice small{display:block;font-size:11px;font-weight:600;color:var(--quiet);letter-spacing:-.1px;margin-top:1px}
-.cgo{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--key);color:var(--on-key);font-size:13px;font-weight:800;text-decoration:none;letter-spacing:-.2px;white-space:nowrap}
-.cgo:active{opacity:.85}
-.clist{display:flex;flex-direction:column;gap:6px}
-.clrow{display:flex;flex-direction:column;gap:2px;min-height:44px;justify-content:center;background:var(--fill);border-radius:12px;padding:9px 11px;text-decoration:none;color:var(--text)}
-.clrow:active{opacity:.75}
-.clrow b{font-size:13px;font-weight:800;line-height:1.4;letter-spacing:-.2px}
-.clrow span{font-size:12px;color:var(--quiet);line-height:1.45}
-.calt{display:flex;flex-direction:column;gap:5px}
-.calt p{margin:0;font-size:12.5px;color:var(--quiet);line-height:1.55}
-.calt p b{color:var(--text);font-weight:700}
+.kcard{background:var(--card);border-radius:var(--r);padding:14px 14px 13px}
+.krow{display:flex;align-items:center;gap:5px 6px;flex-wrap:wrap}
+.kday{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap}
+.kbadge{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
+.kbadge.eve{background:var(--gold-bg);color:var(--gold)}
+.kbadge.day{background:var(--fill);color:var(--quiet)}
+.kbadge.ok{background:var(--green-bg);color:var(--green)}
+.kbadge.hot{background:var(--red-bg);color:var(--red)}
+.kbadge.wait{background:var(--fill2);color:var(--quiet)}
+.ktitle{margin:7px 0 0;font-size:16.5px;font-weight:800;letter-spacing:-.45px;line-height:1.32;text-wrap:balance}
+.kmenu{margin:7px 0 0;font-size:13px;line-height:1.5;color:var(--text)}
+.kmeta{margin:5px 0 0;font-size:12px;color:var(--quiet);line-height:1.5}
+.kfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
+.kprice{font-size:15.5px;font-weight:800;letter-spacing:-.3px}
+.kprice small{display:block;font-size:11px;font-weight:600;color:var(--quiet);letter-spacing:-.1px;margin-top:1px}
+.kgo{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--key);color:var(--on-key);font-size:13px;font-weight:800;text-decoration:none;letter-spacing:-.2px;white-space:nowrap}
+.kgo:active{opacity:.85}
+.klist{display:flex;flex-direction:column;gap:6px}
+.klrow{display:flex;flex-direction:column;gap:2px;min-height:44px;justify-content:center;background:var(--fill);border-radius:12px;padding:9px 11px;text-decoration:none;color:var(--text)}
+.klrow:active{opacity:.75}
+.klrow b{font-size:13px;font-weight:800;line-height:1.4;letter-spacing:-.2px}
+.klrow span{font-size:12px;color:var(--quiet);line-height:1.45}
+.kalt{display:flex;flex-direction:column;gap:5px}
+.kalt p{margin:0;font-size:12.5px;color:var(--quiet);line-height:1.55}
+.kalt p b{color:var(--text);font-weight:700}
 footer{margin:26px 2px 6px;font-size:11px;color:var(--quiet);line-height:1.7}
 footer b{color:var(--quiet);font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,18px);
@@ -1217,19 +1217,19 @@ footer b{color:var(--quiet);font-weight:700}
   function cookHTML(){
     var C = COOK;
     var ev = C.evening.map(function(c){
-      return '<article class="ccard">'+
-        '<div class="crow"><span class="cday">'+esc(c.date)+' ('+esc(c.day)+') '+esc(c.time)+'</span>'+
+      return '<article class="kcard">'+
+        '<div class="krow"><span class="kday">'+esc(c.date)+' ('+esc(c.day)+') '+esc(c.time)+'</span>'+
           '<span class="cbadge eve">저녁</span>'+
           '<span class="cbadge '+esc(c.st)+'">'+esc(c.stLabel)+'</span></div>'+
-        '<h3 class="ctitle">'+esc(c.title)+'</h3>'+
-        '<p class="cmenu">'+esc(c.menu)+'</p>'+
-        '<p class="cmeta">강사 '+esc(c.teacher)+' · 지상 6층 CH1985 스튜디오 C · '+esc(c.refund)+'</p>'+
-        '<div class="cfoot"><span class="cprice">'+esc(c.fee)+'<small>'+esc(c.feeNote)+'</small></span>'+
-          '<a class="cgo" href="'+esc(c.url)+'">신청·상세 보기</a></div>'+
+        '<h3 class="ktitle">'+esc(c.title)+'</h3>'+
+        '<p class="kmenu">'+esc(c.menu)+'</p>'+
+        '<p class="kmeta">강사 '+esc(c.teacher)+' · 지상 6층 CH1985 스튜디오 C · '+esc(c.refund)+'</p>'+
+        '<div class="kfoot"><span class="kprice">'+esc(c.fee)+'<small>'+esc(c.feeNote)+'</small></span>'+
+          '<a class="kgo" href="'+esc(c.url)+'">신청·상세 보기</a></div>'+
       '</article>';
     }).join('');
     var day = C.daytime.map(function(c){
-      return '<a class="clrow" href="'+esc(c.url)+'">'+
+      return '<a class="klrow" href="'+esc(c.url)+'">'+
         '<b>'+esc(c.date)+' ('+esc(c.day)+') '+esc(c.time)+' · '+esc(c.title)+'</b>'+
         '<span>'+esc(c.teacher)+' · '+esc(c.fee)+' · '+esc(c.stLabel)+'</span></a>';
     }).join('');
@@ -1254,7 +1254,7 @@ footer b{color:var(--quiet);font-weight:700}
       '</section>'+
       '<section class="lcard">'+
         '<div class="lh"><h4>참고 · 낮·주말 수업</h4><span>3개</span></div>'+
-        '<div class="clist">'+day+'</div>'+
+        '<div class="klist">'+day+'</div>'+
         '<p class="lnote">1월 요리·쿠킹 강좌는 모두 32개이고 대부분 11:30–13:00 점심·14:00 오후 시간대예요. 위 3개는 신청 가능한 대표 강좌입니다.</p>'+
       '</section>'+
       '<section class="lcard">'+
@@ -1281,7 +1281,7 @@ footer b{color:var(--quiet);font-weight:700}
       '</section>'+
       '<section class="lcard">'+
         '<div class="lh"><h4>더현대 외 요리+와인 대안</h4></div>'+
-        '<div class="calt">'+alt+'</div>'+
+        '<div class="kalt">'+alt+'</div>'+
       '</section>'+
       '<span class="lsrc">2026-12-31 현대백화점 CH 1985 공식 강좌찾기에서 확인. 일정·금액·접수 상태는 바뀔 수 있어요.</span>';
   }
