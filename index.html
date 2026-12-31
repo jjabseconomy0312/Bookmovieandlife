@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>영화 · 책 · 전시·공연 — 추천 목록</title>
-<meta name="description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스를 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
+<meta name="description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 36곳과 배우기 클래스를 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
 <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영화 · 책 · 전시·공연">
 <meta property="og:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta property="og:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스. 밀리의서재 보유 여부까지 한 화면에서.">
+<meta property="og:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 36곳과 배우기 클래스. 밀리의서재 보유 여부까지 한 화면에서.">
 <meta property="og:url" content="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta name="twitter:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스.">
+<meta name="twitter:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 36곳과 배우기 클래스.">
 <meta name="twitter:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <style>
 :root{
@@ -82,6 +82,18 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .hstats{display:flex;flex-wrap:wrap;align-items:center;gap:5px 7px;margin-top:10px;font-size:12px;color:var(--quiet)}
 .hstats b{font-weight:700;color:var(--text)}
 .dot{width:3px;height:3px;border-radius:50%;background:var(--faint);display:inline-block;flex:0 0 auto}
+.refresh{
+  margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 14px;
+  border:0;border-radius:999px;background:var(--key);color:var(--on-key);
+  font-size:12.5px;font-weight:700;letter-spacing:-.2px;white-space:nowrap;
+  transition:transform .12s ease-out,opacity .15s ease-out;
+}
+.refresh:active{transform:scale(.96)}
+.refresh[disabled]{opacity:.62}
+.refresh .ic{font-size:15px;line-height:1;display:inline-block;font-weight:600}
+.refresh.busy .ic{animation:spin 1.1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){ .refresh.busy .ic{animation:none} }
 
 /* ── segmented tabs ─────────────────────── */
 .seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin-top:16px;background:var(--fill);border-radius:20px;padding:4px}
@@ -109,7 +121,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .pill{
   appearance:none;flex:0 0 auto;border:0;background:var(--card);color:var(--quiet);
   font-size:13px;font-weight:600;letter-spacing:-.25px;white-space:nowrap;
-  min-height:40px;padding:0 14px;border-radius:999px;
+  min-height:44px;padding:0 15px;border-radius:999px;
   display:inline-flex;align-items:center;gap:5px;
   transition:background .15s ease-out,color .15s ease-out,transform .12s ease-out;
 }
@@ -118,7 +130,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .pill .n{font-size:11px;font-weight:700;opacity:.6;font-variant-numeric:tabular-nums}
 .pill.on .n{opacity:.75}
 .chiprow{margin-top:8px}
-.chiprow .pill{background:transparent;min-height:36px;padding:0 12px;font-size:12.5px;color:var(--quiet);box-shadow:inset 0 0 0 1px var(--line)}
+.chiprow .pill{background:transparent;min-height:44px;padding:0 13px;font-size:12.5px;color:var(--quiet);box-shadow:inset 0 0 0 1px var(--line)}
 .chiprow .pill.on{background:var(--fill2);color:var(--text);box-shadow:none;font-weight:700}
 
 /* ── millie status bar (book tab) ───────── */
@@ -131,6 +143,12 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .mline .mtag{font-size:12px;font-weight:800;color:var(--text);letter-spacing:-.2px}
 .mline .mcnt b{font-weight:700;color:var(--text)}
 .mline .mtime{margin-left:auto;font-size:11.5px;color:var(--faint);white-space:nowrap}
+.mprog{display:flex;align-items:center;gap:9px;font-size:11.5px;color:var(--quiet)}
+.mprog[hidden]{display:none}
+.mprog .plabel{white-space:nowrap;font-weight:600}
+.mtrack{flex:1;height:6px;border-radius:99px;background:var(--fill2);overflow:hidden}
+.mtrack i{display:block;height:100%;width:0;border-radius:99px;background:var(--key);transition:width .25s ease-out}
+.mprog .pct{font-weight:700;color:var(--text);white-space:nowrap;font-variant-numeric:tabular-nums}
 
 /* ── search row ─────────────────────────── */
 .searchrow{display:flex;gap:8px;margin-top:12px}
@@ -156,7 +174,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .listhead .rng{white-space:nowrap;font-size:11.5px;color:var(--faint)}
 .list{display:flex;flex-direction:column;gap:10px}
 .card{
-  background:var(--card);border-radius:var(--r);padding:14px;
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;
   display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:13px;row-gap:0;align-items:start;
 }
 .thumb{width:72px;height:108px;border-radius:10px;overflow:hidden;background:var(--fill);position:relative}
@@ -174,9 +192,9 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .kick .rk.r1{color:#C37A1E}.kick .rk.r2{color:#BF3B36}.kick .rk.r3{color:#3E55C6}
 @media (prefers-color-scheme: dark){ .kick .rk.r1{color:#E7B26D}.kick .rk.r2{color:#FF8D85}.kick .rk.r3{color:#93A6FF} }
 .kick .sep{width:2px;height:2px;border-radius:50%;background:var(--faint);display:inline-block}
-.ttl{margin:4px 0 0;font-size:16px;font-weight:800;letter-spacing:-.45px;line-height:1.3;text-wrap:balance}
+.ttl{margin:4px 0 0;font-size:16.5px;font-weight:800;letter-spacing:-.45px;line-height:1.3;text-wrap:balance}
 .ttl .orig{font-size:11.5px;font-weight:500;color:var(--faint);letter-spacing:0;margin-left:4px}
-.meta{margin-top:4px;font-size:12px;color:var(--quiet);line-height:1.45}
+.meta{margin-top:4px;font-size:12.5px;color:var(--quiet);line-height:1.45}
 .badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
 .b{display:inline-flex;align-items:center;font-size:11px;font-weight:700;line-height:1;padding:5px 8px;border-radius:999px;white-space:nowrap;letter-spacing:-.2px}
 .b.cl{background:var(--gold-bg);color:var(--gold)}
@@ -199,7 +217,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .actions{grid-column:1/-1;display:flex;align-items:center;gap:6px;margin-top:12px}
 .act{
   appearance:none;border:0;background:var(--fill);color:var(--quiet);font-size:12.5px;font-weight:600;letter-spacing:-.2px;
-  min-height:40px;padding:0 10px;border-radius:12px;flex:1;white-space:nowrap;
+  min-height:44px;padding:0 10px;border-radius:12px;flex:1;white-space:nowrap;
   transition:transform .12s ease-out,background .15s ease-out,color .15s ease-out;
 }
 .act:active{transform:scale(.97)}
@@ -350,7 +368,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .cdetail .clink:active{opacity:.85}
 .cdetail .src{display:block;margin-top:8px;font-size:11.5px;color:var(--quiet);line-height:1.55}
 /* ── 배우기 탭 ───────────────────────── */
-#learnWrap[hidden],.chiprow[hidden],.searchrow[hidden],.listhead[hidden],#list[hidden]{display:none}
+#learnWrap[hidden],#chiprow[hidden],#searchrow[hidden],#listhead[hidden],#list[hidden]{display:none}
 .learn{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 .lcard{background:var(--card);border-radius:var(--r);padding:16px 14px 15px}
 .lorg{font-size:12.5px;font-weight:700;color:var(--quiet);letter-spacing:-.1px}
@@ -432,6 +450,17 @@ footer b{color:var(--quiet);font-weight:700}
   pointer-events:none;transition:opacity .22s ease-out,transform .22s ease-out;z-index:60;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
+/* ── 정렬 줄 · 전시·공연 상태 배지 ───────────── */
+#sortrow{margin-top:8px}
+#sortrow .pill{background:transparent;min-height:44px;padding:0 13px;font-size:12.5px;color:var(--quiet);box-shadow:inset 0 0 0 1px var(--line)}
+#sortrow .pill.on{background:var(--fill2);color:var(--text);box-shadow:none;font-weight:700}
+.hrow-scroll[hidden]{display:none}
+.b.st-closing{background:#FCE9DC;color:#A8420E}
+@media (prefers-color-scheme: dark){ .b.st-closing{background:#33200F;color:#F0A35B} }
+.ccard .cdate{font-weight:800;color:var(--text);font-size:13px;margin-top:5px}
+.ccard .cprice{font-weight:600;color:var(--quiet);margin-top:2px;font-size:12px;line-height:1.45}
+.cdetail .cdate .cday{font-weight:500;color:var(--quiet);font-size:12px}
+.cdetail .cdstatus{font-size:12.5px;color:var(--quiet)}
 .sinfo{background:var(--fill);border-radius:14px;padding:13px 14px;display:flex;flex-direction:column;gap:8px}
 .sinfo .inforow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;font-size:13.5px;line-height:1.62;color:var(--text)}
 .sinfo .inforow b{color:var(--quiet);font-weight:700;font-size:12.5px;padding-top:1px}
@@ -442,7 +471,7 @@ footer b{color:var(--quiet);font-weight:700}
   <header>
     <div class="hrow">
       <div style="min-width:0">
-        <h1 class="htitle">영화 · 책 · 전시·공연</h1>
+        <h1 class="htitle" id="htitle">영화 · 책 · 전시·공연</h1>
         <p class="hsub" id="hsub">영화와 책을 한 화면에서 고르는 서재</p>
       </div>
     </div>
@@ -456,7 +485,8 @@ footer b{color:var(--quiet);font-weight:700}
 
   <div class="seg" id="seg"></div>
   <div class="hrow-scroll" id="collbox"><div class="pills" id="colls" style="display:flex;gap:7px"></div></div>
-  <div class="hrow-scroll chiprow"><div class="pills" id="chips" style="display:flex;gap:7px"></div></div>
+  <div class="hrow-scroll chiprow" id="chiprow"><div class="pills" id="chips" style="display:flex;gap:7px"></div></div>
+  <div class="hrow-scroll sortrow" id="sortrow"><div class="pills" id="sorts" style="display:flex;gap:6px"></div></div>
 
   <div class="milliebar" id="millieBar" hidden>
     <div class="mline">
@@ -465,19 +495,19 @@ footer b{color:var(--quiet);font-weight:700}
     </div>
   </div>
 
-  <div class="searchrow">
+  <div class="searchrow" id="searchrow">
     <div class="sw">
       <input id="q" type="search" placeholder="작품·배우·감독 검색..." autocomplete="off">
     </div>
     <button class="addbtn" id="addOpen">+ 영화 추가</button>
   </div>
 
-  <div class="listhead"><span class="cnt" id="count">—</span><span class="rng" id="sortNote"></span></div>
+  <div class="listhead" id="listhead"><span class="cnt" id="count">—</span><span class="rng" id="sortNote"></span></div>
   <div class="list" id="list"></div>
   <div id="learnWrap" hidden></div>
 
   <footer>
-    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 JustWatch KR·키노라이츠 교차 확인 기준입니다. 책 551권 밀리의서재 보유 여부는 2026-12-29 확인했습니다. 배우기 탭의 K-POP 1DAY는 2026-12-26, 더현대 서울 CH 1985 요리 교실은 2026-12-31 각 운영처 공식 안내에서 확인했고 일정·수강료·접수 상태는 바뀔 수 있습니다.
+    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 영화·미드·영드의 OTT 제공처와 책 551권의 밀리의서재 보유 여부는 JustWatch KR·키노라이츠·밀리의서재 공개 검색에서 교차 확인한 기준입니다. 영화 328편·미드·영드 49편·책 551권·전시·공연 36곳을 담았고, 전시·공연 일정과 관람료·예매 상태는 2027-01-01 공식 안내 기준이므로 바뀔 수 있습니다. 배우기 탭의 수업 일정·수강료·접수 상태도 바뀔 수 있습니다.
   </footer>
 </div>
 
@@ -527,7 +557,11 @@ footer b{color:var(--quiet);font-weight:700}
 
   /* ---------- 밀리의서재 보유 현황 ---------- */
   var META = window.MILLIE_META || {};
-  var MILLIE = { counts: {ebook: META.ebook || 0, audio: META.audio || 0} };
+  var MILLIE = {
+    updatedAt: META.updatedAt || '',
+    counts: {ebook: META.ebook || 0, audio: META.audio || 0},
+    progress: null
+  };
   var MILLIE_ITEMS = {};
   BOOKS.forEach(function(b){ if (b.millie) MILLIE_ITEMS[b.id] = b.millie; });
   var MILLIE_CHECKED = {};
@@ -536,6 +570,37 @@ footer b{color:var(--quiet);font-weight:700}
   function millieOf(id){ return MILLIE_ITEMS[id] || null; }
   function millieHas(id, k){ var m = MILLIE_ITEMS[id]; return !!(m && m[k]); }
   function millieKnown(id){ return !!(MILLIE_ITEMS[id] || MILLIE_CHECKED[id]); }
+  function recountMillie(){
+    var e = 0, a = 0;
+    BOOKS.forEach(function(b){ var m = MILLIE_ITEMS[b.id]; if (m && m.e) e++; if (m && m.a) a++; });
+    MILLIE.counts = {ebook: e, audio: a};
+  }
+  function applyLoad(d){
+    if (!d || typeof d !== 'object') return;
+    if (d.items && typeof d.items === 'object') {
+      var next = {};
+      Object.keys(d.items).forEach(function(k){
+        var v = d.items[k];
+        MILLIE_CHECKED[k] = 1;
+        if (v && (v.e || v.a)) next[k] = {e: v.e ? 1 : 0, a: v.a ? 1 : 0, eId: v.eId || '', aId: v.aId || ''};
+      });
+      MILLIE_ITEMS = next;
+    }
+    if (d.updatedAt) MILLIE.updatedAt = d.updatedAt;
+    if (d.counts && typeof d.counts === 'object') {
+      MILLIE.counts = {ebook: d.counts.ebook || 0, audio: d.counts.audio || 0};
+    } else { recountMillie(); }
+    if ('progress' in d) MILLIE.progress = d.progress || null;
+  }
+  if (window.initialData) applyLoad(window.initialData);
+
+  function fmtStamp(iso, short){
+    if (!iso) return '확인 전';
+    var s = String(iso);
+    var m = s.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+    if (!m) return s;
+    return short ? (m[2]+'-'+m[3]+' '+m[4]+':'+m[5]) : (m[1]+'-'+m[2]+'-'+m[3]+' '+m[4]+':'+m[5]);
+  }
 
   var SEGS = [
     {k:'mv',      label:'영화'},
@@ -564,11 +629,55 @@ footer b{color:var(--quiet);font-weight:700}
   ];
   var CULTURE_CHIPS = [
     {k:'all',     label:'전체'},
-    {k:'art',     label:'미술관·전시'},
-    {k:'perf',    label:'공연·콘서트'},
+    {k:'art',     label:'전시'},
+    {k:'perf',    label:'공연'},
     {k:'free',    label:'무료'},
-    {k:'reserve', label:'사전예약'}
+    {k:'reserve', label:'사전예약'},
+    {k:'want',    label:'가고 싶어요'}
   ];
+  var SORTS = {
+    mv:     [{k:'rec', label:'추천순'}, {k:'new', label:'최신순'}, {k:'title', label:'제목순'}],
+    series: [{k:'rec', label:'추천순'}, {k:'new', label:'최신순'}, {k:'title', label:'제목순'}],
+    book:   [{k:'rec', label:'추천순'}, {k:'new', label:'최신순'}, {k:'title', label:'제목순'}],
+    culture:[{k:'live', label:'지금 볼 수 있는 순'}, {k:'deadline', label:'마감임박순'}, {k:'open', label:'개막순'}]
+  };
+  function sortKey(seg){
+    var list = SORTS[seg]; if (!list) return '';
+    for (var i = 0; i < list.length; i++){ if (list[i].k === S.sort) return S.sort; }
+    return list[0].k;
+  }
+  function sortItems(items, seg){
+    var key = sortKey(seg);
+    var arr = items.slice();
+    if (seg === 'culture'){
+      var today = todayStr();
+      arr.sort(function(a, b){
+        var sa = cultureStatus(a), sb = cultureStatus(b);
+        if (key === 'deadline'){
+          if (sa.phase !== sb.phase) return sa.phase - sb.phase;
+          if (sa.phase === 0) return daysBetween(today, a.end) - daysBetween(today, b.end);
+          if (sa.phase === 1) return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0);
+          return a.end < b.end ? 1 : (a.end > b.end ? -1 : 0);
+        }
+        if (key === 'open'){
+          var ra = sa.phase === 1 ? 0 : (sa.phase === 0 ? 1 : 2);
+          var rb = sb.phase === 1 ? 0 : (sb.phase === 0 ? 1 : 2);
+          if (ra !== rb) return ra - rb;
+          if (sa.phase === 1) return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0);
+          if (sa.phase === 0) return a.start > b.start ? -1 : (a.start < b.start ? 1 : 0);
+          return a.end < b.end ? 1 : (a.end > b.end ? -1 : 0);
+        }
+        if (sa.phase !== sb.phase) return sa.phase - sb.phase;
+        if (sa.phase === 0) return daysBetween(today, a.end) - daysBetween(today, b.end);
+        if (sa.phase === 1) return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0);
+        return a.end < b.end ? 1 : (a.end > b.end ? -1 : 0);
+      });
+      return arr;
+    }
+    if (key === 'new') arr.sort(function(a, b){ return (b.year || 0) - (a.year || 0); });
+    else if (key === 'title') arr.sort(function(a, b){ return String(a.title).localeCompare(String(b.title), 'ko'); });
+    return arr;
+  }
   var BOOK_COLLS = [
     {k:'all',     label:'전체'},
     {k:'top',     label:'인기 추천작'},
@@ -662,7 +771,7 @@ footer b{color:var(--quiet);font-weight:700}
     var w = flag('wish', m.kind, m.id), d = doneFlag(m);
     var badges = '<span class="b yt">'+esc(m.country)+'</span>';
     (m.genres||[]).slice(0,2).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
-    badges += ottBadges(m) || '<span class="b non">OTT 확인 필요</span>';
+    badges += ottBadges(m) || (m.ottNone ? '<span class="b non">국내 OTT 없음</span>' : '<span class="b non">OTT 확인 필요</span>');
     var meta = [m.network, m.seasons, m.year ? m.year+'년~' : '', m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
     var orig = (m.orig && m.orig!==m.title) ? '<span class="orig">('+esc(m.orig)+')</span>' : '';
     return '<article class="card" data-id="'+esc(m.id)+'" data-kind="series">'+
@@ -685,14 +794,14 @@ footer b{color:var(--quiet);font-weight:700}
     var w = flag('wish', m.kind, id), d = doneFlag(m);
     var badges = '<span class="b yt">'+esc(m.country)+'</span>';
     (m.genres||[]).forEach(function(g){ badges += '<span class="b yt">'+esc(g)+'</span>'; });
-    badges += ottBadges(m) || '<span class="b non">OTT 확인 필요</span>';
+    badges += ottBadges(m) || (m.ottNone ? '<span class="b non">국내 OTT 없음</span>' : '<span class="b non">OTT 확인 필요</span>');
     var meta = [m.year ? m.year+'년~' : '', m.seasons, m.runtime ? '회당 '+m.runtime+'분' : ''].filter(Boolean).join(' · ');
     var rows = '';
     rows += '<div class="inforow"><b>국가</b><span>'+esc(m.country)+'</span></div>';
     rows += '<div class="inforow"><b>방영</b><span>'+esc(m.network||'')+' · '+(m.year||'')+'년~ · '+esc(m.seasons||'')+'</span></div>';
     rows += '<div class="inforow"><b>장르</b><span>'+esc((m.genres||[]).join(' · '))+'</span></div>';
     if (m.runtime) rows += '<div class="inforow"><b>러닝타임</b><span>회당 약 '+m.runtime+'분</span></div>';
-    rows += '<div class="inforow"><b>시청 OTT</b><span>'+(m.ott ? esc(m.ott) : '확인 필요')+'</span></div>';
+    rows += '<div class="inforow"><b>시청 OTT</b><span>'+(m.ott ? esc(m.ott) : (m.ottNone ? '국내 제공처 없음' : '확인 필요'))+'</span></div>';
     var html = '<div class="dhead">'+thumb(m, 92, 138)+
       '<div class="dh"><h2>'+esc(m.title)+'</h2>'+
         ((m.orig && m.orig!==m.title) ? '<div class="o">'+esc(m.orig)+'</div>' : '')+
@@ -720,19 +829,20 @@ footer b{color:var(--quiet);font-weight:700}
     coll: sessionStorage.getItem('app.coll') || 'all',
     chip: sessionStorage.getItem('app.chip') || '전체',
     q:    sessionStorage.getItem('app.q')    || '',
+    sort: sessionStorage.getItem('app.sort') || '',
     learn: sessionStorage.getItem('app.learn') || 'cook',
     limit: PAGE
   };
-  if (['mv','book','culture','series','learn'].indexOf(S.seg) < 0) S.seg = 'mv';
+  if (['mv','book','culture','learn','series'].indexOf(S.seg) < 0) S.seg = 'mv';
   if (['cook','kpop'].indexOf(S.learn) < 0) S.learn = 'cook';
 
   var $ = function(s){ return document.querySelector(s); };
-  var listEl = $('#list'), segEl = $('#seg'), collsEl = $('#colls'), chipsEl = $('#chips'), qEl = $('#q');
+  var listEl = $('#list'), segEl = $('#seg'), collsEl = $('#colls'), chipsEl = $('#chips'), qEl = $('#q'), sortsEl = $('#sorts');
 
   function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
-  /* ---------- 저장값 ---------- */
+  /* ---------- 저장값 (기존 키 그대로 유지) ---------- */
   function customMovies(){
     var out = [];
     try {
@@ -834,6 +944,7 @@ footer b{color:var(--quiet);font-weight:700}
       if (chip === 'perf')    return items.filter(function(x){ return x.type === 'perf'; });
       if (chip === 'free')    return items.filter(function(x){ return x.free; });
       if (chip === 'reserve') return items.filter(function(x){ return x.reserve; });
+      if (chip === 'want')    return items.filter(function(x){ return wantFlag(x.id); });
       return items;
     }
     return items.filter(function(x){ return x.kind === chip; });
@@ -1054,18 +1165,14 @@ footer b{color:var(--quiet);font-weight:700}
   }
   function cultureStatus(m){
     var today = todayStr();
+    var dStart = daysBetween(today, m.start);
     var dEnd = daysBetween(today, m.end);
-    if (m.type === 'art'){
-      if (today < m.start) return {k:'soon', label:'곧 오픈'};
-      if (dEnd < 0) return {k:'end', label:'종료'};
-      if (dEnd <= 14) return {k:'soon', label:'마감임박'};
-      return {k:'on', label:'진행중'};
-    }
-    if (dEnd < 0) return {k:'end', label:'종료'};
-    if (m.statusBase === '매진') return {k:'sold', label:'매진'};
-    if (m.statusBase === '오픈예정' && today < m.start) return {k:'soon', label:'오픈예정'};
-    if (today >= m.start && dEnd <= 3) return {k:'soon', label:'곧 종료'};
-    return {k:'on', label:'예매중'};
+    if (dEnd < 0) return {k:'end', label:'종료', d:dEnd, phase:2};
+    if (dStart > 0) return {k:'soon', label:'개막 D-'+dStart, d:dStart, phase:1};
+    if (m.type === 'perf' && m.statusBase === '매진') return {k:'sold', label:'매진', d:dEnd, phase:0};
+    if (dEnd === 0) return {k:'closing', label:(m.type === 'perf' ? '오늘 공연' : '오늘 마감'), d:0, phase:0};
+    if (dEnd <= 14) return {k:'closing', label:'마감 D-'+dEnd, d:dEnd, phase:0};
+    return {k:'on', label:(m.type === 'perf' ? '공연중' : '진행중'), d:dEnd, phase:0};
   }
   function statusBadge(st){
     return '<span class="b st st-'+st.k+'">'+esc(st.label)+'</span>';
@@ -1081,6 +1188,13 @@ footer b{color:var(--quiet);font-weight:700}
   }
   function findCulture(id){ return CULTURE.filter(function(x){ return x.id === id; })[0]; }
   function cdateText(m){ return m.start === m.end ? m.start : (m.start + ' ~ ' + m.end); }
+  function dstr(d){ var p = d.split('-'); return p[0] + '.' + (+p[1]) + '.' + (+p[2]); }
+  function cdateShort(m){
+    if (m.start === m.end) return dstr(m.start);
+    if (m.end.slice(0,4) === m.start.slice(0,4)) return dstr(m.start) + ' – ' + (+m.end.slice(5,7)) + '.' + (+m.end.slice(8,10));
+    return dstr(m.start) + ' – ' + dstr(m.end);
+  }
+  function cpriceShort(m){ if (m.free) return '무료'; return String(m.price).split(' · ')[0].split(' (')[0]; }
   function cultureCard(m){
     var st = cultureStatus(m);
     var wt = wantFlag(m.id);
@@ -1088,16 +1202,14 @@ footer b{color:var(--quiet);font-weight:700}
       ? '<div class="thumb"><img class="poster" loading="lazy" alt="'+esc(m.title)+' 포스터" src="'+esc(m.image)+'"></div>'
       : '<div class="thumb"><div class="cover" style="background:linear-gradient(155deg,#3f3d58 0%,#191826 100%)"><span class="spine"></span><span class="mark">'+(m.type==='art'?'ART':'LIVE')+'</span><div><b>'+esc(m.title)+'</b><i>'+esc(m.venue)+'</i></div></div></div>';
     var badges = statusBadge(st);
-    badges += '<span class="b price '+(m.free?'me':'ma')+'">'+(m.free?'무료':esc(m.price))+'</span>';
-    if (m.type === 'perf') badges += '<span class="b yt">'+esc(m.cat)+'</span>';
-    if (m.reserve) badges += '<span class="b yt">사전예약</span>';
+    if (m.free) badges += '<span class="b me">무료</span>';
     return '<article class="card ccard" data-id="'+esc(m.id)+'" data-kind="culture" data-type="'+m.type+'">'+
       img+
       '<div class="body">'+
         '<div class="kick"><span>'+esc(m.cat)+'</span><i class="sep"></i><span>'+esc(m.venue)+'</span></div>'+
         '<h3 class="ttl">'+esc(m.title)+'</h3>'+
-        '<div class="meta cdate">'+esc(cdateText(m))+'</div>'+
-        '<div class="meta cprice">'+esc(m.type === 'perf' ? (m.place || '') : (m.free ? '무료' : m.price))+'</div>'+
+        '<div class="meta cdate">'+esc(cdateShort(m))+'</div>'+
+        '<div class="meta cprice">'+esc(cpriceShort(m))+'</div>'+
         '<div class="badges">'+badges+'</div>'+
       '</div>'+
       '<div class="actions">'+
@@ -1111,14 +1223,14 @@ footer b{color:var(--quiet);font-weight:700}
     var st = cultureStatus(m);
     var wt = wantFlag(m.id);
     var badges = statusBadge(st);
-    badges += '<span class="b price '+(m.free?'me':'ma')+'">'+(m.free?'무료':esc(m.price))+'</span>';
     badges += '<span class="b yt">'+esc(m.cat)+'</span>';
-    if (m.reserve) badges += '<span class="b yt">사전예약</span>';
+    if (m.reserve) badges += '<span class="b yt">'+esc(m.reserveLabel || '사전예약')+'</span>';
     var hero = m.image
       ? '<div class="hero"><img alt="'+esc(m.title)+' 대표 이미지" src="'+esc(m.image)+'"><div class="herotag">'+statusBadge(st)+'</div></div>'
-      : '<div class="hero"><div class="coverfallback">'+esc(m.title)+'</div></div>';
+      : '<div class="hero"><div class="coverfallback">'+esc(m.title)+'</div><div class="herotag">'+statusBadge(st)+'</div></div>';
     var rows = '';
-    rows += '<div class="inforow"><b>일정</b><span>'+esc(cdateText(m))+'</span></div>';
+    rows += '<div class="inforow"><b>상태</b><span class="cdstatus">'+esc(st.label)+(st.phase === 2 ? '' : ' · 오늘('+esc(dstr(todayStr()))+') 기준')+'</span></div>';
+    rows += '<div class="inforow"><b>일정</b><span>'+esc(cdateShort(m))+' <span class="cday">('+esc(cdateText(m))+')</span></span></div>';
     rows += '<div class="inforow"><b>'+(m.type==='art'?'관람료':'가격')+'</b><span>'+esc(m.price)+'</span></div>';
     rows += '<div class="inforow"><b>'+(m.type==='art'?'운영·시간':'공연 시간')+'</b><span>'+esc(m.time)+'</span></div>';
     if (m.type === 'art' && m.closed && m.closed !== '—') rows += '<div class="inforow"><b>휴관일</b><span>'+esc(m.closed)+'</span></div>';
@@ -1127,7 +1239,7 @@ footer b{color:var(--quiet);font-weight:700}
     var html = '<div class="cdetail">'+ hero +
       '<h2>'+esc(m.title)+'</h2>'+
       '<div class="cvenue">'+esc(m.venue)+'</div>'+
-      '<div class="cdate">'+esc(cdateText(m))+'</div>'+
+      '<div class="cdate">'+esc(cdateShort(m))+'</div>'+
       '<div class="badges">'+badges+'</div>'+
       '<div class="sec"><div class="infobox">'+rows+'</div>'+
         '<a class="clink" target="_blank" rel="noopener" href="'+esc(m.link)+'">'+esc(m.linkLabel || '공식 페이지')+' 열기</a>'+
@@ -1147,6 +1259,61 @@ footer b{color:var(--quiet);font-weight:700}
     show(dsheet);
   }
 
+  /* ---------- 머리말·밀리 바 ---------- */
+  function renderHeader(){
+    var ht = $('#htitle');
+    if (ht) ht.textContent = S.seg === 'learn' ? '배우기' : (S.seg === 'series' ? '미드·영드' : '영화 · 책 · 전시·공연');
+    var movies = itemsOf('movie'), books = itemsOf('book');
+    var nf = movies.filter(function(m){ return m.nf; }).length;
+    var rec = movies.filter(function(m){ return m.pick; }).length;
+    var mu = 0; books.forEach(function(b){ if (millieHas(b.id,'e') || millieHas(b.id,'a')) mu++; });
+    if (S.seg === 'learn'){
+      if (S.learn === 'kpop'){
+        $('#statMv').innerHTML = '커리큘럼 <b>'+LEARN.curriculum.length+'</b>곡';
+        $('#statNf').innerHTML = '강사 <b>T. MELL</b>';
+        $('#statBk').innerHTML = '1회 <b>4만</b> 원';
+        $('#statMillie').innerHTML = '주차장 <b>'+LEARN.parks.length+'</b>곳';
+        $('#hsub').textContent = '그루브먼트 1월 K-POP 1DAY · 매주 목 19:20–20:40 · 서울 홍대·신촌';
+      } else {
+        var cok = COOK.evening.filter(function(c){ return c.st === 'ok'; }).length;
+        $('#statMv').innerHTML = '저녁 수업 <b>'+COOK.evening.length+'</b>개';
+        $('#statNf').innerHTML = '신청가능 <b>'+cok+'</b>개';
+        $('#statBk').innerHTML = '1회 <b>6.5만</b>원~';
+        $('#statMillie').innerHTML = '주차 <b>2시간</b> 무료';
+        $('#hsub').textContent = '더현대 서울 CH 1985 · 1월 저녁 18:30 수업 위주';
+      }
+    } else if (S.seg === 'culture'){
+      var arts = CULTURE.filter(function(x){ return x.type === 'art'; }).length;
+      var perfs = CULTURE.length - arts;
+      var frees = CULTURE.filter(function(x){ return x.free; }).length;
+      var live = 0, soonN = 0, closingN = 0;
+      CULTURE.forEach(function(x){ var st = cultureStatus(x); if (st.phase === 0) live++; else if (st.phase === 1) soonN++; if (st.k === 'closing') closingN++; });
+      var td = todayStr().split('-');
+      $('#statMv').innerHTML = '전시 <b>'+arts+'</b>';
+      $('#statNf').innerHTML = '공연 <b>'+perfs+'</b>';
+      $('#statBk').innerHTML = '무료 <b>'+frees+'</b>';
+      $('#statMillie').innerHTML = '개막 예정 <b>'+soonN+'</b>';
+      $('#hsub').textContent = '전시 '+arts+'개 · 공연 '+perfs+'편 · 오늘('+td[0]+'.'+(+td[1])+'.'+(+td[2])+') 기준 진행중 '+live+' · 개막 예정 '+soonN;
+    } else if (S.seg === 'series'){
+      var sus = SERIES.filter(function(x){ return (x.country||'').indexOf('미드') > -1; }).length;
+      var suk = SERIES.filter(function(x){ return (x.country||'').indexOf('영드') > -1; }).length;
+      var sott = SERIES.filter(function(x){ return ottList(x).length > 0; }).length;
+      var snf = SERIES.filter(function(x){ return ottHas(x, '넷플릭스'); }).length;
+      var scop = SERIES.filter(function(x){ return ottHas(x, '쿠팡플레이'); }).length;
+      $('#statMv').innerHTML = '미드·영드 <b>'+SERIES.length+'</b>편';
+      $('#statNf').innerHTML = '넷플릭스 <b>'+snf+'</b>편';
+      $('#statBk').innerHTML = '쿠팡플레이 <b>'+scop+'</b>편';
+      $('#statMillie').innerHTML = 'OTT 가능 <b>'+sott+'</b>편';
+      $('#hsub').textContent = '미드·영드 '+SERIES.length+'편 · OTT로 볼 수 있는 '+sott+'편 · 원문 25선과 댓글 추천작';
+    } else {
+      $('#statMv').innerHTML = '영화 <b>'+movies.length+'</b>편';
+      $('#statNf').innerHTML = '넷플릭스 <b>'+nf+'</b>편';
+      $('#statBk').innerHTML = '책 <b>'+books.length+'</b>권';
+      $('#statMillie').innerHTML = '밀리 <b>'+mu+'</b>권';
+      $('#hsub').textContent = '영화 '+movies.length+'편 · 책 '+books.length+'권 · 재미와 몰입으로 고른 추천 목록';
+    }
+    $('#millieCounts').innerHTML = '전자책 <b>'+MILLIE.counts.ebook+'</b> · 오디오북 <b>'+MILLIE.counts.audio+'</b>';
+  }
   /* ---------- 배우기 ---------- */
   var LEARN = {
     org: '그루브먼트', handle: 'groovement.kr', title: '1월 K-POP 1DAY',
@@ -1371,57 +1538,6 @@ footer b{color:var(--quiet);font-weight:700}
       '</section>';
   }
 
-  /* ---------- 머리말·밀리 바 ---------- */
-  function renderHeader(){
-    var movies = itemsOf('movie'), books = itemsOf('book');
-    var nf = movies.filter(function(m){ return m.nf; }).length;
-    var mu = 0; books.forEach(function(b){ if (millieHas(b.id,'e') || millieHas(b.id,'a')) mu++; });
-    if (S.seg === 'learn'){
-      if (S.learn === 'kpop'){
-        $('#statMv').innerHTML = '커리큘럼 <b>'+LEARN.curriculum.length+'</b>곡';
-        $('#statNf').innerHTML = '강사 <b>T. MELL</b>';
-        $('#statBk').innerHTML = '1회 <b>4만</b> 원';
-        $('#statMillie').innerHTML = '주차장 <b>'+LEARN.parks.length+'</b>곳';
-        $('#hsub').textContent = '그루브먼트 1월 K-POP 1DAY · 매주 목 19:20–20:40 · 서울 홍대·신촌';
-      } else {
-        var cok = COOK.evening.filter(function(c){ return c.st === 'ok'; }).length;
-        $('#statMv').innerHTML = '저녁 수업 <b>'+COOK.evening.length+'</b>개';
-        $('#statNf').innerHTML = '신청가능 <b>'+cok+'</b>개';
-        $('#statBk').innerHTML = '1회 <b>6.5만</b>원~';
-        $('#statMillie').innerHTML = '주차 <b>2시간</b> 무료';
-        $('#hsub').textContent = '더현대 서울 CH 1985 · 1월 저녁 18:30 수업 위주';
-      }
-    } else if (S.seg === 'culture'){
-      var arts = CULTURE.filter(function(x){ return x.type === 'art'; }).length;
-      var perfs = CULTURE.length - arts;
-      var frees = CULTURE.filter(function(x){ return x.free; }).length;
-      var hot = 0;
-      CULTURE.forEach(function(x){ var st = cultureStatus(x); if (st.k === 'soon' || st.k === 'sold') hot++; });
-      $('#statMv').innerHTML = '전시 <b>'+arts+'</b>';
-      $('#statNf').innerHTML = '공연 <b>'+perfs+'</b>';
-      $('#statBk').innerHTML = '무료 <b>'+frees+'</b>';
-      $('#statMillie').innerHTML = '주목 <b>'+hot+'</b>';
-      $('#hsub').textContent = '전시 '+arts+'개 · 공연 '+perfs+'편 · 서울에서 지금 보고 즐길 것';
-    } else if (S.seg === 'series'){
-      var sus = SERIES.filter(function(x){ return (x.country||'').indexOf('미드') > -1; }).length;
-      var suk = SERIES.filter(function(x){ return (x.country||'').indexOf('영드') > -1; }).length;
-      var sott = SERIES.filter(function(x){ return ottList(x).length > 0; }).length;
-      var snf = SERIES.filter(function(x){ return ottHas(x, '넷플릭스'); }).length;
-      var scop = SERIES.filter(function(x){ return ottHas(x, '쿠팡플레이'); }).length;
-      $('#statMv').innerHTML = '미드·영드 <b>'+SERIES.length+'</b>편';
-      $('#statNf').innerHTML = '넷플릭스 <b>'+snf+'</b>편';
-      $('#statBk').innerHTML = '쿠팡플레이 <b>'+scop+'</b>편';
-      $('#statMillie').innerHTML = 'OTT 가능 <b>'+sott+'</b>편';
-      $('#hsub').textContent = '미드·영드 '+SERIES.length+'편 · OTT로 볼 수 있는 '+sott+'편 · 원문 25선과 댓글 추천작';
-    } else {
-      $('#statMv').innerHTML = '영화 <b>'+movies.length+'</b>편';
-      $('#statNf').innerHTML = '넷플릭스 <b>'+nf+'</b>편';
-      $('#statBk').innerHTML = '책 <b>'+books.length+'</b>권';
-      $('#statMillie').innerHTML = '밀리 <b>'+mu+'</b>권';
-      $('#hsub').textContent = '영화 '+movies.length+'편 · 책 '+books.length+'권 · 재미와 몰입으로 고른 추천 목록';
-    }
-    $('#millieCounts').innerHTML = '전자책 <b>'+MILLIE.counts.ebook+'</b> · 오디오북 <b>'+MILLIE.counts.audio+'</b>';
-  }
   /* ---------- 목록 렌더 ---------- */
   function renderSeg(){
     segEl.innerHTML = SEGS.map(function(s){
@@ -1443,6 +1559,14 @@ footer b{color:var(--quiet);font-weight:700}
       return '<button class="pill '+(S.chip===g?'on':'')+'" data-chip="'+esc(g)+'">'+esc(label)+'</button>';
     }).join('');
   }
+  function renderSorts(){
+    var list = SORTS[S.seg];
+    if (!list){ sortsEl.innerHTML = ''; return; }
+    var cur = sortKey(S.seg);
+    sortsEl.innerHTML = list.map(function(o){
+      return '<button class="pill '+(cur===o.k?'on':'')+'" data-sort="'+o.k+'">'+esc(o.label)+'</button>';
+    }).join('');
+  }
   function emptyMsg(){
     if (S.seg === 'lib' && S.coll === 'wish') return ['아직 찜한 항목이 없어요','카드의 찜을 누르면 여기에 모입니다.'];
     if (S.seg === 'lib' && S.coll === 'done') return ['아직 완료한 항목이 없어요','본 영화·다 읽은 책을 완료로 표시해 두세요.'];
@@ -1455,9 +1579,10 @@ footer b{color:var(--quiet);font-weight:700}
   }
   function sortNote(){
     if (S.seg === 'culture') {
-      if (S.chip === 'free') return '무료 전시·공연';
-      if (S.chip === 'reserve') return '사전예약 필요';
-      return '공연 → 전시 순';
+      var sk = sortKey('culture');
+      if (sk === 'deadline') return '마감 임박한 순';
+      if (sk === 'open') return '개막 빠른 순';
+      return '진행중 → 개막 예정 → 종료';
     }
     if (S.seg === 'lib') {
       if (S.coll === 'wish') return '찜한 순서';
@@ -1465,16 +1590,25 @@ footer b{color:var(--quiet);font-weight:700}
       return '최근 순';
     }
     if (S.seg === 'book') {
+      var bk = sortKey('book');
+      if (bk === 'new') return '출판연도 최신순';
+      if (bk === 'title') return '제목 가나다순';
       if (S.coll === 'growth') return '성장·번아웃 추천';
       return '인기 추천 순';
     }
     if (S.seg === 'series') {
+      var sk2 = sortKey('series');
+      if (sk2 === 'new') return '방영연도 최신순';
+      if (sk2 === 'title') return '제목 가나다순';
       if (S.coll === 'sub') return 'OTT 구독 가능';
       if (S.coll === 'nf') return '넷플릭스 제공';
       if (S.coll === 'coupang') return '쿠팡플레이 제공';
       return '원문 25선 → 댓글 추천 순';
     }
     if (S.seg === 'mv') {
+      var mk = sortKey('mv');
+      if (mk === 'new') return '개봉연도 최신순';
+      if (mk === 'title') return '제목 가나다순';
       var mc = MOVIE_COLLS.filter(function(c){ return c.k === S.coll; })[0];
       if (mc && S.coll !== 'all') return mc.label;
     }
@@ -1487,20 +1621,20 @@ footer b{color:var(--quiet);font-weight:700}
 
     var isLearn = S.seg === 'learn';
     renderHeader();
-    var htEl = document.querySelector('.htitle'); if (htEl) htEl.textContent = isLearn ? '배우기' : '영화 · 책 · 전시·공연';
     $('#millieBar').hidden = S.seg !== 'book';
     $('#collbox').hidden = S.seg === 'culture' || isLearn;
-    var crEl = document.querySelector('.chiprow'); if (crEl) crEl.hidden = isLearn;
-    var srEl = document.querySelector('.searchrow'); if (srEl) srEl.hidden = isLearn;
-    var lhEl = document.querySelector('.listhead'); if (lhEl) lhEl.hidden = isLearn;
+    $('#chiprow').hidden = isLearn;
+    $('#sortrow').hidden = isLearn || !SORTS[S.seg];
+    $('#searchrow').hidden = isLearn;
+    $('#listhead').hidden = isLearn;
     $('#list').hidden = isLearn;
     $('#learnWrap').hidden = !isLearn;
 
-    renderSeg(); renderColls(); renderChips();
+    renderSeg(); renderColls(); renderChips(); renderSorts();
 
     if (isLearn){ $('#learnWrap').innerHTML = learnHTML(); return; }
 
-    var items = filtered();
+    var items = sortItems(filtered(), S.seg);
     var paged = !S.q.trim() && items.length > S.limit;
     var shown = paged ? items.slice(0, S.limit) : items;
 
@@ -1527,23 +1661,28 @@ footer b{color:var(--quiet);font-weight:700}
 
   segEl.addEventListener('click', function(e){
     var b = e.target.closest('[data-seg]'); if (!b) return;
-    S.seg = b.dataset.seg; S.coll = 'all'; S.chip = (S.seg === 'culture' ? 'all' : '전체'); S.limit = PAGE;
-    sessionStorage.setItem('app.seg', S.seg); sessionStorage.setItem('app.coll', S.coll); sessionStorage.setItem('app.chip', S.chip);
+    S.seg = b.dataset.seg; S.coll = 'all'; S.chip = (S.seg === 'culture' ? 'all' : '전체'); S.sort = ''; S.limit = PAGE;
+    sessionStorage.setItem('app.seg', S.seg); sessionStorage.setItem('app.coll', S.coll); sessionStorage.setItem('app.chip', S.chip); sessionStorage.removeItem('app.sort');
     render(); window.scrollTo({top:0, behavior:'smooth'});
+  });
+  sortsEl.addEventListener('click', function(e){
+    var b = e.target.closest('[data-sort]'); if (!b) return;
+    S.sort = b.dataset.sort; S.limit = PAGE; sessionStorage.setItem('app.sort', S.sort);
+    render();
   });
   collsEl.addEventListener('click', function(e){
     var b = e.target.closest('[data-coll]'); if (!b) return;
     S.coll = b.dataset.coll; S.limit = PAGE; sessionStorage.setItem('app.coll', S.coll);
     render();
   });
-  $('#learnWrap').addEventListener('click', function(e){
-    var b = e.target.closest('[data-learn]'); if (!b) return;
-    S.learn = b.dataset.learn; sessionStorage.setItem('app.learn', S.learn);
-    render();
-  });
   chipsEl.addEventListener('click', function(e){
     var b = e.target.closest('[data-chip]'); if (!b) return;
     S.chip = b.dataset.chip; S.limit = PAGE; sessionStorage.setItem('app.chip', S.chip);
+    render();
+  });
+  $('#learnWrap').addEventListener('click', function(e){
+    var b = e.target.closest('[data-learn]'); if (!b) return;
+    S.learn = b.dataset.learn; sessionStorage.setItem('app.learn', S.learn);
     render();
   });
 
@@ -1758,14 +1897,15 @@ footer b{color:var(--quiet);font-weight:700}
           '<p class="muted">'+((m.watch || '').trim() ? '<b>구독 정액제 없음</b>' : '<b>OTT 정보 미확인</b>')+'</p>')+
         (m.watch ? '<p class="muted" style="margin-top:6px">'+esc(m.watch)+'</p>' : '')+
         '<span class="src">'+(m.mine ? '직접 추가한 작품' :
-          (m.nf === null || m.nf === undefined ? '넷플릭스·OTT 제공 여부는 아직 등록되지 않았어요.' : '2026-12-21 확인 · JustWatch KR 기준 · 제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
+          (m.nf === null || m.nf === undefined ? '신규 추가작은 넷플릭스·OTT 제공 여부를 아직 확인하지 못했습니다.' : '2026-12-21 확인 · JustWatch KR 기준 · 제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
       if (m.yt || m.sns){
         html += '<div class="sec"><h4>리뷰 · 해설 더 보기</h4>'+
           '<a class="ytbtn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(m.title+' 영화 리뷰')+'">유튜브에서 〈'+esc(m.title)+'〉 리뷰·해설 찾기</a>'+
-          (m.yt ? '<span class="src">결말 해석까지 다룬 영상이 많으니 스포일러에 주의하세요.</span>' : '')+'</div>';
+          (m.yt ? '<span class="src">유튜브 영화 리뷰 채널에서 반응이 뜨거운 작품으로 골랐어요. 결말 해석까지 다룬 영상이 많으니 스포일러에 주의하세요.</span>' : '')+'</div>';
       }
     }
     if (m.memo) html += '<div class="sec"><h4>메모</h4><p class="muted">'+esc(m.memo)+'</p></div>';
+
 
     html += '<div class="dacts">'+
       '<button data-dact="wish" class="'+(w?'on':'')+'">'+(w?'♥ 찜한 목록':'♡ 찜하기')+'</button>'+

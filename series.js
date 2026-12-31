@@ -110,7 +110,8 @@ window.SERIES = [
   "poster": "posters/tv-twilightzone.jpg",
   "aliases": [
    "환상 특급"
-  ]
+  ],
+  "ottNone": true
  },
  {
   "id": "tv-blackmirror",
@@ -221,7 +222,8 @@ window.SERIES = [
   "poster": "posters/tv-handmaidstale.jpg",
   "aliases": [
    "시녀 이야기"
-  ]
+  ],
+  "ottNone": true
  },
  {
   "id": "tv-leftovers",
@@ -555,7 +557,8 @@ window.SERIES = [
   "fun": "넷플릭스 · 흡인력이 상당함. 복제인간 이야기로 주인공이 1인 N역을 함. (원문 로튼: S1 94%, S2 97%, S3 85%, S4 97%, S5 95%)",
   "src": "본문 25선 #22",
   "poster": "posters/tv-orphanblack.jpg",
-  "aliases": []
+  "aliases": [],
+  "ottNone": true
  },
  {
   "id": "tv-sinner",
@@ -598,7 +601,8 @@ window.SERIES = [
   "fun": "Showtime · 베네딕트 컴버배치 주연, 미니시리즈 총 5부작. 로튼 평론가 평은 90%이나 관객 점수는 42%.",
   "src": "본문 25선 #24",
   "poster": "",
-  "aliases": []
+  "aliases": [],
+  "ottNone": true
  },
  {
   "id": "tv-taboo",
@@ -708,7 +712,8 @@ window.SERIES = [
   "fun": "“빌리언스”",
   "src": "댓글 추천(추천 7)",
   "poster": "posters/tv-billions.jpg",
-  "aliases": []
+  "aliases": [],
+  "ottNone": true
  },
  {
   "id": "tv-designatedsurvivor",
@@ -775,7 +780,8 @@ window.SERIES = [
   "fun": "“밝고 생각없이 보는 거 좋아하는 스타일인데 superstore, single parents 괜찮습니다”",
   "src": "댓글 추천(추천 3)",
   "poster": "posters/tv-superstore.jpg",
-  "aliases": []
+  "aliases": [],
+  "ottNone": true
  },
  {
   "id": "tv-onedayatatime",
@@ -1017,7 +1023,8 @@ window.SERIES = [
   "fun": "“superstore, single parents 괜찮습니다”",
   "src": "댓글 추천(추천 3)",
   "poster": "",
-  "aliases": []
+  "aliases": [],
+  "ottNone": true
  },
  {
   "id": "tv-siliconvalley",
