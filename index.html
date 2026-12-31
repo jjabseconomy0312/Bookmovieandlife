@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>영화 · 책 · 전시·공연 — 추천 목록</title>
-<meta name="description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳을 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
+<meta name="description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스를 한 화면에서 골라 보는 추천 목록. 표지·포스터와 밀리의서재 보유 여부까지.">
 <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영화 · 책 · 전시·공연">
 <meta property="og:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta property="og:description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳. 표지·포스터와 밀리의서재 보유 여부까지 한 화면에서.">
+<meta property="og:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스. 밀리의서재 보유 여부까지 한 화면에서.">
 <meta property="og:url" content="https://jjabseconomy0312.github.io/Bookmovieandlife/">
 <meta property="og:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="영화 · 책 · 전시·공연 — 추천 목록">
-<meta name="twitter:description" content="재미·몰입으로 고른 영화 328편, 책 551권, 전시·공연 21곳.">
+<meta name="twitter:description" content="재미·몰입으로 고른 영화 328편, 미드·영드 49편, 책 551권, 전시·공연 21곳과 배우기 클래스.">
 <meta name="twitter:image" content="https://jjabseconomy0312.github.io/Bookmovieandlife/og-preview.png">
 <style>
 :root{
@@ -84,7 +84,7 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .dot{width:3px;height:3px;border-radius:50%;background:var(--faint);display:inline-block;flex:0 0 auto}
 
 /* ── segmented tabs ─────────────────────── */
-.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:16px;background:var(--fill);border-radius:20px;padding:4px}
+.seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin-top:16px;background:var(--fill);border-radius:20px;padding:4px}
 .seg button{
   appearance:none;border:0;background:transparent;color:var(--seg-fg);
   min-height:56px;min-width:0;border-radius:16px;padding:6px 1px 5px;
@@ -349,6 +349,82 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .cdetail .clink{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin-top:12px;border-radius:13px;background:var(--key);color:var(--on-key);font-size:14px;font-weight:800;text-decoration:none;letter-spacing:-.2px}
 .cdetail .clink:active{opacity:.85}
 .cdetail .src{display:block;margin-top:8px;font-size:11.5px;color:var(--quiet);line-height:1.55}
+/* ── 배우기 탭 ───────────────────────── */
+#learnWrap[hidden],.chiprow[hidden],.searchrow[hidden],.listhead[hidden],#list[hidden]{display:none}
+.learn{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.lcard{background:var(--card);border-radius:var(--r);padding:16px 14px 15px}
+.lorg{font-size:12.5px;font-weight:700;color:var(--quiet);letter-spacing:-.1px}
+.ltitle{margin:3px 0 0;font-size:22px;font-weight:800;letter-spacing:-.6px;line-height:1.2}
+.ltag{margin:5px 0 0;font-size:13.5px;color:var(--quiet);line-height:1.5}
+.lrows{margin-top:12px;background:var(--fill);border-radius:14px;padding:11px 12px;display:flex;flex-direction:column;gap:7px}
+.lrow{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;font-size:13.5px;line-height:1.55;align-items:baseline}
+.lrow b{font-size:12px;font-weight:800;color:var(--quiet)}
+.lh{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 9px}
+.lh h4{margin:0;font-size:14.5px;font-weight:800;letter-spacing:-.3px}
+.lh span{font-size:11.5px;color:var(--quiet);font-weight:600;white-space:nowrap}
+.lcur{display:flex;flex-direction:column;gap:6px}
+.lcurrow{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--fill);border-radius:12px;padding:10px 11px}
+.lcurrow .ld{font-size:12.5px;font-weight:800;white-space:nowrap}
+.lcurrow .ld small{font-weight:600;color:var(--quiet);font-size:11px}
+.lcurrow .ls{font-size:13.5px;font-weight:700;line-height:1.35;letter-spacing:-.2px;min-width:0}
+.lcurrow .lstar{font-size:12px;color:var(--gold);letter-spacing:-.5px;white-space:nowrap}
+.lfees{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.lfee{background:var(--fill);border-radius:12px;padding:10px 3px 9px;text-align:center}
+.lfee b{display:block;font-size:11.5px;font-weight:700;color:var(--quiet)}
+.lfee span{display:block;margin-top:2px;font-size:14px;font-weight:800;letter-spacing:-.3px;white-space:nowrap}
+.lnote{margin:9px 2px 0;font-size:12.5px;color:var(--quiet);line-height:1.55}
+.lnote b{color:var(--text);font-weight:700}
+.lsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;counter-reset:ls}
+.lsteps li{counter-increment:ls;position:relative;padding:10px 12px 10px 38px;background:var(--fill);border-radius:12px;font-size:13.5px;line-height:1.55}
+.lsteps li:before{content:counter(ls);position:absolute;left:10px;top:10px;width:20px;height:20px;border-radius:50%;background:var(--key);color:var(--on-key);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.lin{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.llink{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin-top:10px;border-radius:13px;background:var(--key);color:var(--on-key);font-size:14px;font-weight:800;text-decoration:none;letter-spacing:-.2px}
+.llink:active{opacity:.85}
+.llink.ghost{background:var(--fill);color:var(--text)}
+.llink.ghost:active{opacity:.7}
+.ptblwrap{background:var(--fill);border-radius:14px;padding:2px 10px;margin-top:10px}
+.ptbl{width:100%;border-collapse:collapse;table-layout:fixed}
+.ptbl th{font-size:10.5px;font-weight:800;color:var(--quiet);text-align:left;padding:9px 2px 7px;border-bottom:1px solid var(--line);letter-spacing:-.1px}
+.ptbl td{padding:8px 2px;vertical-align:top;font-size:12px;line-height:1.4;border-bottom:1px solid var(--line);letter-spacing:-.2px;text-align:left}
+.ptbl tr:last-child td{border-bottom:0}
+.ptbl td b{font-weight:800;color:var(--text);white-space:nowrap}
+.ptbl small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;color:var(--quiet);line-height:1.4}
+.ptbl .pname{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;min-height:44px;font-size:12.5px;font-weight:800;line-height:1.3;color:var(--text);text-decoration:none}
+.ptbl .pname .pm{font-size:10.5px;font-weight:700;color:var(--blue);white-space:nowrap}
+.ptbl .pname:active{opacity:.7}
+.ltips{margin-top:10px;display:flex;flex-direction:column;gap:5px}
+.ltips p{margin:0;font-size:12.5px;color:var(--quiet);line-height:1.55}
+.ltips p b{color:var(--text);font-weight:700}
+.lsrc{display:block;margin-top:8px;font-size:11px;color:var(--quiet);line-height:1.55}
+.lswitch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:var(--fill);border-radius:16px;padding:4px}
+.lswitch button{appearance:none;border:0;background:transparent;color:var(--quiet);min-height:44px;min-width:0;border-radius:12px;padding:0 6px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;justify-content:center;transition:background .15s ease-out,color .15s ease-out}
+.lswitch button.on{background:var(--seg-on);color:var(--text);box-shadow:var(--seg-sh)}
+.lswitch button:active{transform:scale(.97)}
+.ccard{background:var(--card);border-radius:var(--r);padding:14px 14px 13px}
+.crow{display:flex;align-items:center;gap:5px 6px;flex-wrap:wrap}
+.cday{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap}
+.cbadge{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
+.cbadge.eve{background:var(--gold-bg);color:var(--gold)}
+.cbadge.day{background:var(--fill);color:var(--quiet)}
+.cbadge.ok{background:var(--green-bg);color:var(--green)}
+.cbadge.hot{background:var(--red-bg);color:var(--red)}
+.cbadge.wait{background:var(--fill2);color:var(--quiet)}
+.ctitle{margin:7px 0 0;font-size:16.5px;font-weight:800;letter-spacing:-.45px;line-height:1.32;text-wrap:balance}
+.cmenu{margin:7px 0 0;font-size:13px;line-height:1.5;color:var(--text)}
+.cmeta{margin:5px 0 0;font-size:12px;color:var(--quiet);line-height:1.5}
+.cfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
+.cprice{font-size:15.5px;font-weight:800;letter-spacing:-.3px}
+.cprice small{display:block;font-size:11px;font-weight:600;color:var(--quiet);letter-spacing:-.1px;margin-top:1px}
+.cgo{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--key);color:var(--on-key);font-size:13px;font-weight:800;text-decoration:none;letter-spacing:-.2px;white-space:nowrap}
+.cgo:active{opacity:.85}
+.clist{display:flex;flex-direction:column;gap:6px}
+.clrow{display:flex;flex-direction:column;gap:2px;min-height:44px;justify-content:center;background:var(--fill);border-radius:12px;padding:9px 11px;text-decoration:none;color:var(--text)}
+.clrow:active{opacity:.75}
+.clrow b{font-size:13px;font-weight:800;line-height:1.4;letter-spacing:-.2px}
+.clrow span{font-size:12px;color:var(--quiet);line-height:1.45}
+.calt{display:flex;flex-direction:column;gap:5px}
+.calt p{margin:0;font-size:12.5px;color:var(--quiet);line-height:1.55}
+.calt p b{color:var(--text);font-weight:700}
 footer{margin:26px 2px 6px;font-size:11px;color:var(--quiet);line-height:1.7}
 footer b{color:var(--quiet);font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,18px);
@@ -398,9 +474,10 @@ footer b{color:var(--quiet);font-weight:700}
 
   <div class="listhead"><span class="cnt" id="count">—</span><span class="rng" id="sortNote"></span></div>
   <div class="list" id="list"></div>
+  <div id="learnWrap" hidden></div>
 
   <footer>
-    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 JustWatch KR·키노라이츠 교차 확인 기준입니다. 책 551권 밀리의서재 보유 여부는 2026-12-29 확인했습니다.
+    <b>안내</b> · 일정·요금·OTT 제공 여부는 바뀔 수 있으니 공식 페이지에서 최신 정보를 확인하세요. 미드·영드 49편은 원문 25선과 댓글 추천작을 정리했고 OTT 제공처는 2026-12-29 JustWatch KR·키노라이츠 교차 확인 기준입니다. 책 551권 밀리의서재 보유 여부는 2026-12-29 확인했습니다. 배우기 탭의 K-POP 1DAY는 2026-12-26, 더현대 서울 CH 1985 요리 교실은 2026-12-31 각 운영처 공식 안내에서 확인했고 일정·수강료·접수 상태는 바뀔 수 있습니다.
   </footer>
 </div>
 
@@ -464,7 +541,8 @@ footer b{color:var(--quiet);font-weight:700}
     {k:'mv',      label:'영화'},
     {k:'series',  label:'미드·영드'},
     {k:'book',    label:'책'},
-    {k:'culture', label:'전시·공연'}
+    {k:'culture', label:'전시·공연'},
+    {k:'learn',   label:'배우기'}
   ];
   var SEG_ICONS = {
     mv: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.3v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>',
@@ -642,9 +720,11 @@ footer b{color:var(--quiet);font-weight:700}
     coll: sessionStorage.getItem('app.coll') || 'all',
     chip: sessionStorage.getItem('app.chip') || '전체',
     q:    sessionStorage.getItem('app.q')    || '',
+    learn: sessionStorage.getItem('app.learn') || 'cook',
     limit: PAGE
   };
-  if (['mv','book','culture','series'].indexOf(S.seg) < 0) S.seg = 'mv';
+  if (['mv','book','culture','series','learn'].indexOf(S.seg) < 0) S.seg = 'mv';
+  if (['cook','kpop'].indexOf(S.learn) < 0) S.learn = 'cook';
 
   var $ = function(s){ return document.querySelector(s); };
   var listEl = $('#list'), segEl = $('#seg'), collsEl = $('#colls'), chipsEl = $('#chips'), qEl = $('#q');
@@ -693,6 +773,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (seg === 'book') return itemsOf('book');
     if (seg === 'culture') return CULTURE.slice();
     if (seg === 'series') return SERIES.slice();
+    if (seg === 'learn') return [LEARN];
     return allItems().filter(function(x){ return flag('wish',x.kind,x.id) || doneFlag(x); });
   }
   function inMovieGroup(x, groupKey){
@@ -763,6 +844,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (seg === 'book') return BOOK_COLLS;
     if (seg === 'culture') return cultureColls();
     if (seg === 'series') return SERIES_COLLS;
+    if (seg === 'learn') return [{k:'all', label:'전체'}];
     return LIB_COLLS;
   }
   function chipsFor(seg){
@@ -771,6 +853,7 @@ footer b{color:var(--quiet);font-weight:700}
     if (seg === 'book') return BOOK_FIELDS;
     if (seg === 'culture') return CULTURE_CHIPS.map(function(c){ return c.k; });
     if (seg === 'series') return ['전체'].concat(SERIES_GENRES);
+    if (seg === 'learn') return ['전체'];
     return LIB_TYPES.map(function(t){ return t.k; });
   }
   function chipLabel(seg, c){
@@ -1064,12 +1147,251 @@ footer b{color:var(--quiet);font-weight:700}
     show(dsheet);
   }
 
+  /* ---------- 배우기 ---------- */
+  var LEARN = {
+    org: '그루브먼트', handle: 'groovement.kr', title: '1월 K-POP 1DAY',
+    tagline: '새롭게 시작되는 1월 · 하루 한 곡, 하이라이트 안무로 가볍게',
+    month: '2027년 1월',
+    insta: 'https://www.instagram.com/groovement.kr/',
+    teacherInsta: 'https://www.instagram.com/mell.mell._/',
+    studioMap: 'https://maps.google.com/?cid=7210907992838387488',
+    curriculum: [
+      {date: '1/7',  song: '베스티 — 연애의 조건',     stars: 1},
+      {date: '1/14', song: '소녀시대 — 다시 만난 세계', stars: 3},
+      {date: '1/21', song: '뉴진스 — Ditto',            stars: 2},
+      {date: '1/28', song: '블랙핑크 — 불장난',         stars: 1}
+    ],
+    fees: [
+      {n: '1회', p: '4만 원'}, {n: '2회', p: '7.5만 원'}, {n: '3회', p: '11만 원'}, {n: '4회', p: '14만 원'}
+    ],
+    parks: [
+      {name:'동교1 노상공영주차장', fee:'5분 500원', fee2:'1시간 6,000원', est:'10,000원', walk:'1분', dist:'60m', hours:'11:00–22:00 · 그 외 무료', more:'카드 전용 · 28면', map:'https://place.map.kakao.com/11512797'},
+      {name:'새물결 노상공영주차장', fee:'5분 500원', fee2:'1시간 6,000원', est:'10,000원', walk:'5분', dist:'0.4km', hours:'11:00–22:00', more:'공영 노상', map:'https://place.map.kakao.com/11512780'},
+      {name:'마포평생학습관 주차장', fee:'5분 250원', fee2:'1시간 3,000원', est:'5,000원', walk:'9분', dist:'0.6km', hours:'09:00–22:00', more:'38면 · IC카드 결제', map:'https://maps.google.com/?cid=8425418136832023594'},
+      {name:'홍대주차장', fee:'30분 3,000원', fee2:'10분당 1,000원 추가', est:'10,000원', walk:'6분', dist:'0.4km', hours:'24시간', more:'기계식 · 38면', map:'https://maps.google.com/?cid=759882574447373325'},
+      {name:'경남 공영주차장', fee:'5분 250원', fee2:'1시간 3,000원', est:'5,000원', walk:'13분', dist:'0.8km', hours:'11:00–21:00', more:'18면', map:'https://maps.google.com/?cid=11484431848691261058'}
+    ]
+  };
+  var COOK = {
+    org: '더현대 서울 CH 1985', title: '요리 교실 · 2027년 1월 저녁',
+    tagline: '퇴근 후 18:30, 지상 6층 스튜디오 C에서 1회 특강으로 열리는 1월 요리 클래스',
+    listUrl: 'https://www.ehyundai.com/newCulture/CT/CT010100_L.do?page=1&stCd=400&keyword=35&yearGubnSta=2027&yearGubnEnd=2027&monthGubnSta=01&monthGubnEnd=01&dayGubnSta=01&dayGubnEnd=31&ctGubn=CH&pageSize=36&orderGubn=status&promCrsKind=all',
+    map: 'https://maps.google.com/?q=%EB%8D%94%ED%98%84%EB%8C%80+%EC%84%9C%EC%9A%B8',
+    base: 'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&',
+    evening: [
+      {date:'1/6', day:'수', time:'18:30–20:00', title:'퀴진서울, 조선 왕실 식문화: 새해 복 담은 고기&김치 손만두, 궁중식 떡만둣국',
+       menu:'실습 · 고기&김치 손만두 / 궁중식 병시를 재해석한 떡만둣국', teacher:'퀴진서울', fee:'65,000원', feeNote:'수강료 65,000 + 재료비 0', st:'ok', stLabel:'신청가능', refund:'개강 3일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12807&crsCd=12807&proCustNo=P07653989&ctGubn=CH'},
+      {date:'1/8', day:'금', time:'18:30–20:00', title:'목금토 식탁 푸드&와인 페어링: 로메스코소스&돼지고기 구이, 바질페스토 파스타, 스파클링 와인 外',
+       menu:'실습 · 로메스코 돼지고기 구이 + 바질 페스토 파스타 + 후무스 채소 스틱 / 프랑스 크레망 스파클링', teacher:'이선용 (목금토식탁 대표)', fee:'75,000원', feeNote:'수강료 30,000 + 재료비 45,000', st:'hot', stLabel:'마감임박', refund:'개강 3일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12812&crsCd=12812&proCustNo=P03737920&ctGubn=CH'},
+      {date:'1/15', day:'금', time:'18:30–20:00', title:'퀴진서울, 신년 재패니즈 다이닝: 소고기 샤브 온소바, 오색새우&연근 지라시 스시',
+       menu:'실습 · 육수부터 만드는 소고기 샤브 온소바 / 오색 새우&연근 지라시 스시', teacher:'퀴진서울', fee:'65,000원', feeNote:'수강료 65,000 + 재료비 0', st:'hot', stLabel:'마감임박', refund:'개강 3일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12813&crsCd=12807&proCustNo=P07653989&ctGubn=CH'},
+      {date:'1/21', day:'목', time:'18:30–20:30', title:'이기주의 명절 특별 별미 Take out: 소고기 수제 육포 만들기(1근 분량)',
+       menu:'조별 실습 · 소고기 수제 육포 1근 분량 · 담아갈 용기 제공', teacher:'이기주 (요리연구가)', fee:'70,000원', feeNote:'수강료 20,000 + 재료비 50,000', st:'ok', stLabel:'신청가능', refund:'개강 4일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12810&crsCd=12810&proCustNo=P01327706&ctGubn=CH'},
+      {date:'1/26', day:'화', time:'18:30–20:00', title:'前 외교부 셰프의 지중해 겨울 다이닝: 조개 크림소스 대구 스테이크 外',
+       menu:'실습 · 조개 크림소스 대구 스테이크 / 시연 · 단호박 오렌지 샐러드, 올리브 타프나드', teacher:'안이준 (前 외교부 대사관 셰프)', fee:'65,000원', feeNote:'수강료 35,000 + 재료비 30,000', st:'wait', stLabel:'대기신청', refund:'개강 3일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12806&crsCd=12806&proCustNo=P04765835&ctGubn=CH'},
+      {date:'1/28', day:'목', time:'18:30–20:30', title:'이기주의 설 전통 음식 Take out: 홍어회무침, 전통잡채, 코다리 양념구이, 나박김치',
+       menu:'조별 실습 · 홍어회무침, 전통잡채, 코다리 양념구이, 나박김치 · 담아갈 용기 제공', teacher:'이기주 (요리연구가)', fee:'70,000원', feeNote:'수강료 20,000 + 재료비 50,000', st:'wait', stLabel:'대기신청', refund:'개강 4일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12811&crsCd=12811&proCustNo=P01327706&ctGubn=CH'},
+      {date:'1/29', day:'금', time:'18:30–20:00', title:'퀴진서울, 맛있는 저당 생활: 저당 매실 고추장소스와 채소 치킨 스테이크, 서리태 두부면 탄탄 누들',
+       menu:'실습 · 저당 매실 고추장소스와 채소 치킨 스테이크 / 시연 · 서리태 두부면 탄탄 누들', teacher:'퀴진서울', fee:'65,000원', feeNote:'수강료 65,000 + 재료비 0', st:'ok', stLabel:'신청가능', refund:'개강 3일 전부터 취소 불가',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12814&crsCd=12807&proCustNo=P07653989&ctGubn=CH'}
+    ],
+    daytime: [
+      {date:'1/4', day:'월', time:'14:00–15:30', title:'오밀스튜디오 베이킹: 바삭한 생딸기 머랭 롤케이크', teacher:'최여련', fee:'65,000원', stLabel:'신청가능', st:'ok',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=13036&crsCd=12816&proCustNo=P04531184&ctGubn=CH'},
+      {date:'1/7', day:'목', time:'11:30–13:00', title:'타다이마의 일본 요리: 차완무시 다시 앙카케, 고등어 다시 차즈케', teacher:'이지호', fee:'65,000원', stLabel:'마감임박', st:'hot',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12799&crsCd=12799&proCustNo=P07495020&ctGubn=CH'},
+      {date:'1/13', day:'수', time:'14:00–15:30', title:'최희경의 우리가족 집밥 Take out: 깐쇼칠리 모자새우, 유산슬', teacher:'최희경', fee:'65,000원', stLabel:'신청가능', st:'ok',
+       url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12808&crsCd=12808&proCustNo=131591797&ctGubn=CH'}
+    ],
+    alt: [
+      {name:'아뜰리에 15구', note:'성산동 · 원데이 150,000원 · 소수정예 프렌치 가정식, 요리 뒤 와인 · 0507-1409-0434 · atelier15ent.cafe24.com'},
+      {name:'OAVO Seoul Lounge', note:'홍대 · K-한식 정찬 쿠킹 클래스 · 약 99,830원 · 17:00~20:00 시간대 · oavo.co.kr'}
+    ]
+  };
+  function cookHTML(){
+    var C = COOK;
+    var ev = C.evening.map(function(c){
+      return '<article class="ccard">'+
+        '<div class="crow"><span class="cday">'+esc(c.date)+' ('+esc(c.day)+') '+esc(c.time)+'</span>'+
+          '<span class="cbadge eve">저녁</span>'+
+          '<span class="cbadge '+esc(c.st)+'">'+esc(c.stLabel)+'</span></div>'+
+        '<h3 class="ctitle">'+esc(c.title)+'</h3>'+
+        '<p class="cmenu">'+esc(c.menu)+'</p>'+
+        '<p class="cmeta">강사 '+esc(c.teacher)+' · 지상 6층 CH1985 스튜디오 C · '+esc(c.refund)+'</p>'+
+        '<div class="cfoot"><span class="cprice">'+esc(c.fee)+'<small>'+esc(c.feeNote)+'</small></span>'+
+          '<a class="cgo" href="'+esc(c.url)+'">신청·상세 보기</a></div>'+
+      '</article>';
+    }).join('');
+    var day = C.daytime.map(function(c){
+      return '<a class="clrow" href="'+esc(c.url)+'">'+
+        '<b>'+esc(c.date)+' ('+esc(c.day)+') '+esc(c.time)+' · '+esc(c.title)+'</b>'+
+        '<span>'+esc(c.teacher)+' · '+esc(c.fee)+' · '+esc(c.stLabel)+'</span></a>';
+    }).join('');
+    var alt = C.alt.map(function(a){
+      return '<p><b>'+esc(a.name)+'</b> · '+esc(a.note)+'</p>';
+    }).join('');
+    return ''+
+      '<section class="lcard">'+
+        '<div class="lorg">'+esc(C.org)+' · 현대백화점 공식</div>'+
+        '<h2 class="ltitle">'+esc(C.title)+'</h2>'+
+        '<p class="ltag">'+esc(C.tagline)+'</p>'+
+        '<div class="lrows">'+
+          '<div class="lrow"><b>기간</b><span>2027년 1월 6·8·15·21·26·28·29일<br>18:30 시작 · 저녁 7개 (90분~120분)</span></div>'+
+          '<div class="lrow"><b>장소</b><span>서울 영등포구 여의대로 108<br>더현대 서울 지상 6층 CH1985 스튜디오 C</span></div>'+
+          '<div class="lrow"><b>문의</b><span>02-785-1985<br>리셉션·전화상담 10:30–18:30</span></div>'+
+          '<div class="lrow"><b>접수</b><span>현대백화점 홈페이지 온라인 신청만<br>H.Point 통합회원 + 휴대폰 본인인증</span></div>'+
+        '</div>'+
+        '<a class="llink ghost" href="'+esc(C.listUrl)+'">현대백화점 CH1985 1월 요리 강좌 목록</a>'+
+      '</section>'+
+      '<section class="cgroup">'+
+        '<div class="lh"><h4>1월 저녁 수업</h4><span>7개 · 18:30 시작</span></div>'+ev+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>참고 · 낮·주말 수업</h4><span>3개</span></div>'+
+        '<div class="clist">'+day+'</div>'+
+        '<p class="lnote">1월 요리·쿠킹 강좌는 모두 32개이고 대부분 11:30–13:00 점심·14:00 오후 시간대예요. 위 3개는 신청 가능한 대표 강좌입니다.</p>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>수강 신청 · 환불</h4></div>'+
+        '<ol class="lsteps">'+
+          '<li><b>신청</b> · 현대백화점 홈페이지 → CH 1985 강좌찾기 → 더현대 서울 → 강좌 신청 → 결제</li>'+
+          '<li><b>결제</b> · 현대백화점카드(3개월 무이자 할부)·신용·체크카드·H.Point. 강좌별 따로 결제</li>'+
+          '<li><b>환불</b> · 모든 강좌 당일 취소 불가. 요리(재료비 포함) 강좌는 개강 3일 전부터 취소 불가, 취소 시 재료비 차감. 이기주 1/21·1/28 강좌는 개강 4일 전부터 취소 불가</li>'+
+          '<li><b>대기</b> · 마감 강좌는 온라인 대기 신청 가능. 자리가 나면 카카오톡으로 안내</li>'+
+          '<li><b>준비물</b> · 식사 코스로 진행돼요. 포장을 원하면 개인 용기 지참(이기주 강좌는 용기 제공). 미참석 시 재료·완성품 미제공</li>'+
+        '</ol>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>주차 · 교통</h4><span>2026-12-31 확인</span></div>'+
+        '<div class="lrows" style="margin-top:0">'+
+          '<div class="lrow"><b>요금</b><span>최초 30분 무료 · 이후 10분당 2,000원</span></div>'+
+          '<div class="lrow"><b>수강 혜택</b><span>CH1985 수강 고객 <b>2시간 무료</b><br>현대백화점 앱 또는 모바일 전자 수강권으로 정산</span></div>'+
+          '<div class="lrow"><b>구매 시</b><span>5만 원 이상 1시간 · 10만 원 이상 2시간 · 15만 원 이상 3시간 (최대 3시간)</span></div>'+
+          '<div class="lrow"><b>주의</b><span>18:30–20:30 이기주 강좌는 2시간을 넘겨 10분당 2,000원이 더 붙을 수 있어요. 스타벅스 더현대서울R점(B2)은 주차 정산 미지원</span></div>'+
+          '<div class="lrow"><b>교통</b><span>5·9호선 여의도역 3번 출구 지하 무빙워크 약 500m → 더현대 서울 B2 연결</span></div>'+
+        '</div>'+
+        '<a class="llink ghost" href="'+esc(C.map)+'">지도에서 보기</a>'+
+        '<span class="lsrc">주차 문의 02-3277-0077 · 더현대 서울 공식 안내 기준이며 현장 요금과 다를 수 있어요.</span>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>더현대 외 요리+와인 대안</h4></div>'+
+        '<div class="calt">'+alt+'</div>'+
+      '</section>'+
+      '<span class="lsrc">2026-12-31 현대백화점 CH 1985 공식 강좌찾기에서 확인. 일정·금액·접수 상태는 바뀔 수 있어요.</span>';
+  }
+  function learnHTML(){
+    var sub = S.learn === 'kpop' ? 'kpop' : 'cook';
+    var sw = '<div class="lswitch" role="tablist" aria-label="배우기 종류">'+
+      '<button type="button" role="tab" aria-selected="'+(sub==='cook')+'" class="'+(sub==='cook'?'on':'')+'" data-learn="cook">요리 교실</button>'+
+      '<button type="button" role="tab" aria-selected="'+(sub==='kpop')+'" class="'+(sub==='kpop'?'on':'')+'" data-learn="kpop">K-POP 댄스</button>'+
+      '</div>';
+    return '<div class="learn">'+sw+(sub === 'kpop' ? kpopHTML() : cookHTML())+'</div>';
+  }
+  function kpopHTML(){
+    var L = LEARN;
+    var cur = L.curriculum.map(function(c){
+      var st = ''; for (var i = 0; i < c.stars; i++) st += '★';
+      return '<div class="lcurrow">'+
+        '<span class="ld">'+esc(c.date)+'<small> 목</small></span>'+
+        '<span class="ls">'+esc(c.song)+'</span>'+
+        '<span class="lstar" aria-label="난이도 '+c.stars+'/3">'+st+'</span>'+
+      '</div>';
+    }).join('');
+    var fees = L.fees.map(function(f){
+      return '<div class="lfee"><b>'+esc(f.n)+'</b><span>'+esc(f.p)+'</span></div>';
+    }).join('');
+    var parks = L.parks.map(function(p){
+      return '<tr>'+
+        '<td><a class="pname" href="'+esc(p.map)+'">'+esc(p.name)+'<span class="pm">지도</span></a>'+
+          '<small>'+esc(p.hours)+' · '+esc(p.more)+'</small></td>'+
+        '<td>'+esc(p.fee)+'<small>'+esc(p.fee2)+'</small></td>'+
+        '<td><b>'+esc(p.est)+'</b></td>'+
+        '<td>'+esc(p.walk)+'<small>'+esc(p.dist)+'</small></td>'+
+      '</tr>';
+    }).join('');
+    return ''+
+      '<section class="lcard">'+
+        '<div class="lorg">'+esc(L.org)+' · @'+esc(L.handle)+'</div>'+
+        '<h2 class="ltitle">'+esc(L.title)+'</h2>'+
+        '<p class="ltag">'+esc(L.tagline)+'</p>'+
+        '<div class="lrows">'+
+          '<div class="lrow"><b>시간</b><span>매주 목요일 19:20–20:40 (80분)</span></div>'+
+          '<div class="lrow"><b>강사</b><span>T. MELL (<a class="lin" href="'+esc(L.teacherInsta)+'">@mell.mell._</a>)</span></div>'+
+          '<div class="lrow"><b>대상</b><span>성인</span></div>'+
+          '<div class="lrow"><b>장소</b><span>서울 홍대 · 신촌</span></div>'+
+        '</div>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>'+esc(L.month)+' 커리큘럼</h4><span>난이도 ★~★★★</span></div>'+
+        '<div class="lcur">'+cur+'</div>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>수강료</h4></div>'+
+        '<div class="lfees">'+fees+'</div>'+
+        '<p class="lnote">4회 기준 <b>회당 3.5만 원</b> · 계좌이체와 카드 결제 모두 돼요.</p>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>신청 · 문의</h4></div>'+
+        '<ol class="lsteps">'+
+          '<li><b>신청</b> · <a class="lin" href="'+esc(L.insta)+'">@groovement.kr</a> 프로필 링크 → 신청서 작성 후 결제</li>'+
+          '<li><b>DM</b> · 게시물 댓글에 ‘케이팝’을 남기면 신청서 DM을 받아요</li>'+
+          '<li><b>문의</b> · 카카오톡 채널 ‘그루브먼트’</li>'+
+        '</ol>'+
+        '<a class="llink" href="'+esc(L.insta)+'">그루브먼트 인스타그램 열기</a>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>위치</h4><span>2026-12-26 확인</span></div>'+
+        '<div class="lrows" style="margin-top:0">'+
+          '<div class="lrow"><b>표기</b><span>서울 홍대 · 신촌 (게시물)</span></div>'+
+          '<div class="lrow"><b>주소</b><span>서울 마포구 서교동 334-3<br>(와우산로29길 39)<br>홍대입구역 도보 약 9분 · 0.5km</span></div>'+
+          '<div class="lrow"><b>확인</b><span>솜씨당 클래스 등록 장소 기준. 정확한 층·호수는 신청서·DM에서 확인해요.</span></div>'+
+        '</div>'+
+        '<a class="llink ghost" href="'+esc(L.studioMap)+'">지도에서 보기</a>'+
+      '</section>'+
+      '<section class="lcard">'+
+        '<div class="lh"><h4>인근 주차장</h4><span>5곳</span></div>'+
+        '<p class="lnote" style="margin:0 2px">19:20–20:40 수업에 19:10 입차·20:50 출차로 잡아 <b>약 1시간 40분</b> 기준이에요. 주차장 이름 옆 <b>지도</b>를 누르면 지도가 열려요.</p>'+
+        '<div class="ptblwrap"><table class="ptbl">'+
+          '<colgroup><col style="width:40%"><col style="width:24%"><col style="width:20%"><col style="width:16%"></colgroup>'+
+          '<thead><tr><th>주차장</th><th>요금</th><th>예상 주차비</th><th>도보</th></tr></thead>'+
+          '<tbody>'+parks+'</tbody>'+
+        '</table></div>'+
+        '<div class="ltips">'+
+          '<p><b>가장 가까움</b> · 동교1 노상공영주차장은 도보 1분(60m), 22:00~11:00은 무료로 개방해요.</p>'+
+          '<p><b>가장 저렴</b> · 마포평생학습관 주차장은 1시간 3,000원. 1시간 무료는 학습관 이용자만 해당돼요.</p>'+
+          '<p><b>밤에도 열림</b> · 홍대주차장은 24시간 기계식(38면), 모두의주차장 야간권(18:00~23:59)은 10,000원이에요.</p>'+
+        '</div>'+
+        '<span class="lsrc">2026-12-26 확인 · 공영주차장 공공데이터, 블루스퀘어 주차, 모두의주차장, 카카오맵 안내 기준이며 현장 요금과 다를 수 있어요.</span>'+
+      '</section>';
+  }
+
   /* ---------- 머리말·밀리 바 ---------- */
   function renderHeader(){
     var movies = itemsOf('movie'), books = itemsOf('book');
     var nf = movies.filter(function(m){ return m.nf; }).length;
     var mu = 0; books.forEach(function(b){ if (millieHas(b.id,'e') || millieHas(b.id,'a')) mu++; });
-    if (S.seg === 'culture'){
+    if (S.seg === 'learn'){
+      if (S.learn === 'kpop'){
+        $('#statMv').innerHTML = '커리큘럼 <b>'+LEARN.curriculum.length+'</b>곡';
+        $('#statNf').innerHTML = '강사 <b>T. MELL</b>';
+        $('#statBk').innerHTML = '1회 <b>4만</b> 원';
+        $('#statMillie').innerHTML = '주차장 <b>'+LEARN.parks.length+'</b>곳';
+        $('#hsub').textContent = '그루브먼트 1월 K-POP 1DAY · 매주 목 19:20–20:40 · 서울 홍대·신촌';
+      } else {
+        var cok = COOK.evening.filter(function(c){ return c.st === 'ok'; }).length;
+        $('#statMv').innerHTML = '저녁 수업 <b>'+COOK.evening.length+'</b>개';
+        $('#statNf').innerHTML = '신청가능 <b>'+cok+'</b>개';
+        $('#statBk').innerHTML = '1회 <b>6.5만</b>원~';
+        $('#statMillie').innerHTML = '주차 <b>2시간</b> 무료';
+        $('#hsub').textContent = '더현대 서울 CH 1985 · 1월 저녁 18:30 수업 위주';
+      }
+    } else if (S.seg === 'culture'){
       var arts = CULTURE.filter(function(x){ return x.type === 'art'; }).length;
       var perfs = CULTURE.length - arts;
       var frees = CULTURE.filter(function(x){ return x.free; }).length;
@@ -1103,7 +1425,7 @@ footer b{color:var(--quiet);font-weight:700}
   /* ---------- 목록 렌더 ---------- */
   function renderSeg(){
     segEl.innerHTML = SEGS.map(function(s){
-      var n = '<span class="n">'+segItems(s.k).length+'</span>';
+      var n = s.k === 'learn' ? '' : '<span class="n">'+segItems(s.k).length+'</span>';
       return '<button type="button" class="'+(S.seg===s.k?'on':'')+'" data-seg="'+s.k+'"'+(S.seg===s.k?' aria-current="page"':'')+'>'+(SEG_ICONS[s.k]||'')+'<span class="lb">'+s.label+n+'</span></button>';
     }).join('');
   }
@@ -1163,11 +1485,20 @@ footer b{color:var(--quiet);font-weight:700}
     if (collsFor(S.seg).map(function(c){return c.k;}).indexOf(S.coll) < 0) S.coll = 'all';
     if (chipsFor(S.seg).indexOf(S.chip) < 0) S.chip = (S.seg === 'culture' ? 'all' : '전체');
 
+    var isLearn = S.seg === 'learn';
     renderHeader();
+    var htEl = document.querySelector('.htitle'); if (htEl) htEl.textContent = isLearn ? '배우기' : '영화 · 책 · 전시·공연';
     $('#millieBar').hidden = S.seg !== 'book';
-    $('#collbox').hidden = S.seg === 'culture';
+    $('#collbox').hidden = S.seg === 'culture' || isLearn;
+    var crEl = document.querySelector('.chiprow'); if (crEl) crEl.hidden = isLearn;
+    var srEl = document.querySelector('.searchrow'); if (srEl) srEl.hidden = isLearn;
+    var lhEl = document.querySelector('.listhead'); if (lhEl) lhEl.hidden = isLearn;
+    $('#list').hidden = isLearn;
+    $('#learnWrap').hidden = !isLearn;
 
     renderSeg(); renderColls(); renderChips();
+
+    if (isLearn){ $('#learnWrap').innerHTML = learnHTML(); return; }
 
     var items = filtered();
     var paged = !S.q.trim() && items.length > S.limit;
@@ -1203,6 +1534,11 @@ footer b{color:var(--quiet);font-weight:700}
   collsEl.addEventListener('click', function(e){
     var b = e.target.closest('[data-coll]'); if (!b) return;
     S.coll = b.dataset.coll; S.limit = PAGE; sessionStorage.setItem('app.coll', S.coll);
+    render();
+  });
+  $('#learnWrap').addEventListener('click', function(e){
+    var b = e.target.closest('[data-learn]'); if (!b) return;
+    S.learn = b.dataset.learn; sessionStorage.setItem('app.learn', S.learn);
     render();
   });
   chipsEl.addEventListener('click', function(e){
