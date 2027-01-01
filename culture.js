@@ -838,7 +838,7 @@ window.CULTURE = [
   "time": "수·목·금 19:30 · 토·일 13:00·18:00 (월·화 공연 없음, 160분) ※ 1/24(일) 13:00",
   "closed": "—",
   "booking": "티켓링크·네이버 예약·NOL 티켓에서 예매. 전 회차 판매 중. 예매 마감은 공연 시작 3시간 전, 취소 마감은 전일 17시.",
-  "link": "http://1975theater.ticketlink.co.kr/product/548",
+  "link": "https://1975theater.ticketlink.co.kr/product/548",
   "linkLabel": "티켓링크 1975 씨어터 예매",
   "place": "7호선 어린이대공원역 2번 출구 도보 약 200m",
   "address": "서울 광진구 광나루로 441 어린이회관 부지 내",

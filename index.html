@@ -395,7 +395,9 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .lsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;counter-reset:ls}
 .lsteps li{counter-increment:ls;position:relative;padding:10px 12px 10px 38px;background:var(--fill);border-radius:12px;font-size:13.5px;line-height:1.55}
 .lsteps li:before{content:counter(ls);position:absolute;left:10px;top:10px;width:20px;height:20px;border-radius:50%;background:var(--key);color:var(--on-key);font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center}
-.lin{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.lin{position:relative;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.lin::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.lin:active{opacity:.7}
 .llink{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin-top:10px;border-radius:13px;background:var(--key);color:var(--on-key);font-size:14px;font-weight:800;text-decoration:none;letter-spacing:-.2px}
 .llink:active{opacity:.85}
 .llink.ghost{background:var(--fill);color:var(--text)}
@@ -414,6 +416,19 @@ header{padding:calc(18px + env(safe-area-inset-top)) 0 2px}
 .ltips p{margin:0;font-size:12.5px;color:var(--quiet);line-height:1.55}
 .ltips p b{color:var(--text);font-weight:700}
 .lsrc{display:block;margin-top:8px;font-size:11px;color:var(--quiet);line-height:1.55}
+.urlrow{display:flex;align-items:flex-start;gap:6px;margin-top:7px}
+.uval{flex:1 1 auto;min-width:0;display:block;border-radius:9px;background:var(--fill);color:var(--text);font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;line-height:1.5;letter-spacing:0;padding:6px 8px;word-break:break-all;overflow-wrap:anywhere;-webkit-user-select:all;user-select:all;cursor:text}
+.uval:focus{box-shadow:0 0 0 2px var(--key)}
+.copybtn{appearance:none;flex:none;border:0;border-radius:9px;background:var(--fill2);color:var(--text);font:inherit;font-size:11.5px;font-weight:700;line-height:1;min-height:34px;padding:0 10px;position:relative;white-space:nowrap}
+.copybtn::after{content:"";position:absolute;inset:-5px -2px}
+.copybtn:active{transform:scale(.96)}
+.copybtn.done{background:var(--green-bg);color:var(--green)}
+.cdetail .urlrow{margin-top:7px}
+.kaltitem{padding:9px 0}
+.kaltitem+.kaltitem{border-top:1px solid var(--line)}
+.kalt .kaltlinks{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:2px}
+.kalt .kaltlinks a{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px;font-size:12.5px}
+.kalt .kaltlinks a:active{opacity:.7}
 .lswitch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:var(--fill);border-radius:16px;padding:4px}
 .lswitch button{appearance:none;border:0;background:transparent;color:var(--quiet);min-height:44px;min-width:0;border-radius:12px;padding:0 6px;font-size:13.5px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;justify-content:center;transition:background .15s ease-out,color .15s ease-out}
 .lswitch button.on{background:var(--seg-on);color:var(--text);box-shadow:var(--seg-sh)}
@@ -876,6 +891,38 @@ footer b{color:var(--quiet);font-weight:700}
     var t = $('#toast'); t.textContent = msg; t.classList.add('on');
     clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove('on'); }, 1800);
   }
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.left = '0'; ta.style.width = '1px'; ta.style.height = '1px'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand('copy'); ta.remove(); return ok;
+    } catch(e){ return false; }
+  }
+  function copyText(text){
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        return navigator.clipboard.writeText(text).then(function(){ return true; }, function(){ return fallbackCopy(text); });
+      }
+    } catch(e){}
+    return Promise.resolve(fallbackCopy(text));
+  }
+  function urlRow(u){
+    if (!u) return '';
+    return '<div class="urlrow"><span class="uval" tabindex="0" role="textbox" aria-readonly="true" aria-label="링크 주소">'+esc(u)+'</span>'+
+      '<button type="button" class="copybtn" data-copy="'+esc(u)+'" aria-label="링크 주소 복사">복사</button></div>';
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('.copybtn') : null;
+    if (!b) return;
+    var url = b.getAttribute('data-copy') || '';
+    copyText(url).then(function(ok){
+      if (ok){ b.classList.add('done'); b.textContent = '복사됨'; toast('주소를 복사했어요'); }
+      else { toast('주소를 길게 눌러 직접 복사해 주세요'); }
+      setTimeout(function(){ b.classList.remove('done'); b.textContent = '복사'; }, 1600);
+    });
+  });
   function unique(a){ var o=[],s={}; a.forEach(function(v){ if(v&&!s[v]){s[v]=1;o.push(v);} }); return o; }
 
   /* ---------- 분류 ---------- */
@@ -1244,7 +1291,7 @@ footer b{color:var(--quiet);font-weight:700}
       '<div class="cdate">'+esc(cdateShort(m))+'</div>'+
       '<div class="badges">'+badges+'</div>'+
       '<div class="sec"><div class="infobox">'+rows+'</div>'+
-        '<a class="clink" target="_blank" rel="noopener" href="'+esc(m.link)+'">'+esc(m.linkLabel || '공식 페이지')+' 열기</a>'+
+        '<a class="clink" href="'+esc(m.link)+'">'+esc(m.linkLabel || '공식 페이지')+' 열기</a>'+urlRow(m.link)+
         '<span class="src">일정·가격·상태는 바뀔 수 있어요.</span>'+
       '</div>'+
       '<div class="sec"><h4>한 줄 소개</h4><p>'+esc(m.summary)+'</p></div>'+
@@ -1379,8 +1426,8 @@ footer b{color:var(--quiet);font-weight:700}
        url:'https://www.ehyundai.com/newCulture/CT/CT010100_V.do?stCd=400&sqCd=041&crsSqNo=12808&crsCd=12808&proCustNo=131591797&ctGubn=CH'}
     ],
     alt: [
-      {name:'아뜰리에 15구', note:'성산동 · 원데이 150,000원 · 소수정예 프렌치 가정식, 요리 뒤 와인 · 0507-1409-0434 · atelier15ent.cafe24.com'},
-      {name:'OAVO Seoul Lounge', note:'홍대 · K-한식 정찬 쿠킹 클래스 · 약 99,830원 · 17:00~20:00 시간대 · oavo.co.kr'}
+      {name:'아뜰리에 15구', note:'성산동 · 원데이 150,000원 · 소수정예 프렌치 가정식, 요리 뒤 와인', url:'https://atelier15ent.cafe24.com/', tel:'0507-1409-0434'},
+      {name:'OAVO Seoul Lounge', note:'홍대 · K-한식 정찬 쿠킹 클래스 · 약 99,830원 · 17:00~20:00 시간대', url:'https://oavo.co.kr/', tel:''}
     ]
   };
   function cookHTML(){
@@ -1395,6 +1442,7 @@ footer b{color:var(--quiet);font-weight:700}
         '<p class="kmeta">강사 '+esc(c.teacher)+' · 지상 6층 CH1985 스튜디오 C · '+esc(c.refund)+'</p>'+
         '<div class="kfoot"><span class="kprice">'+esc(c.fee)+'<small>'+esc(c.feeNote)+'</small></span>'+
           '<a class="kgo" href="'+esc(c.url)+'">신청·상세 보기</a></div>'+
+        urlRow(c.url)+
       '</article>';
     }).join('');
     var day = C.daytime.map(function(c){
@@ -1403,7 +1451,10 @@ footer b{color:var(--quiet);font-weight:700}
         '<span>'+esc(c.teacher)+' · '+esc(c.fee)+' · '+esc(c.stLabel)+'</span></a>';
     }).join('');
     var alt = C.alt.map(function(a){
-      return '<p><b>'+esc(a.name)+'</b> · '+esc(a.note)+'</p>';
+      var links = '';
+      if (a.url) links += '<a href="'+esc(a.url)+'">'+esc(a.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))+'</a>';
+      if (a.tel) links += '<a href="tel:'+esc(a.tel.replace(/[^0-9+]/g, ''))+'" aria-label="전화 '+esc(a.tel)+'">전화 '+esc(a.tel)+'</a>';
+      return '<div class="kaltitem"><p><b>'+esc(a.name)+'</b> · '+esc(a.note)+'</p>'+(links ? '<span class="kaltlinks">'+links+'</span>' : '')+'</div>';
     }).join('');
     return ''+
       '<section class="lcard">'+
@@ -1413,10 +1464,10 @@ footer b{color:var(--quiet);font-weight:700}
         '<div class="lrows">'+
           '<div class="lrow"><b>기간</b><span>2027년 1월 6·8·15·21·26·28·29일<br>18:30 시작 · 저녁 7개 (90분~120분)</span></div>'+
           '<div class="lrow"><b>장소</b><span>서울 영등포구 여의대로 108<br>더현대 서울 지상 6층 CH1985 스튜디오 C</span></div>'+
-          '<div class="lrow"><b>문의</b><span>02-785-1985<br>리셉션·전화상담 10:30–18:30</span></div>'+
+          '<div class="lrow"><b>문의</b><span><a class="lin" href="tel:027851985">02-785-1985</a><br>리셉션·전화상담 10:30–18:30</span></div>'+ 
           '<div class="lrow"><b>접수</b><span>현대백화점 홈페이지 온라인 신청만<br>H.Point 통합회원 + 휴대폰 본인인증</span></div>'+
         '</div>'+
-        '<a class="llink ghost" href="'+esc(C.listUrl)+'">현대백화점 CH1985 1월 요리 강좌 목록</a>'+
+        '<a class="llink ghost" href="'+esc(C.listUrl)+'">현대백화점 CH1985 1월 요리 강좌 목록</a>'+urlRow(C.listUrl)+
       '</section>'+
       '<section class="cgroup">'+
         '<div class="lh"><h4>1월 저녁 수업</h4><span>7개 · 18:30 시작</span></div>'+ev+
@@ -1445,8 +1496,8 @@ footer b{color:var(--quiet);font-weight:700}
           '<div class="lrow"><b>주의</b><span>18:30–20:30 이기주 강좌는 2시간을 넘겨 10분당 2,000원이 더 붙을 수 있어요. 스타벅스 더현대서울R점(B2)은 주차 정산 미지원</span></div>'+
           '<div class="lrow"><b>교통</b><span>5·9호선 여의도역 3번 출구 지하 무빙워크 약 500m → 더현대 서울 B2 연결</span></div>'+
         '</div>'+
-        '<a class="llink ghost" href="'+esc(C.map)+'">지도에서 보기</a>'+
-        '<span class="lsrc">주차 문의 02-3277-0077 · 더현대 서울 공식 안내 기준이며 현장 요금과 다를 수 있어요.</span>'+
+        '<a class="llink ghost" href="'+esc(C.map)+'">지도에서 보기</a>'+urlRow(C.map)+
+        '<span class="lsrc">주차 문의 <a class="lin" href="tel:0232770077">02-3277-0077</a> · 더현대 서울 공식 안내 기준이며 현장 요금과 다를 수 있어요.</span>'+
       '</section>'+
       '<section class="lcard">'+
         '<div class="lh"><h4>더현대 외 요리+와인 대안</h4></div>'+
@@ -1512,7 +1563,7 @@ footer b{color:var(--quiet);font-weight:700}
           '<li><b>DM</b> · 게시물 댓글에 ‘케이팝’을 남기면 신청서 DM을 받아요</li>'+
           '<li><b>문의</b> · 카카오톡 채널 ‘그루브먼트’</li>'+
         '</ol>'+
-        '<a class="llink" href="'+esc(L.insta)+'">그루브먼트 인스타그램 열기</a>'+
+        '<a class="llink" href="'+esc(L.insta)+'">그루브먼트 인스타그램 열기</a>'+urlRow(L.insta)+
       '</section>'+
       '<section class="lcard">'+
         '<div class="lh"><h4>위치</h4><span>2026-12-26 확인</span></div>'+
@@ -1521,7 +1572,7 @@ footer b{color:var(--quiet);font-weight:700}
           '<div class="lrow"><b>주소</b><span>서울 마포구 서교동 334-3<br>(와우산로29길 39)<br>홍대입구역 도보 약 9분 · 0.5km</span></div>'+
           '<div class="lrow"><b>확인</b><span>솜씨당 클래스 등록 장소 기준. 정확한 층·호수는 신청서·DM에서 확인해요.</span></div>'+
         '</div>'+
-        '<a class="llink ghost" href="'+esc(L.studioMap)+'">지도에서 보기</a>'+
+        '<a class="llink ghost" href="'+esc(L.studioMap)+'">지도에서 보기</a>'+urlRow(L.studioMap)+
       '</section>'+
       '<section class="lcard">'+
         '<div class="lh"><h4>인근 주차장</h4><span>5곳</span></div>'+
@@ -1748,15 +1799,15 @@ footer b{color:var(--quiet);font-weight:700}
     if (e) {
       var eh = mm.eId ? 'https://www.millie.co.kr/v3/book/detail/' + encodeURIComponent(mm.eId)
                       : 'https://www.millie.co.kr/v3/search/result/' + encodeURIComponent(m.title);
-      html += '<a class="mlink" target="_blank" rel="noopener" href="'+eh+'">밀리 전자책 보기</a>';
+      html += '<a class="mlink" href="'+eh+'">밀리 전자책 보기</a>';
     }
     if (a) {
       var ah = mm.aId ? 'https://www.millie.co.kr/v3/book/detail/' + encodeURIComponent(mm.aId)
                       : 'https://www.millie.co.kr/v3/search/result/' + encodeURIComponent(m.title);
-      html += '<a class="mlink" target="_blank" rel="noopener" href="'+ah+'">밀리 오디오북 듣기</a>';
+      html += '<a class="mlink" href="'+ah+'">밀리 오디오북 듣기</a>';
     }
     if (!e && !a) {
-      html += '<a class="mlink" target="_blank" rel="noopener" href="https://www.millie.co.kr/v3/search/result/' + encodeURIComponent(m.title) + '">밀리에서 찾아보기</a>';
+      html += '<a class="mlink" href="https://www.millie.co.kr/v3/search/result/' + encodeURIComponent(m.title) + '">밀리에서 찾아보기</a>';
     }
     html += '</div><span class="src">제공 여부는 바뀔 수 있어요.</span></div></div>';
     return html;
@@ -1904,7 +1955,7 @@ footer b{color:var(--quiet);font-weight:700}
           (m.nf === null || m.nf === undefined ? '신규 추가작은 넷플릭스·OTT 제공 여부를 아직 확인하지 못했습니다.' : '2026-12-21 확인 · JustWatch KR 기준 · 제공처는 판권에 따라 바뀔 수 있음'))+'</span></div>';
       if (m.yt || m.sns){
         html += '<div class="sec"><h4>리뷰 · 해설 더 보기</h4>'+
-          '<a class="ytbtn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(m.title+' 영화 리뷰')+'">유튜브에서 〈'+esc(m.title)+'〉 리뷰·해설 찾기</a>'+
+          '<a class="ytbtn" href="https://www.youtube.com/results?search_query='+encodeURIComponent(m.title+' 영화 리뷰')+'">유튜브에서 〈'+esc(m.title)+'〉 리뷰·해설 찾기</a>'+
           (m.yt ? '<span class="src">유튜브 영화 리뷰 채널에서 반응이 뜨거운 작품으로 골랐어요. 결말 해석까지 다룬 영상이 많으니 스포일러에 주의하세요.</span>' : '')+'</div>';
       }
     }
